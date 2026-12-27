@@ -1,0 +1,27 @@
+key,source,url,date,confidence,limitations
+WRIS,"India-WRIS (Ministry of Jal Shakti / CWC / NRSC) river, basin, watershed, dam, anicut and reservoir layers",https://github.com/ramSeraph/indian_water_features/releases,GIS layers; mirror released Nov 2024,High,Official geometry obtained through a public mirror because indiawris.gov.in was unreachable. Dam status fields are dated.
+BM,"Bharatmaps (NIC, Govt. of India) named canals layer",https://github.com/ramSeraph/indian_water_features/releases/tag/irrigation,GIS layer; mirror released Nov 2024,High,Includes canals that are planned or only partly built.
+WRIS-G,India-WRIS Wiki: Godavari basin,https://indiawris.gov.in/wiki/doku.php?id=godavari,Undated,High,Read as a search extract; the live site was unreachable.
+WRIS-K,India-WRIS Wiki: Krishna basin,https://indiawris.gov.in/wiki/doku.php?id=krishna,Undated,High,Read as a search extract; the live site was unreachable.
+WRIS-P,India-WRIS: Pennar Basin report,https://indiawris.gov.in/downloads/Pennar%20Basin.pdf,2014,High,Read as a search extract; the live site was unreachable.
+CWC,"Central Water Commission, Mahanadi & Eastern Rivers Organisation: basin details",https://www.cwc.gov.in/mero/about-basin,Undated,High,
+WRD40,AP Water Resources Department: basin-wise water allocation (40-basin table),https://www.scribd.com/doc/117691570/Basinwise-Water-Allocation,"Undated, before 2014",Medium,Third-party upload of a departmental table. Used for the 40-basin list and 75% dependable yield.
+APSAC-SKL,APSAC District Survey Report: Srikakulam,https://apsac.ap.gov.in/wp-content/uploads/2025/09/DSR-Reports/srikakulam.pdf,"DSR 2023, posted Sep 2025",High,26-district boundaries.
+APSAC-VZM,APSAC District Survey Report: Vizianagaram,https://apsac.ap.gov.in/wp-content/uploads/2025/09/DSR-Reports/vizianagaram.pdf,"DSR 2023, posted Sep 2025",High,26-district boundaries.
+APSAC-KKD,APSAC District Survey Report: Kakinada,https://apsac.ap.gov.in/wp-content/uploads/2025/09/DSR-Reports/Kakinada.pdf,"DSR 2023, posted Sep 2025",High,26-district boundaries.
+APSAC-ELR,APSAC District Survey Report: Eluru,https://apsac.ap.gov.in/wp-content/uploads/2025/09/DSR-Reports/Eluru.pdf,"DSR 2023, posted Sep 2025",High,26-district boundaries.
+APSAC-PKM,APSAC District Survey Report: Prakasam,https://apsac.ap.gov.in/wp-content/uploads/2025/09/DSR-Reports/prakasam.pdf,"DSR 2023, posted Sep 2025",High,"26-district boundaries, before Markapuram was formed."
+APSAC-NLR,APSAC District Survey Report: SPS Nellore,https://apsac.ap.gov.in/wp-content/uploads/2025/09/DSR-Reports/nellore.pdf,Posted Sep 2025,High,13-district boundaries.
+APSAC-KNL,APSAC District Survey Report: Kurnool,https://apsac.ap.gov.in/wp-content/uploads/2025/09/DSR-Reports/kurnool.pdf,"DSR 2023, posted Sep 2025",High,26-district boundaries.
+APSAC-KDP,APSAC District Survey Report: YSR Kadapa,https://apsac.ap.gov.in/wp-content/uploads/2025/09/DSR-Reports/kadapa.pdf,"DSR 2023, posted Sep 2025",High,26-district boundaries.
+APSAC-ANM,APSAC District Survey Report: Annamayya,https://apsac.ap.gov.in/wp-content/uploads/2025/09/DSR-Reports/Annamayya.pdf,"DSR 2023, posted Sep 2025",High,26-district boundaries. River lengths are those inside the old district.
+APSAC-PLD,APSAC District Survey Report: Palnadu,https://apsac.ap.gov.in/wp-content/uploads/2025/09/DSR-Reports/Palnadu.pdf,"DSR 2023, posted Sep 2025",High,26-district boundaries.
+GAZ,AP Revenue Dept. final notifications of 30 Dec 2025: Markapuram and Polavaram districts,https://en.wikipedia.org/wiki/List_of_districts_of_Andhra_Pradesh,Effective 31 Dec 2025,High,"The gazette PDFs could not be opened here. The mandal lists were checked through Wikipedia, which cites them."
+OSM,"OpenStreetMap contributors (ODbL): district boundaries, towns, newer reservoirs, Polavaram left canal",https://www.openstreetmap.org/copyright,Extracted 27 Dec 2026,Medium-High,District polygons passed the mandal check for all 28 districts.
+LGD,Local Government Directory mandal boundaries,https://github.com/ramSeraph/indian_admin_boundaries/releases,"Mirror, 26-district vintage",High,Seven or more recently split urban/rural mandals are still drawn as one.
+WP,Wikipedia river and project articles,https://en.wikipedia.org/wiki/Category:Rivers_of_Andhra_Pradesh,Read 27 Dec 2026,Medium,Used only where no official figure was reachable.
+WP-D,Wikipedia: List of dams and reservoirs in Andhra Pradesh,https://en.wikipedia.org/wiki/List_of_dams_and_reservoirs_in_Andhra_Pradesh,Read 27 Dec 2026,Medium,Storage figures not cross-checked against CWC unless stated.
+CMWSSB,Chennai Metro Water: Telugu Ganga reservoir levels,https://cmwssb.tn.gov.in/statistics/tgp%2021.htm,Read 27 Dec 2026,High,"Gross capacity of Srisailam, Somasila and Kandaleru."
+HT,"Hindustan Times, year-end review of AP",https://www.hindustantimes.com/india-news/andhra-records-progress-in-irrigation-industry-technology-and-welfare-in-2026-101798263519892.html,Dec 2026,Medium,Veligonda Phase I and Polavaram left canal status.
+NIE,The New Indian Express: Polavaram at 90.1% physical progress; Veligonda Phase I,https://www.newindianexpress.com/states/andhra-pradesh/2026/Oct/15/andhra-pradesh-polavaram-project-records-901-physical-growth,15 Oct 2026,Medium,
+GEN,General reference knowledge used in some one-line notes,,-,Medium,Not individually cited. Quiz questions do not use these notes.

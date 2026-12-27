@@ -1,0 +1,156 @@
+river,joins,bank,lon,lat,district,nearest_town,town_km
+Tungabhadra,Krishna,R,78.2485,15.9639,Nandyal,Nandikotkur,12
+Sabari,Godavari,L,81.2599,17.568,Polavaram,Velerupadu,5
+Musi (Krishna tributary),Krishna,L,79.6755,16.692,Palnadu,Dachepalli,13
+Sileru,Sabari,L,81.3917,17.8136,Polavaram,Chinturu,7
+Paleru (Krishna tributary),Krishna,L,80.1016,16.8226,NTR,Jaggayyapeta,8
+Kunderu (Kundu),Pennar (Penna),L,78.6882,14.6208,YSR Kadapa,Kamalapuram,3
+Chitravathi,Pennar (Penna),R,78.2346,14.8005,YSR Kadapa,Jammalamadugu,17
+Munneru,Krishna,L,80.3231,16.5941,Palnadu,Nandigama,20
+Papagni,Pennar (Penna),R,78.7011,14.6047,YSR Kadapa,Kamalapuram,3
+Dindi,Krishna,L,79.2104,16.3557,Palnadu,Macherla,27
+Sagileru,Pennar (Penna),L,79.1084,14.478,YSR Kadapa,Badvel,30
+Hundri (Handri),Tungabhadra,R,78.0332,15.8228,Kurnool,Kurnool,1
+Kinnerasani,Godavari,R,80.9027,17.6404,Polavaram,Velerupadu,39
+Bahuda (Cheyyeru),Cheyyeru,L,78.9979,13.987,YSR Kadapa,Rayachoty,28
+Yerrakalva,Enamadurru drain,R,81.6551,16.852,East Godavari,Nidadavolu,7
+Suvarnamukhi (Nagavali),Nagavali,R,83.6474,18.5907,Vizianagaram,Palakonda,11
+Tammileru,Budameru,L,81.2033,16.6332,Eluru,Kaikaluru,9
+Wyra,Munneru,L,80.3186,16.72,NTR,Nandigama,7
+Maddileru,Chitravathi,R,77.9276,14.5038,Sri Sathya Sai,Dharmavaram,24
+Cheyyeru,Pennar (Penna),R,79.1736,14.4304,YSR Kadapa,Rajampet,26
+Kattaleru,Wyra,L,80.3782,16.8163,NTR,Nandigama,11
+Mahendratanaya (Vamsadhara tributary),Vamsadhara,L,83.9814,18.7183,Srikakulam,Pathapatnam,12
+Jayamangali,Pennar (Penna),L,77.4915,13.9063,Sri Sathya Sai,Hindupur,8
+Mandavya,Cheyyeru,L,79.009,14.1646,YSR Kadapa,Rajampet,16
+Kandaleru,Upputeru (Nellore),L,79.9788,14.1867,Nellore,Gudur,15
+Varaha,Sarada,R,82.8669,17.421,Anakapalli,Yelamanchili,14
+Boggeru,Pennar (Penna),L,79.6821,14.5934,Nellore,Atmakuru,7
+Vogeru Vagu,Nallamada Vagu,R,80.3209,16.0709,Guntur,Parchur,12
+Vegavathi,Suvarnamukhi (Nagavali),R,83.5798,18.6016,Vizianagaram,Rajam,18
+Pillaperu,Manneru,R,79.5809,15.0348,Nellore,Pamur,19
+Bhavanasi,Krishna,R,78.3117,16.0163,Nandyal,Nandikotkur,18
+Eddu Vagu,Krishna,R,80.2561,16.5888,Palnadu,Nandigama,20
+Vottigedda,Nagavali,L,83.6135,18.6474,Parvathipuram Manyam,Palakonda,16
+Pincha,Cheyyeru,R,78.9979,13.987,YSR Kadapa,Rayachoty,28
+Naguleru,Krishna,R,79.709,16.6899,Palnadu,Dachepalli,11
+Kumudavathi (Pennar),Pennar (Penna),L,77.4664,13.8198,Sri Sathya Sai,Hindupur,3
+Enamadurru drain,Budameru,L,81.4855,16.384,West Godavari,Bhimavaram,18
+Jhanjhavathi,Nagavali,R,83.4749,18.8646,Parvathipuram Manyam,Parvathipuram,10
+Ramileru,Budameru,L,81.0973,16.5845,Krishna,Kaikaluru,13
+Pampa,Thandava,R,82.6104,17.2922,Anakapalli,Payakaraopeta,10
+Chandravanka,Krishna,R,79.4194,16.5809,Palnadu,Macherla,12
+Kondaveeti Vagu,Krishna,R,80.4245,16.5785,Palnadu,Amaravati,12
+Chinna Hagari,Vedavathi (Hagari),L,77.0385,14.9424,Anantapuramu,Rayadurg,33
+Gunjana Vagu,Cheyyeru,R,79.2386,14.3599,YSR Kadapa,Rajampet,20
+Tigaleru,Gundlakamma,L,79.3869,15.9002,Markapuram,Markapur,21
+Vakkileru,Kunderu (Kundu),L,78.6045,14.926,YSR Kadapa,Proddatur,20
+Palmuleru Vagu,Godavari,L,81.4969,17.482,Polavaram,Velerupadu,26
+Patala,Sileru,L,82.548,18.428,Alluri Sitharama Raju,Araku Valley,36
+Jurreru,Kunderu (Kundu),R,78.3324,15.2394,Nandyal,Koilakuntla,2
+Garchi Vanka,Tungabhadra,R,77.0177,15.8296,Kurnool,Adoni,35
+Munimadugula Eru,Bhavanasi,R,78.4884,15.8561,Nandyal,Atmakuru,10
+Maldavi Vagu,Pennar (Penna),L,80.1364,14.5685,Nellore,Allur,15
+Baineru Vagu,Yerrakalva,,81.3925,17.0216,East Godavari,Jangareddygudem,15
+Pedda Eru,Papagni,R,78.4407,13.9817,Annamayya,Kadiri,33
+Mogamureru,Papagni,L,78.5286,14.4624,YSR Kadapa,Yerraguntla,19
+Gangadevipadu,Wyra,L,80.3805,17.0615,NTR,Gampalagudem,16
+Paleru,Kunderu (Kundu),L,78.461,15.4811,Nandyal,Nandyal,2
+Gonteru Drain,Budameru,L,81.5515,16.3735,West Godavari,Narasapuram,17
+Alleru Vagu,Yerrakalva,L,81.2236,17.1097,Eluru,Jangareddygudem,8
+Gumma Gedda,Nagavali,L,83.4924,18.8234,Parvathipuram Manyam,Parvathipuram,8
+Mamidi Kalva,Swarnamukhi,L,80.017,14.0118,Nellore,Nayudupeta,17
+Madi Revu,Yeleru,L,82.0346,17.4018,Polavaram,Addateegala,9
+Biraperu,Pennar (Penna),L,79.7348,14.579,Nellore,Atmakuru,13
+Katta Vanka,Vedavathi (Hagari),R,77.0627,15.3215,Kurnool,Guntakal,38
+Kushavati,Chitravathi,L,77.7409,13.888,Sri Sathya Sai,Penukonda,27
+Maddi Eru,Kunderu (Kundu),R,78.4417,15.6359,Nandyal,Nandyal,18
+Gal Eru,Kunderu (Kundu),L,78.4805,15.5197,Nandyal,Nandyal,5
+Puleti Vanka,Pennar (Penna),L,77.6842,14.931,Anantapuramu,Pamidi,10
+Konkeru,Gundlakamma,L,79.8415,15.99,Palnadu,Vinukonda,13
+Jilledubanda Eru,Maddileru,L,77.9687,14.4494,Sri Sathya Sai,Dharmavaram,27
+Pedda Vanka,Pennar (Penna),L,77.6927,14.9296,Anantapuramu,Pamidi,11
+Jampaleru,Gundlakamma,L,79.076,15.5757,Markapuram,Cumbum,4
+Sokal Eru,Sabari,L,81.3792,17.7257,Polavaram,Chinturu,3
+Nakka Vagu,Nallamada Vagu,L,80.3209,16.0709,Guntur,Parchur,12
+Pedda Vagu,Gundlakamma,L,79.2159,15.7218,Markapuram,Markapur,6
+Sarpa,Varaha,L,82.7098,17.5476,Anakapalli,Yelamanchili,15
+Gomukhi,Suvarnamukhi (Nagavali),L,83.3028,18.6996,Parvathipuram Manyam,Seethanagaram,9
+Pull Kalva,Swarnamukhi,R,79.9495,13.9659,Tirupati,Nayudupeta,8
+Pedda Vagu,Godavari,R,81.2751,17.5515,Eluru,Velerupadu,3
+Nallanda Vagu,Vogeru Vagu,L,80.2266,16.0787,Palnadu,Chilakaluripet,7
+Pedda Vagu,Krishna,R,80.6033,16.5074,NTR,Vijayawada,3
+Chakirevu Madugu,Upputeru (Nellore),L,79.7338,14.1248,Nellore,Gudur,12
+Maddula Eru,Kunderu (Kundu),L,78.4756,15.491,Nandyal,Nandyal,2
+Pageru,Pennar (Penna),R,78.6901,14.611,YSR Kadapa,Kamalapuram,3
+Inagaleru Nala,Musi (Prakasam),L,80.0417,15.3759,Prakasam,Tanguturu,4
+Handi Halla,Pennar (Penna),R,77.501,13.8944,Sri Sathya Sai,Hindupur,7
+Enumaleru,Sagileru,R,78.9272,15.2834,Markapuram,Giddalur,10
+Relli Gedda,Nagavali,R,83.8658,18.352,Srikakulam,Srikakulam,7
+Rallamadugu,Godavari,R,81.6674,17.1481,East Godavari,Kovvur,16
+Pamula Eru,Godavari,R,80.9224,17.6359,Polavaram,Velerupadu,37
+Kaigallu Eru,Palar,R,78.6794,12.9243,,Palamaneru,31
+Nakkala Khandi,Suddagedda,L,82.3001,17.1368,Kakinada,Pithapuram,5
+Ippala Vagu,Kattaleru,L,80.5539,17.0096,NTR,Gampalagudem,4
+Uppu Vagu,Pillaperu,L,79.5504,15.0211,Nellore,Pamur,17
+Dornapu Vagu,Gundlakamma,R,79.9776,15.6918,Prakasam,Medarametla,5
+Tummmala Vagu,Pennar (Penna),L,79.2853,14.4766,YSR Kadapa,Marripadu,24
+Padamata Vagu,Kattaleru,R,80.5446,17.0062,NTR,Gampalagudem,3
+Niva,Ponnai (Neeva),R,79.1576,13.25,Chittoor,Chittoor,8
+Nomagadda Vanka,Vedavathi (Hagari),R,76.9447,14.6087,Anantapuramu,Rayadurg,14
+Duvvaleru,Gundlakamma,L,79.4221,15.928,Prakasam,Markapur,26
+Somavati,Maddileru,L,78.1423,14.1386,Sri Sathya Sai,Kadiri,4
+Kandleru,Gundlakamma,L,79.5725,16.0037,Palnadu,Vinukonda,19
+Nakkala Drain,Godavari,R,81.814,16.4849,West Godavari,Razole,3
+Pala Handri,Hundri (Handri),R,77.8932,15.6278,Kurnool,Gudur,19
+Polrayu Drain,Budameru,R,81.2762,16.616,Eluru,Kaikaluru,10
+Pilleru Vagu,Krishna,R,79.9502,16.6341,Palnadu,Piduguralla,18
+Tigaleru,Kunderu (Kundu),R,78.482,14.9692,YSR Kadapa,Nossam,10
+Mada Vagu,Kondaveeti Vagu,L,80.3851,16.5412,Palnadu,Amaravati,14
+Bodderu,Sarada,R,82.9509,17.7758,Anakapalli,Anakapalli,11
+Atleru,Musi (Prakasam),R,79.893,15.4195,Prakasam,Tanguturu,18
+Gundlapaya Vagu,Sagileru,L,78.9384,15.115,YSR Kadapa,Porumamilla,13
+Pedda Vagu,Godavari,R,81.6418,17.2122,East Godavari,Kovvur,23
+Pulang Vagu,Cheyyeru,R,79.184,14.2641,Tirupati,Rajampet,8
+Dandi Vagu,Krishna,R,79.6454,16.6696,Palnadu,Gurazala,12
+Torrigadda Kalva,Godavari,L,81.7275,17.0742,East Godavari,Kovvur,6
+Donl Gedda,Yeleru,L,82.0908,17.3117,Kakinada,Yeleswaram,3
+Kotula Vagu,Budameru,L,80.6513,16.7144,NTR,Mylavaram,5
+Gostanadi Drain,Enamadurru drain,L,81.537,16.591,West Godavari,Bhimavaram,5
+Bondada Drain,Budameru,L,81.4299,16.4084,Krishna,Bantumilli,17
+Suguru Vanka Or Pedda Vagu,Tungabhadra,R,77.3727,15.9447,Kurnool,Yemmiganur,23
+Uppili Vanka,Swarnamukhi,R,79.4976,13.5993,Tirupati,Karakambadi,8
+Vangaperu,Chitravathi,L,77.7608,14.2641,Sri Sathya Sai,Puttaparthi,12
+Vainateyam Godavari,Godavari,L,81.8692,16.5999,Konaseema,Kothapeta,13
+Erra Vagu,Chandravanka,L,79.4997,16.4117,Palnadu,Macherla,10
+Pedda Gedda,Vegavathi,R,83.1232,18.5025,Parvathipuram Manyam,Salur,9
+Erra Vagu,Tungabhadra,R,77.0266,15.8369,Kurnool,Adoni,35
+Tokalapalle Drain,Budameru,L,81.3165,16.6143,Eluru,Akividu,7
+Vandaman Eru,Papagni,L,78.157,13.8637,Sri Sathya Sai,B. Kothakota,25
+Eduvampula Gedda,Champavathi,L,83.3696,18.2852,Vizianagaram,Gajapatinagaram,3
+Nakkala Kalava,Upputeru (Nellore),L,80.0563,14.2219,Nellore,Gudur,24
+Ganganeru,Mandavya,L,78.8702,14.1707,YSR Kadapa,Rayachoty,18
+Vakkara Vagu,Tungabhadra,R,78.0669,15.8215,Kurnool,Kurnool,3
+Tigaeru,Sagileru,L,79.0118,14.7371,YSR Kadapa,Badvel,5
+Yedulla Vagu,Kattaleru,L,80.5732,17.0351,NTR,Gampalagudem,7
+Venkatagiri Eru,Upputeru (Nellore),L,79.7338,14.1248,Nellore,Gudur,12
+Varva Kalava,Pennar (Penna),R,79.8176,14.5191,Nellore,Buchireddipalem,7
+Kuthal Eru,Pennar (Penna),R,77.7937,14.9005,Anantapuramu,Pamidi,22
+Pirchipadu Vanka,Pennar (Penna),R,78.7703,14.5793,YSR Kadapa,Chennur,3
+Paleti Vagu,Yerrakalva,L,81.5371,16.9482,West Godavari,Tadepallegudem,14
+Panchala Gedda,Nagavali,R,83.4461,18.9648,Parvathipuram Manyam,Parvathipuram,20
+Ramaih Vagu,Romperu,R,80.245,15.7298,Bapatla,Chirala,17
+Pedda Vanka,Pennar (Penna),L,78.0212,14.9218,Anantapuramu,Tadipatri,2
+Sayanna Gedda,Nagavali,R,83.8247,18.4035,Srikakulam,Amadalavalasa,8
+Pedda Kommileru Drain,Budameru,R,81.342,16.5391,Eluru,Akividu,6
+Makeru,Paleru (Prakasam),L,79.7253,15.345,Prakasam,Kandukur,24
+Chitravati Eru,Papagni,L,78.0981,13.6861,Annamayya,B. Kothakota,18
+Pedda Vanka,Hundri (Handri),R,77.945,15.6761,Kurnool,Gudur,18
+Chandra Vanka,Sabari,R,81.3841,17.7373,Polavaram,Chinturu,1
+Bugga Vanka,Pennar (Penna),R,78.8481,14.541,YSR Kadapa,Chennur,6
+Mala Gedda,Sarada,R,82.8804,17.4352,Anakapalli,Yelamanchili,13
+Takapun Gedda Nala,Gosthani,L,83.2999,18.0456,Vizianagaram,Vizianagaram,14
+Regada Kalva,Bahuda (Cheyyeru),R,78.5933,13.5589,Annamayya,Madanapalle,10
+Kalleti Vagu,Pennar (Penna),R,79.2853,14.4766,YSR Kadapa,Marripadu,24
+Vakkileru Nala,Pennar (Penna),L,78.7592,14.5978,YSR Kadapa,Chennur,5
+Satyavati,Bahuda (Cheyyeru),L,78.8206,13.8378,Annamayya,Pileru,24

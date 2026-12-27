@@ -1,0 +1,1078 @@
+id,name,aliases,wris_name,wris_objectid,type,basin_no,basin,basin_inferred,parent_id,parent,bank,published_length_km,mapped_length_km,mapped_length_in_ap_km,basin_area_sqkm,origin,origin_elev_m,mouth,states,districts,confluence_district,end_lon,end_lat,fact_source,status
+0,Godavari,Dakshina Ganga,Godavari,8460,Major river,20,Godavari,,,,,1465.0,1483.8,232.4,312812.0,"Trimbakeshwar, Nashik district, Maharashtra",1067.0,"Bay of Bengal, through the Gautami, Vasishta and Vainateya branches","Maharashtra, Telangana, Andhra Pradesh",Polavaram; Eluru (border); East Godavari; Konaseema; Kakinada; West Godavari (border),,82.2562,16.7105,WRIS-G,Verified
+1,Krishna,Krishnaveni,Krishna,30544,Major river,25,Krishna,,,,,1400.0,1360.2,355.6,258948.0,"Near Jor village, just north of Mahabaleshwar, Satara district, Maharashtra",1337.0,"Bay of Bengal, near Hamsaladeevi and Nagayalanka","Maharashtra, Karnataka, Telangana, Andhra Pradesh",Nandyal (border); Markapuram; Palnadu (border); NTR (border); Guntur; Krishna; Bapatla (border),,80.8295,15.7111,WRIS-K,Verified
+2,Pennar (Penna),"Uttara Pinakini, Penneru, Penna",Pennar,19824,Major river,34,Pennar,,,,,597.0,603.1,533.3,55213.0,"Chenna Kesava hill, Nandi range, Chikkaballapura district, Karnataka",,"Bay of Bengal at Utukuru, Nellore district","Karnataka, Andhra Pradesh",Sri Sathya Sai; Anantapuramu; YSR Kadapa; Tirupati; Nellore,,80.1538,14.5709,WRIS-P,Verified
+3,Tungabhadra,Pampa (ancient name),Tungabhadra,25423,Main river or long tributary,25,Krishna,,1.0,Krishna,right,531.0,552.5,90.6,71417.0,"Formed at Koodli, Karnataka, where the Tunga meets the Bhadra",,,"Karnataka, Telangana, Andhra Pradesh",Kurnool (border); Nandyal (border),Nandyal,78.2485,15.9639,WP,Partly verified
+4,Ponnaiyar,"South Pennar, Dakshina Pinakini, Thenpennai",Ponnaiyar,27745,Main river or long tributary,40,Ponnaiyar,,,,,,354.9,0.0,,"Nandi hills, Karnataka",,"Bay of Bengal near Cuddalore, Tamil Nadu","Karnataka, Tamil Nadu (with a tiny catchment in AP)",,,79.2522,11.9477,WRD40,Partly verified
+5,Sabari,Kolab (in Odisha),Kolab/ Sabari,13872,Main river or long tributary,20,Godavari,,0.0,Godavari,left,418.0,445.5,33.5,20427.0,"Sinkaram hill range, Eastern Ghats, Odisha",1370.0,,"Odisha, Chhattisgarh, Andhra Pradesh",Polavaram,Polavaram,81.2599,17.568,WP,Partly verified
+6,Palar,,Palar,27663,Main river or long tributary,39,Palar,,,,,348.0,320.8,44.0,17711.0,"Nandi hills, Chikkaballapura district, Karnataka",900.0,"Bay of Bengal at Vayalur, Tamil Nadu","Karnataka, Andhra Pradesh, Tamil Nadu",Chittoor,,80.1495,12.4682,WP,Partly verified
+7,Vedavathi (Hagari),"Pedda Hagari, Hagari",Hagari Or Vedavati,27065,Main river or long tributary,25,Krishna,,3.0,Tungabhadra,right,,404.2,94.8,,"Baba Budangiri hills, Western Ghats, Karnataka",,,"Karnataka, Andhra Pradesh",Anantapuramu; Kurnool (border),,76.9255,15.7355,WP,Partly verified
+8,Musi (Krishna tributary),Moosi,Musi,30552,Main river or long tributary,25,Krishna,,1.0,Krishna,left,,296.2,0.0,,,,,Telangana,,Palnadu,79.6755,16.692,WRIS-K,Partly verified
+9,Sileru,Machkund (upper course),Sileru/Machukund,27128,Main river or long tributary,20,Godavari,,5.0,Sabari,left,,195.3,74.3,,"Eastern Ghats of Andhra Pradesh, as the Machkund",,,"Andhra Pradesh, Odisha",Alluri Sitharama Raju; Polavaram (border),Polavaram,81.3917,17.8136,WP,Partly verified
+10,Vamsadhara,Banshadhara,Vamsadhara,26996,Main river or long tributary,5,Vamsadhara,,,,,254.0,287.0,107.9,10830.0,"Near Lanjigarh, Kalahandi district, Odisha",,Bay of Bengal at Kalingapatnam,"Odisha, Andhra Pradesh",Parvathipuram Manyam (border); Srikakulam,,84.1316,18.341,CWC,Verified
+11,Gundlakamma,,Gundlakamma,26997,Main river or long tributary,27,Gundlakamma,,,,,200.0,281.8,281.8,,"Near Gundla Konda, eastern Nallamala slopes, Nandyal district",971.0,"Bay of Bengal at Devarampadu, Prakasam district",Andhra Pradesh,Nandyal; Markapuram; Prakasam; Palnadu,,80.2263,15.5359,APSAC-PKM,Verified
+12,Nagavali,Langulya,Nagavali,17600,Main river or long tributary,6,Nagavali,,,,,256.0,250.4,129.2,9510.0,"Near Lakhbahal, Kalahandi district, Odisha",1300.0,"Bay of Bengal at Mofuzbandar, near Srikakulam","Odisha, Andhra Pradesh",Parvathipuram Manyam (border); Vizianagaram (border); Srikakulam,,83.9326,18.2171,CWC,Verified
+13,Paleru (Krishna tributary),"Palleru, Palair",Palleru,28339,Main river or long tributary,25,Krishna,,1.0,Krishna,left,,180.0,29.7,,,,,"Telangana, Andhra Pradesh",NTR,NTR,80.1016,16.8226,WRIS,Partly verified
+14,Kunderu (Kundu),"Kundu, Kumudvathi",Kunderu,14559,Main river or long tributary,34,Pennar,,2.0,Pennar (Penna),left,215.0,222.0,222.0,,"Uppalapadu, Orvakal mandal, Kurnool district",,,Andhra Pradesh,Kurnool; Nandyal; YSR Kadapa,YSR Kadapa,78.6882,14.6208,WP,Partly verified
+15,Chitravathi,Chitravati,Chitravati,5139,Main river or long tributary,34,Pennar,,2.0,Pennar (Penna),right,,220.8,170.5,5908.0,"Near Chikkaballapur, Karnataka",,,"Karnataka, Andhra Pradesh",Sri Sathya Sai; YSR Kadapa; Anantapuramu,YSR Kadapa,78.2346,14.8005,WP,Partly verified
+16,Munneru,"Muneru, Muniyeru",Muneru,17365,Main river or long tributary,25,Krishna,,1.0,Krishna,left,,212.8,60.0,,,,,"Telangana, Andhra Pradesh",NTR; Palnadu,Palnadu,80.3231,16.5941,WRIS-K,Partly verified
+17,Budameru,,Budameru,3843,Main river or long tributary,24,Budameru,,,,,,202.9,202.9,,,,"Kolleru Lake, then the Upputeru to the Bay of Bengal",Andhra Pradesh,NTR; Krishna; Eluru; West Godavari (border),,81.555,16.3639,WRIS,Partly verified
+18,Papagni,Papaghni,Papagni,19357,Main river or long tributary,34,Pennar,,2.0,Pennar (Penna),right,200.0,200.0,160.0,8250.0,"Nandi hills, Chikkaballapur district, Karnataka",,,"Karnataka, Andhra Pradesh",Annamayya; Sri Sathya Sai; YSR Kadapa,YSR Kadapa,78.7011,14.6047,WP,Partly verified
+19,Dindi,,Dindi,27080,Main river or long tributary,25,Krishna,,1.0,Krishna,left,,185.9,0.0,,,,,Telangana,,Palnadu,79.2104,16.3557,WRIS,Partly verified
+20,Swarnamukhi,Mogaleru,Swarnamukhi,24038,Main river or long tributary,35,Swarnamukhi,,,,,130.0,172.6,172.5,3225.0,"Eastern Ghats near Pakala, Tirupati district",300.0,Bay of Bengal in Tirupati district,Andhra Pradesh,Tirupati; Nellore (border),,80.1414,14.0767,WP,Partly verified
+21,Sagileru,,Sagileru,21552,Main river or long tributary,34,Pennar,,2.0,Pennar (Penna),left,,158.8,158.8,,,,,,Markapuram; YSR Kadapa,YSR Kadapa,79.1084,14.478,WRIS-P,Partly verified
+22,Manneru,,Manneru,16413,Main river or long tributary,31,Manneru,,,,,,143.2,143.2,,,,"Bay of Bengal, near Singarayakonda",Andhra Pradesh,Markapuram; Nellore; Prakasam,,80.0822,15.1851,WRIS,Partly verified
+23,Hundri (Handri),"Hindri, Handri",Hindri,9581,Main river or long tributary,25,Krishna,,3.0,Tungabhadra,right,,132.2,132.2,,,,,,Kurnool,Kurnool,78.0332,15.8228,APSAC-KNL,Partly verified
+24,Sarada,,Sarada,22086,Main river or long tributary,14,Sarada,,,,,122.0,132.0,132.0,2665.0,Eastern Ghats (Madugula hills),1000.0,"Bay of Bengal near Rambilli, Anakapalli district",Andhra Pradesh,Alluri Sitharama Raju; Anakapalli,,82.8692,17.4171,CWC,Verified
+25,Yeleru,Eleru,Eleru or Pedda or Kanne Eru,27127,Main river or long tributary,19,Yeleru,,,,,,128.6,128.6,,"Near Puttakota reserve forest, Koyyuru mandal, Alluri Sitharama Raju district",,Bay of Bengal in Kakinada district,Andhra Pradesh,Polavaram; Kakinada,,82.2653,17.1097,APSAC-KKD,Verified
+26,Koundinya,Kaundinya,Kaundinya,12554,Main river or long tributary,39,Palar,,6.0,Palar,left,,123.5,92.1,,,,,"Andhra Pradesh, Tamil Nadu",Annamayya; Chittoor,,78.9312,12.9168,APSAC-ANM,Partly verified
+27,Kinnerasani,Kinnarasani,Kinnarasani,13654,Main river or long tributary,20,Godavari,,0.0,Godavari,right,,123.1,3.7,,,,,,Eluru (border),Polavaram,80.9027,17.6404,WRIS,Partly verified
+28,Musi (Prakasam),"Moosy, Musi",Musi,17466,Main river or long tributary,29,Musi,,,,,112.0,120.8,120.8,,"Near Gotlagattu, Veligonda hills",200.0,"Bay of Bengal near Madanur, Kothapatnam mandal",Andhra Pradesh,Markapuram (border); Prakasam,,80.0995,15.3244,WP,Partly verified
+29,Kalangi,Kalangi Nadi,Kalangi,11262,Main river or long tributary,36,Kalangi,,,,,,120.7,112.5,,,,Pulicat Lake,Andhra Pradesh,Tirupati,,80.2918,13.4402,WRIS,Partly verified
+30,Araniar,"Arani, Araniyar",Arani,712,Main river or long tributary,37,Araniar,,,,,108.0,116.3,55.3,1535.0,"Sadasivakonda, eastern slopes of the Eastern Ghats",1040.0,Pulicat Lake,"Andhra Pradesh, Tamil Nadu",Tirupati; Chittoor,,80.2932,13.4004,WP,Partly verified
+31,Bahuda (Cheyyeru),Bahuda of Rayalaseema,Bahuda R,1321,Main river or long tributary,34,Pennar,,44.0,Cheyyeru,left,,112.6,110.8,,,,,,Annamayya; YSR Kadapa,YSR Kadapa,78.9979,13.987,APSAC-ANM,Partly verified
+32,Gosthani,Gostani,Gosthani,8745,Main river or long tributary,10,Gosthani,,,,,120.0,108.7,108.7,,Ananthagiri hills; flows through the Borra Caves,,Bay of Bengal at Bheemunipatnam,Andhra Pradesh,Alluri Sitharama Raju; Vizianagaram; Visakhapatnam,,83.4584,17.9156,WP,Partly verified
+33,Paleru (Prakasam),,Paleru,19019,Main river or long tributary,30,Paleru,,,,,,107.6,107.6,,,,Bay of Bengal,Andhra Pradesh,Markapuram; Prakasam,,80.0962,15.3122,WRIS,Partly verified
+34,Yerrakalva,"Errakalva, Yerra Kalava",Yerra Kalava,26566,Main river or long tributary,21,Yerrakalva,,63.0,Enamadurru drain,right,,108.1,108.1,,"Hills on the Telangana border, Eluru district",,,"Telangana, Andhra Pradesh",Eluru; East Godavari; West Godavari (border),East Godavari,81.6551,16.852,APSAC-ELR,Verified
+35,Suvarnamukhi (Nagavali),,Suvarnamukhi,24022,Main river or long tributary,6,Nagavali,,12.0,Nagavali,right,,105.0,101.7,,Hills of Salur mandal,,,Andhra Pradesh,Parvathipuram Manyam; Vizianagaram,Vizianagaram,83.6474,18.5907,WP,Partly verified
+36,Tammileru,Thammileru,Tammileru,24237,Main river or long tributary,22,Tammileru,,17.0,Budameru,left,,102.9,79.6,,,,Kolleru Lake,"Telangana, Andhra Pradesh",Eluru,Eluru,81.2033,16.6332,WP,Partly verified
+37,Wyra,Wira,Wyra,26483,Main river or long tributary,25,Krishna,,16.0,Munneru,left,,99.7,18.2,,,,,"Telangana, Andhra Pradesh",NTR,NTR,80.3186,16.72,WRIS,Partly verified
+38,Thandava,Tandava,Tandava,24255,Main river or long tributary,16,Thandava,,,,,,98.8,98.8,,"Near Bointi reserve forest, G.K. Veedhi mandal, Alluri Sitharama Raju district",,"Bay of Bengal at Pentakota, Payakaraopeta mandal",Andhra Pradesh,Alluri Sitharama Raju; Anakapalli; Kakinada,,82.611,17.2915,APSAC-KKD,Verified
+39,Kushasthali (Kosasthalaiyar),"Kosasthalaiyar, Kortalaiyar, Korttalaiyar",Korttalaiyar,14086,Main river or long tributary,38,Kushasthali (Kortalaiyar),,,,,136.0,98.1,0.0,,,,"Bay of Bengal at Ennore, Tamil Nadu","Andhra Pradesh, Tamil Nadu",,,80.3297,13.234,WP,Partly verified
+40,Bahuda,,Bahuda,27645,Main river or long tributary,1,Bahuda,,,,,,97.0,21.0,,"Eastern Ghats, Odisha",,"Bay of Bengal at Bhurjapadu, Ichchapuram mandal","Odisha, Andhra Pradesh",Srikakulam,,84.7946,19.125,APSAC-SKL,Verified
+41,Ponnai (Neeva),"Neeva, Niva",Ponnai,20309,Main river or long tributary,39,Palar,,6.0,Palar,left,,95.4,66.4,,,,,"Andhra Pradesh, Tamil Nadu",Chittoor; Tirupati,,79.2723,12.9315,WRIS,Partly verified
+42,Maddileru,Madduleru,Madduleru Rvier,15758,Main river or long tributary,34,Pennar,,15.0,Chitravathi,right,,91.4,91.4,,,,,,Sri Sathya Sai,Sri Sathya Sai,77.9276,14.5038,WRIS,Partly verified
+43,Nagari,Kushasthali (upper course),Nagari,17591,Main river or long tributary,38,Kushasthali (Kortalaiyar),,39.0,Kushasthali (Kosasthalaiyar),left,,88.9,46.1,,,,,"Andhra Pradesh, Tamil Nadu",Chittoor,,79.8281,13.1703,WP,Partly verified
+44,Cheyyeru,Bahuda (upper course),Cheyyeru,4592,Main river or long tributary,34,Pennar,,2.0,Pennar (Penna),right,87.0,88.8,88.8,7325.0,Formed where the Bahuda and the Pincha meet at Rayavaram,,,Andhra Pradesh,YSR Kadapa; Tirupati (border),YSR Kadapa,79.1736,14.4304,WP,Partly verified
+45,Kattaleru,,Kattaleru,12506,Main river or long tributary,25,Krishna,,37.0,Wyra,left,,87.7,34.4,,,,,,NTR,NTR,80.3782,16.8163,WRIS,Partly verified
+46,Champavathi,Champavati,Champavati,4219,Main river or long tributary,9,Champavathi,,,,,,87.1,87.1,1410.0,"Eastern Ghats, near Andra village",1200.0,Bay of Bengal near Konada,Andhra Pradesh,Alluri Sitharama Raju; Vizianagaram,,83.5568,18.0136,WP,Partly verified
+47,Mahendratanaya (Vamsadhara tributary),,Mahendratanaya,27564,Main river or long tributary,5,Vamsadhara,,10.0,Vamsadhara,left,90.0,86.9,23.4,,"Mahendragiri hills, Odisha",,,"Odisha, Andhra Pradesh",Srikakulam,Srikakulam,83.9814,18.7183,WP,Partly verified
+48,Jayamangali,Jayamangala,Jayamangali,10400,Main river or long tributary,34,Pennar,,2.0,Pennar (Penna),left,,84.5,14.5,,,,,"Karnataka, Andhra Pradesh",Sri Sathya Sai,Sri Sathya Sai,77.4915,13.9063,WRIS-P,Partly verified
+49,Mandavya,Mandavi,Mandavi,16228,Main river or long tributary,34,Pennar,,44.0,Cheyyeru,left,,84.0,84.0,,,,,,Annamayya; YSR Kadapa,YSR Kadapa,79.009,14.1646,APSAC-ANM,Partly verified
+50,Kandaleru,Kandleru,Kandleru R,11684,Main river or long tributary,32,Kandaleru,,56.0,Upputeru (Nellore),left,,82.0,82.0,,,,,Andhra Pradesh,Nellore,Nellore,79.9788,14.1867,WRIS,Partly verified
+51,Varaha,Vartha (WRIS name),Vartha,26128,Main river or long tributary,15,Varaha,,24.0,Sarada,right,,81.0,81.0,,,,,Andhra Pradesh,Alluri Sitharama Raju; Anakapalli,Anakapalli,82.8669,17.421,WRIS,Partly verified
+52,Boggeru,,Boggeru,3660,Main river or long tributary,34,Pennar,,2.0,Pennar (Penna),left,,80.1,80.1,,,,,,Nellore,Nellore,79.6821,14.5934,WRIS,Partly verified
+53,Vogeru Vagu,Ogeru,Vogaru Vagu,26283,Main river or long tributary,26,Romperu,,73.0,Nallamada Vagu,right,,79.6,79.6,,,,,,Palnadu; Prakasam; Guntur,Guntur,80.3209,16.0709,APSAC-PLD,Partly verified
+54,Vegavathi,Vegavati,Vegavati,26186,Main river or long tributary,6,Nagavali,,35.0,Suvarnamukhi (Nagavali),right,,78.8,78.8,,"Pachipenta hills, Pachipenta mandal",,,Andhra Pradesh,Parvathipuram Manyam; Vizianagaram,Vizianagaram,83.5798,18.6016,APSAC-VZM,Verified
+55,Pillaperu,Pilla Peru,Pillaperu Vagu,20123,Main river or long tributary,31,Manneru,,22.0,Manneru,right,,78.6,78.6,,,,,,Nellore,Nellore,79.5809,15.0348,WRIS,Partly verified
+56,Upputeru (Nellore),,Upputeru_Kolleru,25855,Other named river,33,Upputeru,,,,,,74.1,74.0,,,,"Bay of Bengal, near Krishnapatnam",Andhra Pradesh,Nellore,,80.1397,14.2484,APSAC-NLR,Partly verified
+57,Bhavanasi,,Bhavanasi,3095,Other named river,25,Krishna,,1.0,Krishna,right,,73.4,72.9,,,,,,Nandyal,Nandyal,78.3117,16.0163,WRIS,Partly verified
+58,Eddu Vagu,,Eddu Vagu,7185,Other named river,25,Krishna,,1.0,Krishna,right,,65.5,65.5,,,,,,Palnadu,Palnadu,80.2561,16.5888,APSAC-PLD,Partly verified
+59,Vottigedda,Votti Gedda,Votti Gedda_Nagavali,26291,Other named river,6,Nagavali,,12.0,Nagavali,left,,65.0,65.0,,,,,,Parvathipuram Manyam,Parvathipuram Manyam,83.6135,18.6474,APSAC-SKL,Partly verified
+60,Pincha,Pinchha,Pincha,20148,Other named river,34,Pennar,,44.0,Cheyyeru,right,,64.9,64.9,,,,,,Annamayya; YSR Kadapa,YSR Kadapa,78.9979,13.987,APSAC-ANM,Partly verified
+61,Naguleru,,Naguleru Vagu,17695,Other named river,25,Krishna,,1.0,Krishna,right,,64.7,64.7,,,,,,Palnadu,Palnadu,79.709,16.6899,APSAC-PLD,Partly verified
+62,Kumudavathi (Pennar),Kumadvati,Kumadvati R,14448,Other named river,34,Pennar,,2.0,Pennar (Penna),left,,61.6,2.6,,,,,"Karnataka, Andhra Pradesh",Sri Sathya Sai,Sri Sathya Sai,77.4664,13.8198,WRIS-P,Partly verified
+63,Enamadurru drain,Yanamadurru drain,Enamadurru Drain,7232,Other named river,21,Yerrakalva,,17.0,Budameru,left,,61.2,61.2,,,,,,East Godavari (border); West Godavari,West Godavari,81.4855,16.384,APSAC-ELR,Partly verified
+64,Jhanjhavathi,"Janjavathi, Jhanjabati",Janjhavat,10271,Other named river,6,Nagavali,,12.0,Nagavali,right,,55.9,8.7,,,,,"Odisha, Andhra Pradesh",Parvathipuram Manyam,Parvathipuram Manyam,83.4749,18.8646,WRIS,Partly verified
+65,Ramileru,,Ramileru Vagu,20802,Other named river,23,Ramileru,,17.0,Budameru,left,,52.0,52.0,,,,Kolleru Lake,,Eluru; Krishna,Krishna,81.0973,16.5845,APSAC-ELR,Partly verified
+66,Mahendratanaya (independent),Madala (WRIS name),Madala,15731,Other named river,2,Mahendratanaya,,,,,,49.0,33.9,,,,,"Odisha, Andhra Pradesh",Srikakulam,,84.5953,18.8763,WRD40,Partly verified
+67,Suddagedda,Pedda Eru (WRIS name),Pedda Eru,27758,Other named river,18,Suddagedda,,,,,,48.8,48.7,,"Near Vatangi reserve forest, Rajavommangi mandal",,Bay of Bengal near Kothapalle,Andhra Pradesh,Kakinada,,82.3504,17.0889,APSAC-KKD,Partly verified
+68,Pampa,Pampa Nadi,Pampa N,19115,Other named river,17,Pampa,,38.0,Thandava,right,,46.3,46.3,,"Near Lododdi reserve forest, Rajavommangi mandal",,"Bay of Bengal near Payakaraopeta, with the Thandava",Andhra Pradesh,Kakinada; Anakapalli,Anakapalli,82.6104,17.2922,APSAC-KKD,Verified
+69,Garibula Gedda,Naupada drainage,Garibula Gedda,7861,Other named river,4,Naupada drainage,,,,,,45.9,45.9,,,,,,Srikakulam,,84.2733,18.5158,WRIS,Partly verified
+70,Chandravanka,Chandravanka Vagu,Chandravanka,28050,Other named river,25,Krishna,,1.0,Krishna,right,,45.6,45.6,,,,,,Markapuram; Palnadu,Palnadu,79.4194,16.5809,APSAC-PLD,Partly verified
+71,Peddagedda,Pedda Gedda,Pedda Gedda,27123,Other named river,7,Peddagedda,,,,,,45.2,45.2,,,,,,Vizianagaram (border); Srikakulam,,83.8074,18.155,APSAC-SKL,Partly verified
+72,Kondaveeti Vagu,Kondaviti Vagu,Kondaviti Vagu,13974,Other named river,25,Krishna,,1.0,Krishna,right,,42.2,42.2,,,,,,Guntur; Palnadu,Palnadu,80.4245,16.5785,APSAC-PLD,Partly verified
+73,Nallamada Vagu,Romperu system,Nallamada Vagu,17877,Other named river,26,Romperu,,,,,,38.3,38.3,,,,,,Guntur; Bapatla,,80.5375,15.8506,WRIS,Partly verified
+74,Kandivalasagedda,Kandivalasa,Kandlvalasa,11686,Other named river,8,Kandivalasagedda,,,,,,37.9,37.9,,,,,,Vizianagaram; Srikakulam (border),,83.6648,18.0847,APSAC-SKL,Partly verified
+75,Naravagedda,"Narvagedda, Meghadrigedda",Narava Gedda,18049,Other named river,12,Narvagedda,,,,,,33.1,28.1,,,,,,Anakapalli; Visakhapatnam,,83.2992,17.688,WRIS,Partly verified
+76,Mudugandi Eru,,Mudugandi Eru,17264,Other named river,28,Minor drainages between Gundlakamma and Musi,,,,,,30.0,30.0,,,,,,Prakasam,,80.2045,15.5075,WRIS,Partly verified
+77,Romperu,,Romperu R,21313,Other named river,26,Romperu,,,,,,22.0,22.0,,,,,,Bapatla,,80.261,15.6542,WRIS,Partly verified
+78,Marikavalasa Gedda,Mathurwada drainage,Marikavalasa Gedda,16542,Other named river,11,Mathurwada,,,,,,18.9,18.9,,,,,,Visakhapatnam,,83.404,17.8416,WRIS,Partly verified
+79,Borramma Gedda,Anakapalli minor drainage,Borramma or Gedda,29774,Other named river,13,Anakapalli minor drainages,,,,,,13.7,13.7,,,,,,Anakapalli; Visakhapatnam,,83.208,17.6457,WRIS,Partly verified
+80,Suvarnamukhi,,Suvarnamukhi,27307,Local stream,25,Krishna,,7.0,Vedavathi (Hagari),right,,95.8,11.5,,,,,,Sri Sathya Sai,,76.7136,13.9924,WRIS,Course and name from WRIS only
+81,Chinna Hagari,,Chinna Hagari,5016,Local stream,25,Krishna,,7.0,Vedavathi (Hagari),left,,113.0,26.8,,,,,,Anantapuramu,Anantapuramu,77.0385,14.9424,WRIS,Course and name from WRIS only
+82,Gunjana Vagu,,Gunjana Vagu,9010,Local stream,34,Pennar,,44.0,Cheyyeru,right,,85.7,85.7,,,,,,Tirupati; YSR Kadapa,YSR Kadapa,79.2386,14.3599,WRIS,Course and name from WRIS only
+83,Tigaleru,,Tigaleru R,24881,Local stream,27,Gundlakamma,,11.0,Gundlakamma,left,,77.4,77.4,,,,,,Markapuram,Markapuram,79.3869,15.9002,WRIS,Course and name from WRIS only
+84,Vakkileru,,Vakkileru R,26010,Local stream,34,Pennar,,14.0,Kunderu (Kundu),left,,75.1,75.1,,,,,,Nandyal; YSR Kadapa,YSR Kadapa,78.6045,14.926,WRIS,Course and name from WRIS only
+85,Palmuleru Vagu,,Palmuleru Vagu,19065,Local stream,20,Godavari,,0.0,Godavari,left,,73.4,73.4,,,,,,Polavaram,Polavaram,81.4969,17.482,WRIS,Course and name from WRIS only
+86,Patala,,Patala,19547,Local stream,20,Godavari,,9.0,Sileru,left,,73.1,36.1,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.548,18.428,WRIS,Course and name from WRIS only
+87,Jurreru,,Jurreru,10876,Local stream,34,Pennar,,14.0,Kunderu (Kundu),right,,73.1,73.1,,,,,,Nandyal,Nandyal,78.3324,15.2394,WRIS,Course and name from WRIS only
+88,Budugedda Revu,,Budugedda Revu,3875,Local stream,20,Godavari,,156.0,Pala Eru,left,,67.8,50.7,,,,,,Alluri Sitharama Raju,,82.2367,18.094,WRIS,Course and name from WRIS only
+89,Tungabhadra Drain,,Tungabhadra Drain,25422,Local stream,26,Romperu,yes,,,,,67.5,67.5,,,,,,Guntur; Bapatla,,80.6386,15.8778,WRIS,Course and name from WRIS only
+90,Garchi Vanka,,Garchi Vanka,7818,Local stream,25,Krishna,,3.0,Tungabhadra,right,,67.3,40.3,,,,,,Kurnool,Kurnool,77.0177,15.8296,WRIS,Course and name from WRIS only
+91,Munimadugula Eru,,Munimadugula Eru,17375,Local stream,25,Krishna,,57.0,Bhavanasi,right,,65.0,65.0,,,,,,Nandyal,Nandyal,78.4884,15.8561,WRIS,Course and name from WRIS only
+92,Maldavi Vagu,,Maldavi Vagu,16067,Local stream,34,Pennar,,2.0,Pennar (Penna),left,,64.3,64.3,,,,,,Nellore,Nellore,80.1364,14.5685,WRIS,Course and name from WRIS only
+93,Baineru Vagu,,Baineru Vagu,1350,Local stream,21,Yerrakalva,,34.0,Yerrakalva,,,62.9,62.9,,,,,,Eluru; East Godavari,East Godavari,81.3925,17.0216,WRIS,Course and name from WRIS only
+94,Pedda Eru,,Pedda Eru,19770,Local stream,34,Pennar,,18.0,Papagni,right,,62.4,62.4,,,,,,Annamayya,Annamayya,78.4407,13.9817,WRIS,Course and name from WRIS only
+95,Paideru Nala,,Paideru Nala,18908,Local stream,34,Pennar,,,,,,62.3,62.3,,,,,,Nellore,,80.1325,14.6841,WRIS,Course and name from WRIS only
+96,Mogamureru,,Mogamureru,17039,Local stream,34,Pennar,,18.0,Papagni,left,,61.5,61.5,,,,,,YSR Kadapa,YSR Kadapa,78.5286,14.4624,WRIS,Course and name from WRIS only
+97,Tullabhanga Drain,,Tullabhanga Drain,25371,Local stream,19,Yeleru,yes,,,,,61.1,61.1,,,,,,East Godavari; Konaseema; Kakinada,,82.2534,16.8844,WRIS,Course and name from WRIS only
+98,Upputeru,,Upputeru R,27610,Local stream,34,Pennar,yes,,,,,47.7,47.7,,,,,,Nellore; Prakasam,,79.917,15.1253,WRIS,Course and name from WRIS only
+99,Eleru,,Eleru R,27126,Local stream,19,Yeleru,,130.0,Bikkvolu Drain,left,,57.8,57.8,,,,,,Kakinada,Kakinada,82.1697,16.9545,WRIS,Course and name from WRIS only
+100,Gunderu Nala,,Gunderu Nala,8967,Local stream,25,Krishna,,,,,,57.7,57.7,,,,,,Krishna,,81.1965,16.1416,WRIS,Course and name from WRIS only
+101,Gunderu,,Gunderu R,8968,Local stream,24,Budameru,,196.0,Tokalapalle Drain,right,,57.3,57.3,,,,,,Eluru,Eluru,81.2993,16.6509,WRIS,Course and name from WRIS only
+102,Gangadevipadu,,Gangadevipadu,7672,Local stream,25,Krishna,,37.0,Wyra,left,,56.9,4.0,,,,,,NTR,NTR,80.3805,17.0615,WRIS,Course and name from WRIS only
+103,Pandam Eru,,Pandam Eru,19194,Local stream,34,Pennar,,343.0,Thadakal Eru,right,,56.2,56.2,,,,,,Sri Sathya Sai; Anantapuramu,Anantapuramu,77.608,14.7218,WRIS,Course and name from WRIS only
+104,Paleru,,Paleru R,19020,Local stream,34,Pennar,,14.0,Kunderu (Kundu),left,,56.1,56.1,,,,,,Nandyal,Nandyal,78.461,15.4811,WRIS,Course and name from WRIS only
+105,Gonteru Drain,,Gonteru Drain,8649,Local stream,24,Budameru,,17.0,Budameru,left,,55.9,55.9,,,,,,West Godavari,West Godavari,81.5515,16.3735,WRIS,Course and name from WRIS only
+106,Alleru Vagu,,Alleru Vagu,277,Local stream,21,Yerrakalva,,34.0,Yerrakalva,left,,55.6,29.0,,,,,,Eluru,Eluru,81.2236,17.1097,WRIS,Course and name from WRIS only
+107,Gumma Gedda,,Gumma Gedda,8918,Local stream,6,Nagavali,,12.0,Nagavali,left,,55.6,46.0,,,,,,Parvathipuram Manyam,Parvathipuram Manyam,83.4924,18.8234,WRIS,Course and name from WRIS only
+108,Mamidi Kalva,,Mamidi Kalva,16162,Local stream,35,Swarnamukhi,,20.0,Swarnamukhi,left,,55.5,55.5,,,,,,Tirupati; Nellore,Nellore,80.017,14.0118,WRIS,Course and name from WRIS only
+109,Madi Revu,,Madi Revu,28166,Local stream,19,Yeleru,,25.0,Yeleru,left,,37.0,37.0,,,,,,Polavaram,Polavaram,82.0346,17.4018,WRIS,Course and name from WRIS only
+110,Biraperu,,Biraperu,3530,Local stream,34,Pennar,,2.0,Pennar (Penna),left,,54.5,54.5,,,,,,Nellore,Nellore,79.7348,14.579,WRIS,Course and name from WRIS only
+111,Katta Vanka,,Katta Vanka,12504,Local stream,25,Krishna,,7.0,Vedavathi (Hagari),right,,54.0,41.0,,,,,,Anantapuramu; Kurnool,Kurnool,77.0627,15.3215,WRIS,Course and name from WRIS only
+112,Kushavati,,Kushavati,14750,Local stream,34,Pennar,,15.0,Chitravathi,left,,53.9,14.7,,,,,,Sri Sathya Sai,Sri Sathya Sai,77.7409,13.888,WRIS,Course and name from WRIS only
+113,Maddi Eru,,Maddi Eru,15750,Local stream,34,Pennar,,14.0,Kunderu (Kundu),right,,53.7,53.7,,,,,,Kurnool; Nandyal,Nandyal,78.4417,15.6359,WRIS,Course and name from WRIS only
+114,Uppu Drain,,Uppu Drain,25843,Local stream,25,Krishna,,,,,,53.6,53.6,,,,,,Bapatla,,80.7682,15.8724,WRIS,Course and name from WRIS only
+115,Gal Eru,,Gal Eru,7510,Local stream,34,Pennar,,14.0,Kunderu (Kundu),left,,53.0,53.0,,,,,,Nandyal,Nandyal,78.4805,15.5197,WRIS,Course and name from WRIS only
+116,Puleti Vanka,,Puleti Vanka,20413,Local stream,34,Pennar,,2.0,Pennar (Penna),left,,52.7,52.7,,,,,,Anantapuramu,Anantapuramu,77.6842,14.931,WRIS,Course and name from WRIS only
+117,Konkeru,,Konkeru,27846,Local stream,27,Gundlakamma,,11.0,Gundlakamma,left,,52.7,52.7,,,,,,Palnadu,Palnadu,79.8415,15.99,WRIS,Course and name from WRIS only
+118,Jilledubanda Eru,,Jilledubanda Eru,10651,Local stream,34,Pennar,,42.0,Maddileru,left,,52.5,52.5,,,,,,Sri Sathya Sai,Sri Sathya Sai,77.9687,14.4494,WRIS,Course and name from WRIS only
+119,Pedda Vanka,,Pedda Vanka,27103,Local stream,34,Pennar,,2.0,Pennar (Penna),left,,51.7,51.7,,,,,,Nandyal; Kurnool; Anantapuramu,Anantapuramu,77.6927,14.9296,WRIS,Course and name from WRIS only
+120,Jampaleru,,Jampaleru R,10167,Local stream,27,Gundlakamma,,11.0,Gundlakamma,left,,51.7,51.7,,,,,,Markapuram; Nandyal,Markapuram,79.076,15.5757,WRIS,Course and name from WRIS only
+121,Sokal Eru,,Sokal Eru,23366,Local stream,20,Godavari,,5.0,Sabari,left,,51.5,51.5,,,,,,Polavaram,Polavaram,81.3792,17.7257,WRIS,Course and name from WRIS only
+122,Madi Eru,,Madi Eru,15781,Local stream,19,Yeleru,,109.0,Madi Revu,right,,51.1,51.1,,,,,,Alluri Sitharama Raju; Polavaram,Polavaram,82.1831,17.5059,WRIS,Course and name from WRIS only
+123,Nakka Vagu,,Nakka Vagu,28064,Local stream,26,Romperu,,73.0,Nallamada Vagu,left,,50.9,50.9,,,,,,Palnadu; Guntur,Guntur,80.3209,16.0709,WRIS,Course and name from WRIS only
+124,Pedda Vagu,,Pedda Vagu,26777,Local stream,27,Gundlakamma,,11.0,Gundlakamma,left,,50.9,50.9,,,,,,Markapuram,Markapuram,79.2159,15.7218,WRIS,Course and name from WRIS only
+125,Paleteru,,Paleteru,19021,Local stream,34,Pennar,,715.0,Paleru Vanka,left,,50.6,48.5,,,,,,Sri Sathya Sai,Sri Sathya Sai,77.7582,14.4691,WRIS,Course and name from WRIS only
+126,Sarpa,,Sarpa,22212,Local stream,15,Varaha,,51.0,Varaha,left,,50.4,50.4,,,,,,Alluri Sitharama Raju (border); Anakapalli,Anakapalli,82.7098,17.5476,WRIS,Course and name from WRIS only
+127,Konda Vagu,,Konda Vagu,27774,Local stream,26,Romperu,yes,89.0,Tungabhadra Drain,right,,50.1,50.1,,,,,,Guntur,Guntur,80.5369,16.0154,WRIS,Course and name from WRIS only
+128,Gomukhi,,Gomukhi,8618,Local stream,6,Nagavali,,35.0,Suvarnamukhi (Nagavali),left,,49.6,40.6,,,,,,Parvathipuram Manyam,Parvathipuram Manyam,83.3028,18.6996,WRIS,Course and name from WRIS only
+129,Pull Kalva,,Pull Kalva,20428,Local stream,35,Swarnamukhi,,20.0,Swarnamukhi,right,,49.4,49.4,,,,,,Tirupati,Tirupati,79.9495,13.9659,WRIS,Course and name from WRIS only
+130,Bikkvolu Drain,,Bikkvolu Drain,3446,Local stream,19,Yeleru,,,,,,49.3,46.2,,,,,,East Godavari; Kakinada,,82.2715,16.9447,WRIS,Course and name from WRIS only
+131,Pedda Vagu,,Pedda Vagu,26779,Local stream,20,Godavari,,0.0,Godavari,right,,49.1,21.9,,,,,,Eluru,Eluru,81.2751,17.5515,WRIS,Course and name from WRIS only
+132,Alugu Vagu,,Alugu Vagu_Bundala Kavla,296,Local stream,34,Pennar,yes,340.0,Bundala Kavla,left,,48.9,48.9,,,,,,Nellore,Nellore,80.0492,14.7927,WRIS,Course and name from WRIS only
+133,Nallanda Vagu,,Nallanda Vagu,17879,Local stream,26,Romperu,,53.0,Vogeru Vagu,left,,48.7,48.7,,,,,,Palnadu,Palnadu,80.2266,16.0787,WRIS,Course and name from WRIS only
+134,Bodda Revu,,Bodda Revu,27916,Local stream,19,Yeleru,,255.0,Budida Gedda,right,,48.4,48.4,,,,,,Alluri Sitharama Raju; Polavaram,Polavaram,82.0184,17.6182,WRIS,Course and name from WRIS only
+135,Musali Madugu,,Musali Madugu,17460,Local stream,20,Godavari,,156.0,Pala Eru,left,,48.3,48.3,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.3484,18.042,WRIS,Course and name from WRIS only
+136,Ralla Vagu,,Ralla Vagu,20746,Local stream,27,Gundlakamma,,159.0,Duvvaleru,right,,48.2,48.2,,,,,,Markapuram,Markapuram,79.3632,16.0299,WRIS,Course and name from WRIS only
+137,Dodda Halla,,Dodda Halla,27027,Local stream,25,Krishna,,81.0,Chinna Hagari,left,,47.9,5.1,,,,,,Anantapuramu,Anantapuramu,76.8977,14.8723,WRIS,Course and name from WRIS only
+138,Pedda Vagu,,Pedda Vagu,26769,Local stream,25,Krishna,,1.0,Krishna,right,,47.8,47.8,,,,,,Guntur,NTR,80.6033,16.5074,WRIS,Course and name from WRIS only
+139,Chakirevu Madugu,,Chakirevu Madugu,4098,Local stream,33,Upputeru,,56.0,Upputeru (Nellore),left,,47.2,47.2,,,,,,Tirupati; Nellore (border),Nellore,79.7338,14.1248,WRIS,Course and name from WRIS only
+140,Maddula Eru,,Maddula Eru,15756,Local stream,34,Pennar,,14.0,Kunderu (Kundu),left,,46.3,46.3,,,,,,Nandyal,Nandyal,78.4756,15.491,WRIS,Course and name from WRIS only
+141,Pageru,,Pageru,18873,Local stream,34,Pennar,,2.0,Pennar (Penna),right,,46.1,46.1,,,,,,YSR Kadapa,YSR Kadapa,78.6901,14.611,WRIS,Course and name from WRIS only
+142,Inagaleru Nala,,Inagaleru N,9810,Local stream,29,Musi,,28.0,Musi (Prakasam),left,,45.9,45.9,,,,,,Prakasam,Prakasam,80.0417,15.3759,WRIS,Course and name from WRIS only
+143,Handi Halla,,Handi Halla,9261,Local stream,34,Pennar,,2.0,Pennar (Penna),right,,45.6,18.9,,,,,,Sri Sathya Sai,Sri Sathya Sai,77.501,13.8944,WRIS,Course and name from WRIS only
+144,Enumaleru,,Enumaleru R,7241,Local stream,34,Pennar,,21.0,Sagileru,right,,45.6,45.6,,,,,,Markapuram,Markapuram,78.9272,15.2834,WRIS,Course and name from WRIS only
+145,Relli Gedda,,Relli Gedda,21121,Local stream,6,Nagavali,,12.0,Nagavali,right,,45.2,45.2,,,,,,Vizianagaram; Srikakulam,Srikakulam,83.8658,18.352,WRIS,Course and name from WRIS only
+146,Rallamadugu,,Rallamadugu R,20749,Local stream,20,Godavari,,0.0,Godavari,right,,45.0,45.0,,,,,,East Godavari,East Godavari,81.6674,17.1481,WRIS,Course and name from WRIS only
+147,Pamula Eru,,Pamula Eru,19121,Local stream,20,Godavari,,0.0,Godavari,right,,44.9,5.8,,,,,,Eluru,Polavaram,80.9224,17.6359,WRIS,Course and name from WRIS only
+148,Kaigallu Eru,,Kaigallu Eru,11060,Local stream,39,Palar,,6.0,Palar,right,,44.4,19.7,,,,,,Chittoor,,78.6794,12.9243,WRIS,Course and name from WRIS only
+149,Nakkala Khandi,,Nakkala Khandi,17809,Local stream,18,Suddagedda,,67.0,Suddagedda,left,,43.5,43.5,,,,,,Kakinada,Kakinada,82.3001,17.1368,WRIS,Course and name from WRIS only
+150,Ippala Vagu,,Ippala Vagu,9857,Local stream,25,Krishna,,45.0,Kattaleru,left,,43.5,42.6,,,,,,Eluru; NTR,NTR,80.5539,17.0096,WRIS,Course and name from WRIS only
+151,Uppu Vagu,,Uppu Vagu_Pillaperu Vagu,25849,Local stream,31,Manneru,,55.0,Pillaperu,left,,43.4,43.4,,,,,,Nellore; Markapuram (border),Nellore,79.5504,15.0211,WRIS,Course and name from WRIS only
+152,Dornapu Vagu,,Dornapu Vagu,6834,Local stream,27,Gundlakamma,,11.0,Gundlakamma,right,,43.2,43.2,,,,,,Prakasam,Prakasam,79.9776,15.6918,WRIS,Course and name from WRIS only
+153,Tummmala Vagu,,Tummmala Vagu,25397,Local stream,34,Pennar,,2.0,Pennar (Penna),left,,42.8,42.8,,,,,,YSR Kadapa,YSR Kadapa,79.2853,14.4766,WRIS,Course and name from WRIS only
+154,Padamata Vagu,,Padamata Vagu,18832,Local stream,25,Krishna,,45.0,Kattaleru,right,,42.7,18.8,,,,,,NTR,NTR,80.5446,17.0062,WRIS,Course and name from WRIS only
+155,Niva,,Niva R,18524,Local stream,39,Palar,,41.0,Ponnai (Neeva),right,,42.6,42.6,,,,,,Chittoor,Chittoor,79.1576,13.25,WRIS,Course and name from WRIS only
+156,Pala Eru,,Pala Eru,18974,Local stream,20,Godavari,,9.0,Sileru,left,,42.6,9.4,,,,,,Alluri Sitharama Raju (border),,82.1263,18.1453,WRIS,Course and name from WRIS only
+157,Nomagadda Vanka,,Nomagadda Vanka,18549,Local stream,25,Krishna,,7.0,Vedavathi (Hagari),right,,42.6,35.3,,,,,,Anantapuramu,Anantapuramu,76.9447,14.6087,WRIS,Course and name from WRIS only
+158,Pedda Lanka Drain,,Pedda Lanka Drain,19778,Local stream,25,Krishna,yes,,,,,42.6,42.6,,,,,,Krishna (border); Eluru,,81.3996,16.3766,WRIS,Course and name from WRIS only
+159,Duvvaleru,,Duvvaleru R,7162,Local stream,27,Gundlakamma,,11.0,Gundlakamma,left,,42.5,42.5,,,,,,Markapuram,Prakasam,79.4221,15.928,WRIS,Course and name from WRIS only
+160,Somavati,,Somavati,23392,Local stream,34,Pennar,,42.0,Maddileru,left,,42.1,42.1,,,,,,Sri Sathya Sai,Sri Sathya Sai,78.1423,14.1386,WRIS,Course and name from WRIS only
+161,Kandleru,,Kandleru R,11683,Local stream,27,Gundlakamma,,11.0,Gundlakamma,left,,42.1,42.1,,,,,,Palnadu (border); Markapuram,Palnadu,79.5725,16.0037,WRIS,Course and name from WRIS only
+162,Nakkala Drain,,Nakkala Drain,17807,Local stream,20,Godavari,,0.0,Godavari,right,,42.1,42.1,,,,,,East Godavari; West Godavari,West Godavari,81.814,16.4849,WRIS,Course and name from WRIS only
+163,Pala Handri,,Pala Handri,18976,Local stream,25,Krishna,,23.0,Hundri (Handri),right,,41.7,41.7,,,,,,Nandyal; Kurnool,Kurnool,77.8932,15.6278,WRIS,Course and name from WRIS only
+164,Polrayu Drain,,Polrayu Drain,20295,Local stream,24,Budameru,,17.0,Budameru,right,,41.6,41.6,,,,,,Krishna; Eluru,Eluru,81.2762,16.616,WRIS,Course and name from WRIS only
+165,Pilleru Vagu,,Pilleru Vagu,20124,Local stream,25,Krishna,,1.0,Krishna,right,,41.6,41.6,,,,,,Palnadu,Palnadu,79.9502,16.6341,WRIS,Course and name from WRIS only
+166,Pedda Eru,,Pedda Eru,27759,Local stream,14,Sarada,,170.0,Bodderu,right,,41.3,41.3,,,,,,Alluri Sitharama Raju (border); Anakapalli,Anakapalli,82.9015,17.8412,WRIS,Course and name from WRIS only
+167,Tigaleru,,Tigaleru,24880,Local stream,34,Pennar,,14.0,Kunderu (Kundu),right,,40.9,40.9,,,,,,Nandyal; YSR Kadapa,YSR Kadapa,78.482,14.9692,WRIS,Course and name from WRIS only
+168,Mada Vagu,,Mada Vagu,15722,Local stream,25,Krishna,,72.0,Kondaveeti Vagu,left,,40.8,40.8,,,,,,Palnadu; Guntur,Palnadu,80.3851,16.5412,WRIS,Course and name from WRIS only
+169,Pulvendra Vanka,,Pulvendra Vanka,20443,Local stream,34,Pennar,,96.0,Mogamureru,right,,40.8,40.8,,,,,,Sri Sathya Sai; YSR Kadapa,YSR Kadapa,78.3654,14.4798,WRIS,Course and name from WRIS only
+170,Bodderu,,Bodderu,3639,Local stream,14,Sarada,,24.0,Sarada,right,,40.5,40.5,,,,,,Alluri Sitharama Raju (border); Anakapalli,Anakapalli,82.9509,17.7758,WRIS,Course and name from WRIS only
+171,Atleru,,Atleru,880,Local stream,29,Musi,,28.0,Musi (Prakasam),right,,40.4,40.4,,,,,,Prakasam,Prakasam,79.893,15.4195,WRIS,Course and name from WRIS only
+172,Gundlapaya Vagu,,Gundlapaya Vagu,8984,Local stream,34,Pennar,,21.0,Sagileru,left,,40.0,40.0,,,,,,Markapuram; YSR Kadapa,YSR Kadapa,78.9384,15.115,WRIS,Course and name from WRIS only
+173,Pedda Vagu,,Pedda Vagu,26781,Local stream,20,Godavari,,0.0,Godavari,right,,39.8,39.8,,,,,,Eluru,East Godavari,81.6418,17.2122,WRIS,Course and name from WRIS only
+174,Jilleru Vagu,,Jilleru Vagu,10652,Local stream,21,Yerrakalva,,106.0,Alleru Vagu,left,,39.4,39.4,,,,,,Eluru,Eluru,81.2345,17.1595,WRIS,Course and name from WRIS only
+175,Pulang Vagu,,Pulang Vagu,20409,Local stream,34,Pennar,,44.0,Cheyyeru,right,,39.2,39.2,,,,,,Tirupati; YSR Kadapa,Tirupati,79.184,14.2641,WRIS,Course and name from WRIS only
+176,Sakki Vagu,,Sakki Vagu,21696,Local stream,26,Romperu,,600.0,Kunderu Drain,left,,39.2,39.2,,,,,,Bapatla,Bapatla,80.3893,15.8793,WRIS,Course and name from WRIS only
+177,Dandi Vagu,,Dandi Vagu,28191,Local stream,25,Krishna,,1.0,Krishna,right,,39.1,39.0,,,,,,Palnadu,Palnadu,79.6454,16.6696,WRIS,Course and name from WRIS only
+178,Pedda Vanka,,Pedda Vanka,27100,Local stream,34,Pennar,,103.0,Pandam Eru,right,,39.0,37.3,,,,,,Sri Sathya Sai; Anantapuramu,Anantapuramu,77.5593,14.5585,WRIS,Course and name from WRIS only
+179,Pedda Vanka,,Pedda Vanka,27106,Local stream,25,Krishna,,163.0,Pala Handri,left,,38.7,38.7,,,,,,Kurnool,Kurnool,77.8749,15.5222,WRIS,Course and name from WRIS only
+180,Kal Ar,,Kal Ar,28243,Local stream,39,Palar,,6.0,Palar,right,,38.6,4.4,,,,,,Chittoor,,78.6131,12.6872,WRIS,Course and name from WRIS only
+181,Pedda Vanka,,Pedda Vanka,27105,Local stream,25,Krishna,,7.0,Vedavathi (Hagari),right,,38.6,29.2,,,,,,Anantapuramu,,77.0538,15.0763,WRIS,Course and name from WRIS only
+182,Torrigadda Kalva,,Torrigadda Kalva,25140,Local stream,20,Godavari,,0.0,Godavari,left,,38.5,38.5,,,,,,Kakinada; East Godavari,East Godavari,81.7275,17.0742,WRIS,Course and name from WRIS only
+183,Donl Gedda,,Donl Gedda,6806,Local stream,19,Yeleru,,25.0,Yeleru,left,,38.5,38.5,,,,,,Polavaram; Kakinada,Kakinada,82.0908,17.3117,WRIS,Course and name from WRIS only
+184,Kotula Vagu,,Kotula Vagu,27710,Local stream,24,Budameru,,17.0,Budameru,left,,38.3,38.3,,,,,,NTR,NTR,80.6513,16.7144,WRIS,Course and name from WRIS only
+185,Inukonda Kalva,,Inukonda Kalva,9850,Local stream,20,Godavari,,182.0,Torrigadda Kalva,right,,38.2,38.2,,,,,,Polavaram; East Godavari,East Godavari,81.7854,17.124,WRIS,Course and name from WRIS only
+186,Gostanadi Drain,,Gostanadi Drain,8744,Local stream,21,Yerrakalva,,63.0,Enamadurru drain,left,,38.1,38.1,,,,,,West Godavari,West Godavari,81.537,16.591,WRIS,Course and name from WRIS only
+187,Bondada Drain,,Bondada Drain,3714,Local stream,24,Budameru,,17.0,Budameru,left,,38.0,38.0,,,,,,West Godavari,Krishna,81.4299,16.4084,WRIS,Course and name from WRIS only
+188,Suguru Vanka Or Pedda Vagu,,Suguru Vanka Or Pedda Vagu,23623,Local stream,25,Krishna,,3.0,Tungabhadra,right,,37.9,37.8,,,,,,Kurnool,Kurnool,77.3727,15.9447,WRIS,Course and name from WRIS only
+189,Kondeleru Vagu,,Kondeleru Vagu,13976,Local stream,20,Godavari,,85.0,Palmuleru Vagu,right,,37.8,37.8,,,,,,Polavaram,Polavaram,81.5169,17.5084,WRIS,Course and name from WRIS only
+190,Uppili Vanka,,Uppili Vanka,25841,Local stream,35,Swarnamukhi,,20.0,Swarnamukhi,right,,37.7,37.7,,,,,,Tirupati,Tirupati,79.4976,13.5993,WRIS,Course and name from WRIS only
+191,Vangaperu,,Vangaperu,26064,Local stream,34,Pennar,,15.0,Chitravathi,left,,37.7,37.7,,,,,,Sri Sathya Sai,Sri Sathya Sai,77.7608,14.2641,WRIS,Course and name from WRIS only
+192,Vainateyam Godavari,,Vainateyam Godavari,25996,Local stream,20,Godavari,,0.0,Godavari,left,,37.6,37.4,,,,,,Konaseema,Konaseema,81.8692,16.5999,WRIS,Course and name from WRIS only
+193,Erra Vagu,,Erra Vagu,7260,Local stream,25,Krishna,,70.0,Chandravanka,left,,37.6,37.6,,,,,,Markapuram; Palnadu,Palnadu,79.4997,16.4117,WRIS,Course and name from WRIS only
+194,Pedda Gedda,,Pedda Gedda,27121,Local stream,6,Nagavali,,54.0,Vegavathi,right,,37.4,25.0,,,,,,Alluri Sitharama Raju (border); Parvathipuram Manyam,Parvathipuram Manyam,83.1232,18.5025,WRIS,Course and name from WRIS only
+195,Erra Vagu,,Erra Vagu,7261,Local stream,25,Krishna,,3.0,Tungabhadra,right,,37.1,34.8,,,,,,Kurnool,Kurnool,77.0266,15.8369,WRIS,Course and name from WRIS only
+196,Tokalapalle Drain,,Tokalapalle Drain,25078,Local stream,24,Budameru,,17.0,Budameru,left,,37.1,37.1,,,,,,Eluru,Eluru,81.3165,16.6143,WRIS,Course and name from WRIS only
+197,Vandaman Eru,,Vandaman Eru,26055,Local stream,34,Pennar,,18.0,Papagni,left,,36.9,4.8,,,,,,Sri Sathya Sai (border),Sri Sathya Sai,78.157,13.8637,WRIS,Course and name from WRIS only
+198,Kanuga Vanka,,Kanuga Vanka,11895,Local stream,34,Pennar,,462.0,Maruna Vanka,right,,36.5,36.5,,,,,,Nandyal; Anantapuramu,Anantapuramu,77.8671,15.0128,WRIS,Course and name from WRIS only
+199,Eduvampula Gedda,,Eduvampula Gedda,7194,Local stream,9,Champavathi,,46.0,Champavathi,left,,36.5,36.5,,,,,,Vizianagaram,Vizianagaram,83.3696,18.2852,WRIS,Course and name from WRIS only
+200,Nakkala Kalava,,Nakkala Kalava,17808,Local stream,33,Upputeru,,56.0,Upputeru (Nellore),left,,36.5,36.5,,,,,,Nellore,Nellore,80.0563,14.2219,WRIS,Course and name from WRIS only
+201,Chennavaram Vagu,,Chennavaram Vagu,4566,Local stream,25,Krishna,,308.0,Jarri Vagu,left,,36.2,36.2,,,,,,Markapuram; Palnadu,Palnadu,79.2691,16.3368,WRIS,Course and name from WRIS only
+202,Ganganeru,,Ganganeru,7684,Local stream,34,Pennar,,49.0,Mandavya,left,,36.0,36.0,,,,,,YSR Kadapa; Annamayya,YSR Kadapa,78.8702,14.1707,WRIS,Course and name from WRIS only
+203,Vakkara Vagu,,Vakkara Vagu,26008,Local stream,25,Krishna,,3.0,Tungabhadra,right,,35.9,35.9,,,,,,Kurnool,Kurnool,78.0669,15.8215,WRIS,Course and name from WRIS only
+204,Tigaeru,,Tigaeru R,24878,Local stream,34,Pennar,,21.0,Sagileru,left,,35.9,35.9,,,,,,YSR Kadapa,YSR Kadapa,79.0118,14.7371,WRIS,Course and name from WRIS only
+205,Yedulla Vagu,,Yedulla Vagu,26543,Local stream,25,Krishna,,45.0,Kattaleru,left,,35.9,14.4,,,,,,NTR,NTR,80.5732,17.0351,WRIS,Course and name from WRIS only
+206,Chinnagai Vanka,,Chinnagai Vanka,5033,Local stream,34,Pennar,,241.0,Bugga Vanka,right,,35.7,35.7,,,,,,YSR Kadapa,YSR Kadapa,78.8495,14.3852,WRIS,Course and name from WRIS only
+207,Venkatagiri Eru,,Venkatagiri Eru,26227,Local stream,33,Upputeru,,56.0,Upputeru (Nellore),left,,35.7,35.7,,,,,,Tirupati; Nellore,Nellore,79.7338,14.1248,WRIS,Course and name from WRIS only
+208,China Kandleru Vagu,,China Kandleru Vagu,4982,Local stream,27,Gundlakamma,,161.0,Kandleru,right,,35.6,35.6,,,,,,Palnadu; Markapuram,Markapuram,79.5368,16.1334,WRIS,Course and name from WRIS only
+209,Varva Kalava,,Varva Kalava,26135,Local stream,34,Pennar,,2.0,Pennar (Penna),right,,35.4,35.4,,,,,,Nellore,Nellore,79.8176,14.5191,WRIS,Course and name from WRIS only
+210,Kuthal Eru,,Kuthal Eru,14794,Local stream,34,Pennar,,2.0,Pennar (Penna),right,,35.4,35.4,,,,,,Anantapuramu,Anantapuramu,77.7937,14.9005,WRIS,Course and name from WRIS only
+211,Konda Kaluva,,Konda Kaluva,13965,Local stream,18,Suddagedda,,149.0,Nakkala Khandi,left,,35.4,35.4,,,,,,Kakinada,Kakinada,82.2776,17.1702,WRIS,Course and name from WRIS only
+212,Mundi Gedda,,Mundi Gedda,17353,Local stream,20,Godavari,,273.0,Dippa Gedda,right,,35.2,35.2,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.7013,18.1678,WRIS,Course and name from WRIS only
+213,Pirchipadu Vanka,,Pirchipadu Vanka,20217,Local stream,34,Pennar,,2.0,Pennar (Penna),right,,35.0,35.0,,,,,,YSR Kadapa,YSR Kadapa,78.7703,14.5793,WRIS,Course and name from WRIS only
+214,Turpu Kalva,,Turpu Kalva,25461,Local stream,21,Yerrakalva,,93.0,Baineru Vagu,left,,34.8,34.8,,,,,,Eluru,Eluru,81.3609,17.0603,WRIS,Course and name from WRIS only
+215,Dra Vanka,,Dra Vanka,6852,Local stream,34,Pennar,,116.0,Puleti Vanka,left,,34.7,34.7,,,,,,Nandyal; Kurnool; Anantapuramu,Anantapuramu,77.5422,15.1594,WRIS,Course and name from WRIS only
+216,Bavanasi,,Bavanasi,2474,Local stream,34,Pennar,,892.0,Bonasi Vagu,left,,34.4,34.4,,,,,,Nandyal,Nandyal,78.5705,14.99,WRIS,Course and name from WRIS only
+217,Paleti Vagu,,Paleti Vagu,19024,Local stream,21,Yerrakalva,,34.0,Yerrakalva,left,,34.4,34.4,,,,,,Eluru; East Godavari,West Godavari,81.5371,16.9482,WRIS,Course and name from WRIS only
+218,Panchala Gedda,,Panchala Gedda,19162,Local stream,6,Nagavali,,12.0,Nagavali,right,,34.3,3.8,,,,,,Parvathipuram Manyam (border),Parvathipuram Manyam,83.4461,18.9648,WRIS,Course and name from WRIS only
+219,Kanigal Eru,,Kanigal Eru,11766,Local stream,34,Pennar,,87.0,Jurreru,right,,34.3,34.3,,,,,,Nandyal,Nandyal,78.1421,15.3219,WRIS,Course and name from WRIS only
+220,Ramaih Vagu,,Ramaih Vagu,20767,Local stream,26,Romperu,,77.0,Romperu,right,,34.2,34.2,,,,,,Prakasam; Bapatla,Bapatla,80.245,15.7298,WRIS,Course and name from WRIS only
+221,Pedda Vanka,,Pedda Vanka,27102,Local stream,34,Pennar,,2.0,Pennar (Penna),left,,34.1,34.1,,,,,,Nandyal; Anantapuramu,Anantapuramu,78.0212,14.9218,WRIS,Course and name from WRIS only
+222,Sayanna Gedda,,Sayanna Gedda,22391,Local stream,6,Nagavali,,12.0,Nagavali,right,,34.1,34.1,,,,,,Vizianagaram,Srikakulam,83.8247,18.4035,WRIS,Course and name from WRIS only
+223,Pamuleru Vagu,,Pamuleru Vagu,19124,Local stream,20,Godavari,,85.0,Palmuleru Vagu,left,,33.9,33.9,,,,,,Alluri Sitharama Raju; Polavaram,Polavaram,81.7812,17.6959,WRIS,Course and name from WRIS only
+224,Chinnamma Vanka,,Chinnamma Vanka,5038,Local stream,34,Pennar,,143.0,Handi Halla,right,,33.7,20.6,,,,,,Sri Sathya Sai,Sri Sathya Sai,77.5042,13.8444,WRIS,Course and name from WRIS only
+225,Kuyya Vanka,,Kuyya Vanka,14837,Local stream,39,Palar,yes,,,,,33.7,33.7,,,,,,Chittoor,,78.9734,13.2668,WRIS,Course and name from WRIS only
+226,Bodapetta Vagu,,Bodapetta Vagu,3633,Local stream,20,Godavari,,656.0,Rampa Kalva,left,,33.7,33.7,,,,,,Polavaram,Polavaram,81.7436,17.4493,WRIS,Course and name from WRIS only
+227,Pedda Kommileru Drain,,Pedda Kommileru Drain,19775,Local stream,24,Budameru,,17.0,Budameru,right,,33.6,33.6,,,,,,Eluru,Eluru,81.342,16.5391,WRIS,Course and name from WRIS only
+228,Elikeru,,Elikeru R,7215,Local stream,34,Pennar,yes,,,,,33.3,33.3,,,,,,Nellore; Prakasam,,80.0465,15.0679,WRIS,Course and name from WRIS only
+229,Makeru,,Makeru R,16008,Local stream,30,Paleru,,33.0,Paleru (Prakasam),left,,33.1,33.1,,,,,,Markapuram; Prakasam,Prakasam,79.7253,15.345,WRIS,Course and name from WRIS only
+230,Addar Gedda,,Addar Gedda,44,Local stream,6,Nagavali,,128.0,Gomukhi,left,,33.1,29.1,,,,,,Parvathipuram Manyam,Parvathipuram Manyam,83.2689,18.696,WRIS,Course and name from WRIS only
+231,Iragala Eru,,Iragala Eru,9860,Local stream,34,Pennar,,202.0,Ganganeru,right,,32.8,32.8,,,,,,Annamayya; YSR Kadapa,YSR Kadapa,78.8451,14.1716,WRIS,Course and name from WRIS only
+232,Nalla Vagu,,Nalla Vagu,27888,Local stream,26,Romperu,,176.0,Sakki Vagu,right,,32.7,32.7,,,,,,Prakasam; Palnadu; Bapatla,Bapatla,80.2021,15.9961,WRIS,Course and name from WRIS only
+233,Kuntidevi Vagu,,Kuntidevi Vagu,14621,Local stream,18,Suddagedda,,149.0,Nakkala Khandi,left,,32.4,32.4,,,,,,Polavaram; Kakinada,Kakinada,82.1981,17.3033,WRIS,Course and name from WRIS only
+234,Pasupugalla Vagu,,Pasupugalla Vagu,19524,Local stream,27,Gundlakamma,,152.0,Dornapu Vagu,left,,32.2,32.2,,,,,,Palnadu (border); Prakasam,Prakasam,79.9366,15.7242,WRIS,Course and name from WRIS only
+235,Yarlapudi Kalva,,Yarlapudi Kalva,26530,Local stream,35,Swarnamukhi,,362.0,Vudamulapadu,left,,31.6,31.6,,,,,,Tirupati,Tirupati,79.6666,13.8094,WRIS,Course and name from WRIS only
+236,Chitravati Eru,,Chitravati Eru,5138,Local stream,34,Pennar,,18.0,Papagni,left,,31.4,3.2,,,,,,Annamayya,Annamayya,78.0981,13.6861,WRIS,Course and name from WRIS only
+237,Tummuru Kona,,Tummuru Kona,25398,Local stream,35,Swarnamukhi,,318.0,Avachari Kona,left,,31.4,31.4,,,,,,Tirupati,Tirupati,79.5267,13.681,WRIS,Course and name from WRIS only
+238,Pedda Vanka,,Pedda Vanka,27107,Local stream,25,Krishna,,23.0,Hundri (Handri),right,,31.4,31.4,,,,,,Nandyal; Kurnool,Kurnool,77.945,15.6761,WRIS,Course and name from WRIS only
+239,Alapaleru,,Alapaleru,236,Local stream,33,Upputeru,,139.0,Chakirevu Madugu,right,,31.2,31.2,,,,,,Tirupati,Tirupati,79.6503,14.1165,WRIS,Course and name from WRIS only
+240,Chandra Vanka,,Chandra Vanka,4293,Local stream,20,Godavari,,5.0,Sabari,right,,31.0,31.0,,,,,,Polavaram,Polavaram,81.3841,17.7373,WRIS,Course and name from WRIS only
+241,Bugga Vanka,,Bugga Vanka,28823,Local stream,34,Pennar,,2.0,Pennar (Penna),right,,30.9,30.9,,,,,,YSR Kadapa,YSR Kadapa,78.8481,14.541,WRIS,Course and name from WRIS only
+242,Lingala Vanka,,Lingala Vanka,15344,Local stream,34,Pennar,,215.0,Dra Vanka,right,,30.9,30.9,,,,,,Kurnool; Anantapuramu,Anantapuramu,77.5429,15.2003,WRIS,Course and name from WRIS only
+243,Chandrayya Drain,,Chandrayya Drain,28193,Local stream,24,Budameru,,164.0,Polrayu Drain,left,,30.9,30.9,,,,,,Krishna; Eluru,Eluru,81.0897,16.3964,WRIS,Course and name from WRIS only
+244,Mala Gedda,,Mala Gedda,16035,Local stream,14,Sarada,,24.0,Sarada,right,,30.6,30.6,,,,,,Anakapalli,Anakapalli,82.8804,17.4352,WRIS,Course and name from WRIS only
+245,Takapun Gedda Nala,,Takapun Gedda Nala,24113,Local stream,10,Gosthani,,32.0,Gosthani,left,,30.5,30.5,,,,,,Alluri Sitharama Raju; Vizianagaram,Vizianagaram,83.2999,18.0456,WRIS,Course and name from WRIS only
+246,Tenali Drain,,Tenali Drain,24531,Local stream,26,Romperu,yes,89.0,Tungabhadra Drain,left,,30.5,30.5,,,,,,Bapatla,Bapatla,80.5868,15.9447,WRIS,Course and name from WRIS only
+247,Ondar Vagu,,Ondar Vagu,18741,Local stream,20,Godavari,,86.0,Patala,left,,30.4,30.4,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.8267,18.3279,WRIS,Course and name from WRIS only
+248,Ramperu Drain,,Ramperu Drain,20815,Local stream,26,Romperu,,,,,,30.3,30.3,,,,,,Bapatla,,80.3377,15.7444,WRIS,Course and name from WRIS only
+249,Pamluru Vanka,,Pamluru Vanka,19113,Local stream,34,Pennar,,96.0,Mogamureru,right,,30.3,30.3,,,,,,YSR Kadapa,YSR Kadapa,78.4014,14.4603,WRIS,Course and name from WRIS only
+250,Regada Kalva,,Regada Kalva,21097,Local stream,34,Pennar,,31.0,Bahuda (Cheyyeru),right,,30.2,30.2,,,,,,Annamayya,Annamayya,78.5933,13.5589,WRIS,Course and name from WRIS only
+251,Tondi Vagu,,Tondi Vagu,25111,Local stream,26,Romperu,,176.0,Sakki Vagu,left,,30.2,30.2,,,,,,Bapatla,Bapatla,80.3711,15.9468,WRIS,Course and name from WRIS only
+252,Kalleti Vagu,,Kalleti Vagu,11427,Local stream,34,Pennar,,2.0,Pennar (Penna),right,,30.2,30.2,,,,,,Tirupati,YSR Kadapa,79.2853,14.4766,WRIS,Course and name from WRIS only
+253,Vakkileru Nala,,Vakkileru N,26009,Local stream,34,Pennar,,2.0,Pennar (Penna),left,,30.0,30.0,,,,,,YSR Kadapa,YSR Kadapa,78.7592,14.5978,WRIS,Course and name from WRIS only
+254,Satyavati,,Satyavati R,22347,Local stream,34,Pennar,,31.0,Bahuda (Cheyyeru),left,,30.0,30.0,,,,,,Annamayya,Annamayya,78.8206,13.8378,WRIS,Course and name from WRIS only
+255,Budida Gedda,,Budida Gedda,3869,Local stream,19,Yeleru,,470.0,Yeleru,left,,29.9,29.9,,,,,,Alluri Sitharama Raju; Polavaram,Polavaram,81.9606,17.5728,WRIS,Course and name from WRIS only
+256,Vasarevu Gadda,,Vasarevu Gadda,26138,Local stream,20,Godavari,,9.0,Sileru,left,,29.8,20.5,,,,,,Alluri Sitharama Raju,,82.3079,18.3496,WRIS,Course and name from WRIS only
+257,Aleru Nala,,Aleru N,247,Local stream,26,Romperu,,77.0,Romperu,right,,29.8,29.8,,,,,,Bapatla,Bapatla,80.2856,15.7781,WRIS,Course and name from WRIS only
+258,Vanneru Drain,,Vanneru Drain,26085,Local stream,24,Budameru,,17.0,Budameru,right,,29.7,29.7,,,,,,Krishna,Krishna,80.9405,16.4994,WRIS,Course and name from WRIS only
+259,Jala Vagu,,Jala Vagu,10023,Local stream,21,Yerrakalva,,34.0,Yerrakalva,left,,29.7,20.0,,,,,,Eluru,Eluru,81.1328,17.1231,WRIS,Course and name from WRIS only
+260,Gandaleru,,Gandaleru R,7609,Local stream,34,Pennar,,84.0,Vakkileru,left,,29.6,29.6,,,,,,Nandyal,Nandyal,78.5775,15.3475,WRIS,Course and name from WRIS only
+261,Ralla Vagu,,Ralla Vagu,28273,Local stream,25,Krishna,,1.0,Krishna,right,,29.4,29.4,,,,,,Palnadu,Palnadu,79.8942,16.6493,WRIS,Course and name from WRIS only
+262,Valligatla,,Valligatla,26039,Local stream,34,Pennar,,60.0,Pincha,left,,29.4,29.4,,,,,,Annamayya,Annamayya,78.9137,13.5802,WRIS,Course and name from WRIS only
+263,Malla Vagu,,Malla Vagu,16101,Local stream,25,Krishna,,23.0,Hundri (Handri),left,,29.3,29.3,,,,,,Kurnool,Kurnool,77.5577,15.6717,WRIS,Course and name from WRIS only
+264,Penner,,Penner R,19827,Local stream,32,Kandaleru,,50.0,Kandaleru,right,,29.3,29.3,,,,,,Nellore,Nellore,79.799,14.2541,WRIS,Course and name from WRIS only
+265,Galeru Vagu,,Galeru Vagu,7526,Local stream,34,Pennar,,84.0,Vakkileru,left,,29.3,29.3,,,,,,Nandyal,Nandyal,78.5176,15.2054,WRIS,Course and name from WRIS only
+266,Khalia Garh,,Khalia Garh,12909,Local stream,20,Godavari,,9.0,Sileru,left,,29.2,22.3,,,,,,Alluri Sitharama Raju,,82.3441,18.4007,WRIS,Course and name from WRIS only
+267,Pita Garh,,Pita Garh,20234,Local stream,20,Godavari,,9.0,Sileru,left,,29.1,15.1,,,,,,Alluri Sitharama Raju,,82.2556,18.3027,WRIS,Course and name from WRIS only
+268,Pilla Vagu,,Pilla Vagu,20120,Local stream,20,Godavari,,5.0,Sabari,right,,28.9,10.3,,,,,,Polavaram,Polavaram,81.3933,17.7793,WRIS,Course and name from WRIS only
+269,Pedda Vanka,,Pedda Vanka,27101,Local stream,34,Pennar,,141.0,Pageru,left,,28.9,28.9,,,,,,YSR Kadapa,YSR Kadapa,78.5336,14.6031,WRIS,Course and name from WRIS only
+270,Pedda Vagu,,Pedda Vagu,26782,Local stream,20,Godavari,,0.0,Godavari,left,,28.7,28.7,,,,,,Polavaram,Polavaram,81.4463,17.4623,WRIS,Course and name from WRIS only
+271,Kumarkalva Drain,,Kumarkalva Drain,14457,Local stream,20,Godavari,,192.0,Vainateyam Godavari,right,,28.6,28.6,,,,,,Konaseema,Konaseema,81.9734,16.5156,WRIS,Course and name from WRIS only
+272,Yelugukunta Vagu,,Yelugukunta Vagu,26555,Local stream,27,Gundlakamma,,83.0,Tigaleru,left,,28.6,28.6,,,,,,Markapuram,Markapuram,79.1869,15.8863,WRIS,Course and name from WRIS only
+273,Dippa Gedda,,Dippa Gedda,6577,Local stream,20,Godavari,,9.0,Sileru,right,,28.5,28.5,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.652,18.1949,WRIS,Course and name from WRIS only
+274,Gorre Gedda,,Gorre Gedda,8727,Local stream,14,Sarada,,166.0,Pedda Eru,right,,28.4,28.4,,,,,,Alluri Sitharama Raju; Anakapalli,Anakapalli,82.8391,17.8558,WRIS,Course and name from WRIS only
+275,Kaveru,,Kaveru,12574,Local stream,34,Pennar,,52.0,Boggeru,left,,28.3,28.3,,,,,,Nellore,Nellore,79.5582,14.6957,WRIS,Course and name from WRIS only
+276,Bendi Gedda,,Bendi Gedda,28608,Local stream,2,Mahendratanaya,yes,,,,,28.3,26.1,,,,,,Srikakulam,,84.4334,18.6779,WRIS,Course and name from WRIS only
+277,Pedda Vagu,,Pedda Vagu,19782,Local stream,25,Krishna,,179.0,Pedda Vanka,left,,28.3,28.3,,,,,,Kurnool,Kurnool,77.8336,15.5134,WRIS,Course and name from WRIS only
+278,Gollala Eru,,Gollala Eru,8587,Local stream,34,Pennar,,302.0,Pal Eru,right,,28.1,28.1,,,,,,Nandyal,Nandyal,78.145,15.2292,WRIS,Course and name from WRIS only
+279,Chinna Eru,,Chinna Eru,5015,Local stream,34,Pennar,,94.0,Pedda Eru,right,,28.1,28.1,,,,,,Annamayya,Annamayya,78.3701,13.8602,WRIS,Course and name from WRIS only
+280,Pedda Vanka,,Pedda Vanka,27110,Local stream,25,Krishna,,605.0,Kanakavidu Vanka,right,,28.1,28.1,,,,,,Kurnool,Kurnool,77.6306,15.8935,WRIS,Course and name from WRIS only
+281,Burda Kalva,,Burda Kalva,3956,Local stream,20,Godavari,,185.0,Inukonda Kalva,left,,28.1,28.1,,,,,,East Godavari,East Godavari,81.7662,17.1548,WRIS,Course and name from WRIS only
+282,Iska Vagu,,Iska Vagu,9892,Local stream,26,Romperu,,123.0,Nakka Vagu,left,,28.0,28.0,,,,,,Palnadu; Guntur,Palnadu,80.2081,16.184,WRIS,Course and name from WRIS only
+283,Pedda Gedda,,Pedda Gedda,27119,Local stream,14,Sarada,,166.0,Pedda Eru,right,,28.0,28.0,,,,,,Alluri Sitharama Raju; Anakapalli,Anakapalli,82.6753,17.9026,WRIS,Course and name from WRIS only
+284,Manchinilla Vanka,,Manchinilla Vanka,16208,Local stream,25,Krishna,,81.0,Chinna Hagari,left,,27.8,27.8,,,,,,Anantapuramu,Anantapuramu,76.9492,14.9219,WRIS,Course and name from WRIS only
+285,Domaleru Nala,,Domaleru N,6733,Local stream,30,Paleru,,33.0,Paleru (Prakasam),left,,27.8,27.8,,,,,,Markapuram,Markapuram,79.4269,15.3734,WRIS,Course and name from WRIS only
+286,Vedurla Gedda,,Vedurla Gedda,26183,Local stream,14,Sarada,,24.0,Sarada,right,,27.7,27.7,,,,,,Anakapalli,Anakapalli,82.9762,17.7148,WRIS,Course and name from WRIS only
+287,Ginnekakota Gedda,,Ginnekakota Gedda,29810,Local stream,20,Godavari,,156.0,Pala Eru,right,,27.6,25.9,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.3114,18.1714,WRIS,Course and name from WRIS only
+288,Pedda Vagu,,Pedda Vagu,26795,Local stream,34,Pennar,,60.0,Pincha,left,,27.6,27.6,,,,,,Annamayya,Annamayya,78.8826,13.5028,WRIS,Course and name from WRIS only
+289,Kayyuru Vagu,,Kayyuru Vagu,12614,Local stream,33,Upputeru,,207.0,Venkatagiri Eru,right,,27.6,27.6,,,,,,Tirupati,Tirupati,79.6828,14.0736,WRIS,Course and name from WRIS only
+290,Komativani Vanka,,Komativani Vanka,28931,Local stream,25,Krishna,,7.0,Vedavathi (Hagari),right,,27.5,14.6,,,,,,Anantapuramu,,77.0515,15.1213,WRIS,Course and name from WRIS only
+291,Miduthav Vagu,,Miduthav Vagu,27611,Local stream,34,Pennar,yes,98.0,Upputeru,right,,27.5,27.5,,,,,,Nellore,Nellore,79.7479,14.9749,WRIS,Course and name from WRIS only
+292,Pedda,,Pedda,19777,Local stream,25,Krishna,,70.0,Chandravanka,left,,27.3,27.3,,,,,,Palnadu,Palnadu,79.4558,16.4556,WRIS,Course and name from WRIS only
+293,Penrevulu Reu,,Penrevulu Reu,19828,Local stream,39,Palar,yes,225.0,Kuyya Vanka,right,,27.2,27.2,,,,,,Chittoor,Chittoor,78.9734,13.2668,WRIS,Course and name from WRIS only
+294,Chinneru,,Chinneru R,28239,Local stream,34,Pennar,,84.0,Vakkileru,left,,27.2,27.2,,,,,,Nandyal,Nandyal,78.5115,15.1719,WRIS,Course and name from WRIS only
+295,Kaleru,,Kaleru R,11307,Local stream,36,Kalangi,,29.0,Kalangi,right,,27.1,27.1,,,,,,Tirupati,Tirupati,80.017,13.6778,WRIS,Course and name from WRIS only
+296,Kannikala Vagu,,Kannikala Vagu,11831,Local stream,34,Pennar,,14.0,Kunderu (Kundu),right,,27.1,27.1,,,,,,Nandyal,Nandyal,78.3937,15.4252,WRIS,Course and name from WRIS only
+297,Nerella Vagu,,Nerella Vagu,28630,Local stream,30,Paleru,,33.0,Paleru (Prakasam),right,,26.9,26.9,,,,,,Markapuram,Markapuram,79.479,15.3077,WRIS,Course and name from WRIS only
+298,Gangammana Halla,,Gangammana Halla,7680,Local stream,25,Krishna,,81.0,Chinna Hagari,left,,26.9,6.0,,,,,,Anantapuramu,Anantapuramu,76.9184,14.9053,WRIS,Course and name from WRIS only
+299,Kilumulu Revu,,Kilumulu Revu,13627,Local stream,20,Godavari,,156.0,Pala Eru,right,,26.8,26.8,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.3484,18.042,WRIS,Course and name from WRIS only
+300,Javuku Vagu,,Javuku Vagu,28939,Local stream,27,Gundlakamma,,11.0,Gundlakamma,right,,18.8,18.8,,,,,,Palnadu,Palnadu,79.8123,15.9915,WRIS,Course and name from WRIS only
+301,Galtu Vanka,,Galtu Vanka,7546,Local stream,34,Pennar,,96.0,Mogamureru,right,,26.7,26.7,,,,,,YSR Kadapa,YSR Kadapa,78.4207,14.4554,WRIS,Course and name from WRIS only
+302,Pal Eru,,Pal Eru,18967,Local stream,34,Pennar,,499.0,Pala Eru,left,,26.7,26.7,,,,,,Nandyal,Nandyal,78.2278,15.2064,WRIS,Course and name from WRIS only
+303,Pala Gedda Nala,,Pala Gedda Nala,18975,Local stream,9,Champavathi,,46.0,Champavathi,right,,26.5,26.5,,,,,,Vizianagaram,Vizianagaram,83.5576,18.0123,WRIS,Course and name from WRIS only
+304,Gumma Gedda,,Gumma Gedda,8919,Local stream,5,Vamsadhara,,47.0,Mahendratanaya (Vamsadhara tributary),right,,26.4,10.9,,,,,,Srikakulam,Srikakulam,84.0313,18.7184,WRIS,Course and name from WRIS only
+305,Vanju Vanka,,Vanju Vanka,26074,Local stream,34,Pennar,,343.0,Thadakal Eru,left,,26.3,26.3,,,,,,Anantapuramu,Anantapuramu,77.541,14.6978,WRIS,Course and name from WRIS only
+306,Alugu Vagu,,Alugu Vagu,28727,Local stream,34,Pennar,,14.0,Kunderu (Kundu),right,,26.3,26.3,,,,,,Nandyal,Nandyal,78.3679,15.3941,WRIS,Course and name from WRIS only
+307,Sunnamudia Gedda,,Sunnamudia Gedda,23892,Local stream,2,Mahendratanaya,,66.0,Mahendratanaya (independent),right,,26.2,22.1,,,,,,Srikakulam,Srikakulam,84.5106,18.8804,WRIS,Course and name from WRIS only
+308,Jarri Vagu,,Jarri Vagu,10328,Local stream,25,Krishna,,1.0,Krishna,right,,26.1,26.1,,,,,,Palnadu,Palnadu,79.23,16.3425,WRIS,Course and name from WRIS only
+309,Gorinkala Drain,,Gorinkala Drain,8710,Local stream,20,Godavari,,192.0,Vainateyam Godavari,right,,26.1,26.1,,,,,,Konaseema,Konaseema,81.9249,16.5668,WRIS,Course and name from WRIS only
+310,Tundla Vagu,,Tundla Vagu,25414,Local stream,34,Pennar,,84.0,Vakkileru,left,,26.0,26.0,,,,,,Nandyal,Nandyal,78.5453,15.1095,WRIS,Course and name from WRIS only
+311,Kovvada Vagu,,Kovvada Vagu,14191,Local stream,20,Godavari,,173.0,Pedda Vagu,right,,26.0,26.0,,,,,,Eluru; East Godavari (border),Eluru,81.5791,17.2221,WRIS,Course and name from WRIS only
+312,Uraka Gedda,,Uraka Gedda,25860,Local stream,14,Sarada,,166.0,Pedda Eru,left,,25.9,25.9,,,,,,Alluri Sitharama Raju; Anakapalli,Anakapalli,82.7719,17.882,WRIS,Course and name from WRIS only
+313,Nalla Vagu,,Nalla Vagu,27887,Local stream,27,Gundlakamma,,11.0,Gundlakamma,left,,25.9,25.9,,,,,,Prakasam,Prakasam,79.9613,15.757,WRIS,Course and name from WRIS only
+314,Pedagurha Nala,,Pedagurha Nala,29516,Local stream,5,Vamsadhara,,10.0,Vamsadhara,left,,25.9,1.5,,,,,,Parvathipuram Manyam,,83.679,19.1184,WRIS,Course and name from WRIS only
+315,Baidelli Gedda,,Baidelli Gedda,1330,Local stream,5,Vamsadhara,,10.0,Vamsadhara,left,,25.9,3.6,,,,,,Srikakulam,Srikakulam,83.9563,18.7811,WRIS,Course and name from WRIS only
+316,Banda Kaluva,,Banda Kaluva,1714,Local stream,17,Pampa,,68.0,Pampa,right,,25.8,25.8,,,,,,Kakinada,Kakinada,82.3779,17.3225,WRIS,Course and name from WRIS only
+317,Dokkala Vagu,,Dokkala Vagu,6713,Local stream,31,Manneru,,22.0,Manneru,right,,25.7,25.7,,,,,,Markapuram,Markapuram,79.3064,15.1774,WRIS,Course and name from WRIS only
+318,Avachari Kona,,Avachari Kona,930,Local stream,35,Swarnamukhi,,401.0,Ralla Kalva,left,,25.7,25.7,,,,,,Tirupati,Tirupati,79.5426,13.646,WRIS,Course and name from WRIS only
+319,Bugga Vanka,,Bugga Vanka,3887,Local stream,34,Pennar,,115.0,Gal Eru,left,,25.7,25.7,,,,,,Nandyal,Nandyal,78.5803,15.7082,WRIS,Course and name from WRIS only
+320,Sankaraguptam Creek,,Sankaraguptam Creek,21976,Local stream,20,Godavari,,192.0,Vainateyam Godavari,left,,25.5,25.5,,,,,,Konaseema,Konaseema,81.9539,16.4179,WRIS,Course and name from WRIS only
+321,Sappidijivi Vagu,,Sappidijivi Vagu,22067,Local stream,34,Pennar,,104.0,Paleru,right,,25.5,25.5,,,,,,Nandyal,Nandyal,78.6667,15.4709,WRIS,Course and name from WRIS only
+322,Makaram Gedda,,Makaram Gedda,15998,Local stream,19,Yeleru,,122.0,Madi Eru,left,,25.4,25.4,,,,,,Alluri Sitharama Raju; Polavaram,Polavaram,82.1877,17.5363,WRIS,Course and name from WRIS only
+323,Lokki Vagu,,Lokki Vagu,15446,Local stream,34,Pennar,,21.0,Sagileru,left,,25.3,25.3,,,,,,Markapuram,Markapuram,78.8231,15.4028,WRIS,Course and name from WRIS only
+324,Pedda Vagu,,Pedda Vagu,26798,Local stream,34,Pennar,,519.0,Mallidevi Vagu,right,,25.2,25.2,,,,,,Markapuram; YSR Kadapa,YSR Kadapa,79.0222,15.0987,WRIS,Course and name from WRIS only
+325,Pusu Vagu,,Pusu Vagu,20545,Local stream,20,Godavari,,5.0,Sabari,left,,25.2,25.2,,,,,,Polavaram,Polavaram,81.2845,17.6309,WRIS,Course and name from WRIS only
+326,Repalle Main Drain,,Repalle Main Drain,21156,Local stream,25,Krishna,,114.0,Uppu Drain,right,,25.2,25.2,,,,,,Bapatla,Bapatla,80.7953,16.019,WRIS,Course and name from WRIS only
+327,Gudicherla Eru,,Gudicherla Eru,8813,Local stream,30,Paleru,,33.0,Paleru (Prakasam),right,,25.1,25.1,,,,,,Prakasam,Prakasam,79.849,15.3008,WRIS,Course and name from WRIS only
+328,Lazabanda Drain,,Lazabanda Drain,15201,Local stream,25,Krishna,yes,,,,,25.1,25.1,,,,,,Krishna,,81.2531,16.3083,WRIS,Course and name from WRIS only
+329,Gadi Gedda,,Gadi Gedda,7383,Local stream,9,Champavathi,,46.0,Champavathi,left,,25.1,25.1,,,,,,Vizianagaram,Vizianagaram,83.4306,18.2467,WRIS,Course and name from WRIS only
+330,Boyala Vanka,,Boyala Vanka,3785,Local stream,25,Krishna,,7.0,Vedavathi (Hagari),left,,25.0,25.0,,,,,,Anantapuramu,Anantapuramu,77.039,14.9588,WRIS,Course and name from WRIS only
+331,Gundala Eru,,Gundala Eru,29802,Local stream,34,Pennar,,82.0,Gunjana Vagu,left,,24.8,24.8,,,,,,Tirupati,Tirupati,79.3556,14.0157,WRIS,Course and name from WRIS only
+332,Angalaru Vagu,,Angalaru Vagu,27847,Local stream,27,Gundlakamma,,117.0,Konkeru,right,,24.8,24.8,,,,,,Palnadu,Palnadu,79.8041,16.1162,WRIS,Course and name from WRIS only
+333,Marella Vagu,,Marella Vagu,16514,Local stream,30,Paleru,,33.0,Paleru (Prakasam),right,,24.7,24.7,,,,,,Markapuram,Prakasam,79.6711,15.3242,WRIS,Course and name from WRIS only
+334,Gajula Eru,,Gajula Eru,7509,Local stream,34,Pennar,,623.0,Talakona Eru,left,,24.7,24.7,,,,,,Tirupati; Chittoor,Tirupati,79.0512,13.802,WRIS,Course and name from WRIS only
+335,Akuledu Vanka,,Akuledu Vanka,213,Local stream,34,Pennar,,729.0,Mar Vanka,left,,24.7,24.7,,,,,,Anantapuramu,Anantapuramu,77.7063,14.7852,WRIS,Course and name from WRIS only
+336,Kollam Vagu,,Kollam Vagu,13919,Local stream,34,Pennar,,296.0,Kannikala Vagu,right,,24.6,24.6,,,,,,Nandyal,Nandyal,78.401,15.4833,WRIS,Course and name from WRIS only
+337,Kalyani,,Kalyani R,11505,Local stream,35,Swarnamukhi,,20.0,Swarnamukhi,left,,24.5,24.5,,,,,,Tirupati,Tirupati,79.3346,13.5975,WRIS,Course and name from WRIS only
+338,Pedda Vanka,,Pedda Vanka,27099,Local stream,34,Pennar,,756.0,Kaleti Vanka,right,,24.5,24.5,,,,,,Sri Sathya Sai,Sri Sathya Sai,78.3959,14.2168,WRIS,Course and name from WRIS only
+339,Ralla Gedda,,Ralla Gedda,20743,Local stream,14,Sarada,,24.0,Sarada,left,,24.4,24.4,,,,,,Anakapalli,Anakapalli,82.8982,17.5653,WRIS,Course and name from WRIS only
+340,Bundala Kavla,,Bundala Kavla,3927,Local stream,34,Pennar,yes,995.0,Uppeteru,right,,24.4,24.4,,,,,,Nellore,Nellore,80.0541,14.8124,WRIS,Course and name from WRIS only
+341,Nekkanmu Vagu,,Nekkanmu Vagu,18264,Local stream,25,Krishna,,1.0,Krishna,right,,24.3,24.1,,,,,,Markapuram,Nandyal,78.9199,16.1145,WRIS,Course and name from WRIS only
+342,Kothapalli Vagu,,Kothapalli Vagu,14134,Local stream,34,Pennar,,110.0,Biraperu,right,,24.2,24.2,,,,,,Nellore,Nellore,79.6835,14.6287,WRIS,Course and name from WRIS only
+343,Thadakal Eru,,Thadakal Eru,24615,Local stream,34,Pennar,,729.0,Mar Vanka,left,,24.2,24.2,,,,,,Anantapuramu,Anantapuramu,77.7063,14.7852,WRIS,Course and name from WRIS only
+344,Nalla Vagu,,Nalla Vagu,27880,Local stream,34,Pennar,,2.0,Pennar (Penna),right,,24.2,24.2,,,,,,Nellore,Nellore,79.5982,14.5499,WRIS,Course and name from WRIS only
+345,Martutu Turpu Vagu,,Martutu Turpu Vagu,16595,Local stream,26,Romperu,,232.0,Nalla Vagu,right,,24.1,24.1,,,,,,Bapatla,Bapatla,80.1593,16.0098,WRIS,Course and name from WRIS only
+346,Varahalu Gedda,,Varahalu Gedda,26098,Local stream,6,Nagavali,,12.0,Nagavali,right,,24.1,24.1,,,,,,Parvathipuram Manyam,Parvathipuram Manyam,83.501,18.7547,WRIS,Course and name from WRIS only
+347,Kush Eru,,Kush Eru,14744,Local stream,25,Krishna,,16.0,Munneru,left,,24.1,24.1,,,,,,NTR,NTR,80.2952,16.7931,WRIS,Course and name from WRIS only
+348,Alugu Vagu,,Alugu Vagu,295,Local stream,20,Godavari,,0.0,Godavari,left,,24.0,24.0,,,,,,Polavaram,Polavaram,81.0751,17.609,WRIS,Course and name from WRIS only
+349,Pedda Vagu,,Pedda Vagu,26799,Local stream,34,Pennar,,343.0,Thadakal Eru,left,,24.0,24.0,,,,,,Anantapuramu,Anantapuramu,77.541,14.6978,WRIS,Course and name from WRIS only
+350,Rama Vagu,,Rama Vagu,20764,Local stream,26,Romperu,yes,127.0,Konda Vagu,right,,23.9,23.9,,,,,,Palnadu; Guntur,Guntur,80.4126,16.1407,WRIS,Course and name from WRIS only
+351,Chinna Eru,,Chinna Eru,5014,Local stream,34,Pennar,,110.0,Biraperu,left,,23.8,23.8,,,,,,Nellore,Nellore,79.6977,14.7339,WRIS,Course and name from WRIS only
+352,Nettallamarru Vanka,,Nettallamarru Vanka,18327,Local stream,25,Krishna,,111.0,Katta Vanka,left,,23.8,23.8,,,,,,Anantapuramu; Kurnool,Kurnool,77.1954,15.1888,WRIS,Course and name from WRIS only
+353,Chinneru,,Chinneru R,28238,Local stream,34,Pennar,,18.0,Papagni,right,,23.7,23.7,,,,,,Annamayya,Annamayya,78.4868,14.0468,WRIS,Course and name from WRIS only
+354,Ulladi Vagu,,Ulladi Vagu,25575,Local stream,34,Pennar,,310.0,Tundla Vagu,left,,23.7,23.7,,,,,,Nandyal,Nandyal,78.6484,15.2046,WRIS,Course and name from WRIS only
+355,Pedda Kalava,,Pedda Kalava,29518,Local stream,20,Godavari,,656.0,Rampa Kalva,left,,23.6,23.6,,,,,,Polavaram,Polavaram,81.8023,17.4145,WRIS,Course and name from WRIS only
+356,Paleru Vanka,,Paleru Vanka,28803,Local stream,34,Pennar,,14.0,Kunderu (Kundu),left,,23.6,23.6,,,,,,Nandyal,Nandyal,78.3508,15.2991,WRIS,Course and name from WRIS only
+357,Chinnagadi Vanka,,Chinnagadi Vanka,29392,Local stream,34,Pennar,,241.0,Bugga Vanka,left,,23.5,23.5,,,,,,YSR Kadapa,YSR Kadapa,78.8109,14.4385,WRIS,Course and name from WRIS only
+358,Perlakona Vanka,,Perlakona Vanka,19857,Local stream,34,Pennar,,2.0,Pennar (Penna),right,,23.4,23.4,,,,,,YSR Kadapa,YSR Kadapa,78.9683,14.4627,WRIS,Course and name from WRIS only
+359,Pedda Kaluva,,Pedda Kaluva,19772,Local stream,19,Yeleru,,122.0,Madi Eru,right,,23.3,23.3,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.2171,17.6359,WRIS,Course and name from WRIS only
+360,Reyyala Gedda,,Reyyala Gedda,21180,Local stream,20,Godavari,,9.0,Sileru,left,,23.1,23.0,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.5843,18.3122,WRIS,Course and name from WRIS only
+361,Boduru Gedda,,Boduru Gedda,3656,Local stream,6,Nagavali,,35.0,Suvarnamukhi (Nagavali),left,,22.9,12.0,,,,,,Parvathipuram Manyam,Parvathipuram Manyam,83.1247,18.6057,WRIS,Course and name from WRIS only
+362,Vudamulapadu,,Vudamulapadu,26296,Local stream,35,Swarnamukhi,,20.0,Swarnamukhi,left,,22.9,22.9,,,,,,Tirupati,Tirupati,79.7038,13.8351,WRIS,Course and name from WRIS only
+363,Palanka Vagu,,Palanka Vagu,19003,Local stream,25,Krishna,,1.0,Krishna,right,,22.9,22.9,,,,,,Markapuram,Markapuram,79.1355,16.222,WRIS,Course and name from WRIS only
+364,Pedda Gedda,,Pedda Gedda,27120,Local stream,11,Mathurwada,,78.0,Marikavalasa Gedda,left,,22.8,22.8,,,,,,Visakhapatnam; Vizianagaram,Visakhapatnam,83.3943,17.8578,WRIS,Course and name from WRIS only
+365,Nalluru Drain,,Nalluru Drain,17887,Local stream,20,Godavari,,,,,,22.6,22.6,,,,,,East Godavari,,81.9548,16.772,WRIS,Course and name from WRIS only
+366,Utla Vagu,,Utla Vagu,25926,Local stream,27,Gundlakamma,,11.0,Gundlakamma,left,,22.6,22.6,,,,,,Markapuram,Markapuram,79.2409,15.7327,WRIS,Course and name from WRIS only
+367,Devaragutta Vanka,,Devaragutta Vanka,5995,Local stream,25,Krishna,,90.0,Garchi Vanka,left,,22.6,22.6,,,,,,Kurnool,Kurnool,77.1427,15.6183,WRIS,Course and name from WRIS only
+368,Erramasupalle Vanka,,Erramasupalle Vanka,7263,Local stream,34,Pennar,,639.0,Ralla Vanka,left,,22.5,22.5,,,,,,YSR Kadapa,YSR Kadapa,78.7991,14.49,WRIS,Course and name from WRIS only
+369,Duggamma Eru,,Duggamma Eru,6971,Local stream,39,Palar,,148.0,Kaigallu Eru,right,,22.5,19.6,,,,,,Chittoor,Chittoor,78.6198,12.9927,WRIS,Course and name from WRIS only
+370,Rella Gedda,,Rella Gedda,29529,Local stream,6,Nagavali,,59.0,Vottigedda,left,,22.5,22.5,,,,,,Parvathipuram Manyam,Parvathipuram Manyam,83.5882,18.7535,WRIS,Course and name from WRIS only
+371,Chillakaleru,,Chillakaleru R,4959,Local stream,27,Gundlakamma,,234.0,Pasupugalla Vagu,left,,22.4,22.4,,,,,,Prakasam; Palnadu,Prakasam,79.8323,15.8133,WRIS,Course and name from WRIS only
+372,Madugukota or Yeleru Vagu,,Madugukota or Yeleru Vagu,27917,Local stream,19,Yeleru,,134.0,Bodda Revu,right,,22.4,22.4,,,,,,Alluri Sitharama Raju; Polavaram,Polavaram,81.9954,17.6712,WRIS,Course and name from WRIS only
+373,Pandi Vagu,,Pandi Vagu,28731,Local stream,31,Manneru,,431.0,Mutteru Nala,left,,22.4,22.4,,,,,,Prakasam,Prakasam,79.8847,15.183,WRIS,Course and name from WRIS only
+374,Antara Ganga Vagu,,Antara Ganga Vagu,648,Local stream,25,Krishna,,13.0,Paleru (Krishna tributary),right,,22.4,1.4,,,,,,NTR,NTR,80.0248,16.8946,WRIS,Course and name from WRIS only
+375,Yellamanda Kalava,,Yellamanda Kalava,26553,Local stream,32,Kandaleru,,50.0,Kandaleru,left,,22.3,22.3,,,,,,Nellore,Nellore,79.9635,14.2038,WRIS,Course and name from WRIS only
+376,Kyadigi Vanka,,Kyadigi Vanka,14848,Local stream,25,Krishna,,3.0,Tungabhadra,right,,22.3,22.3,,,,,,Kurnool,Kurnool,77.1394,15.9381,WRIS,Course and name from WRIS only
+377,Reddivan Kalava,,Reddivan Kalava,21094,Local stream,33,Upputeru,,56.0,Upputeru (Nellore),left,,22.2,22.2,,,,,,Nellore,Nellore,80.0626,14.2295,WRIS,Course and name from WRIS only
+378,Potula Gedda,,Potula Gedda,20368,Local stream,9,Champavathi,,199.0,Eduvampula Gedda,left,,22.1,22.1,,,,,,Vizianagaram,Vizianagaram,83.3573,18.3589,WRIS,Course and name from WRIS only
+379,Pedda Kalva,,Pedda Kalva,19774,Local stream,37,Araniar,,30.0,Araniar,right,,22.0,22.0,,,,,,Chittoor; Tirupati,Tirupati,79.5701,13.4583,WRIS,Course and name from WRIS only
+380,Onnadi Jora,,Onnadi Jora,18748,Local stream,20,Godavari,,287.0,Ginnekakota Gedda,right,,22.0,22.0,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.4049,18.2112,WRIS,Course and name from WRIS only
+381,Marriminupenta Yeru,,Marriminupenta Yeru,16587,Local stream,33,Upputeru,,207.0,Venkatagiri Eru,left,,22.0,22.0,,,,,,Tirupati,Tirupati,79.5905,13.9619,WRIS,Course and name from WRIS only
+382,Raja Vanka,,Raja Vanka,20660,Local stream,34,Pennar,,202.0,Ganganeru,right,,22.0,22.0,,,,,,Annamayya,Annamayya,78.7686,14.216,WRIS,Course and name from WRIS only
+383,Jalla Vagu,,Jalla Vagu,29436,Local stream,29,Musi,,171.0,Atleru,left,,22.0,22.0,,,,,,Prakasam; Markapuram,Prakasam,79.7634,15.5007,WRIS,Course and name from WRIS only
+384,Kappala Vagu,,Kappala Vagu,11935,Local stream,26,Romperu,,248.0,Ramperu Drain,right,,21.9,21.9,,,,,,Bapatla,Bapatla,80.3003,15.9121,WRIS,Course and name from WRIS only
+385,Pedda Vagu,,Pedda Vagu,26775,Local stream,30,Paleru,,33.0,Paleru (Prakasam),left,,21.9,21.9,,,,,,Markapuram,Markapuram,79.5734,15.3363,WRIS,Course and name from WRIS only
+386,Goddar Vanka,,Goddar Vanka,28245,Local stream,39,Palar,,6.0,Palar,left,,21.9,9.2,,,,,,Chittoor,,78.6794,12.9243,WRIS,Course and name from WRIS only
+387,Bugga,,Bugga,29779,Local stream,25,Krishna,,437.0,Goll Vagu,right,,21.9,21.9,,,,,,Palnadu,Palnadu,79.5234,16.5143,WRIS,Course and name from WRIS only
+388,Dondleru,,Dondleru R,6765,Local stream,29,Musi,,28.0,Musi (Prakasam),right,,21.9,21.9,,,,,,Markapuram,Prakasam,79.7136,15.6182,WRIS,Course and name from WRIS only
+389,Idara Vagu,,Idara Vagu,9768,Local stream,27,Gundlakamma,,11.0,Gundlakamma,right,,21.7,21.7,,,,,,Palnadu; Prakasam,Prakasam,79.9053,15.8861,WRIS,Course and name from WRIS only
+390,Chandrayya Drain,,Chandrayya Drain,28194,Local stream,24,Budameru,,17.0,Budameru,right,,21.7,21.7,,,,,,Krishna; Eluru,Eluru,81.1404,16.5912,WRIS,Course and name from WRIS only
+391,Vantenareva Vagu,,Vantenareva Vagu,26087,Local stream,20,Godavari,,85.0,Palmuleru Vagu,left,,21.7,21.7,,,,,,Polavaram,Polavaram,81.7871,17.73,WRIS,Course and name from WRIS only
+392,Kaja Drain,,Kaja Drain,11109,Local stream,20,Godavari,,0.0,Godavari,right,,21.6,21.6,,,,,,West Godavari,Konaseema,81.7225,16.444,WRIS,Course and name from WRIS only
+393,Maddi Gedda,,Maddi Gedda,28947,Local stream,19,Yeleru,,25.0,Yeleru,left,,21.6,21.6,,,,,,Polavaram,Polavaram,82.0,17.4713,WRIS,Course and name from WRIS only
+394,Edumangalam,,Edumangalam,7191,Local stream,25,Krishna,,437.0,Goll Vagu,right,,21.6,21.6,,,,,,Palnadu,Palnadu,79.5202,16.583,WRIS,Course and name from WRIS only
+395,Kundra Vagu,,Kundra Vagu,14582,Local stream,34,Pennar,,14.0,Kunderu (Kundu),left,,21.5,21.5,,,,,,Nandyal,Nandyal,78.4287,15.0693,WRIS,Course and name from WRIS only
+396,Murata Gedda,,Murata Gedda,17419,Local stream,20,Godavari,,266.0,Khalia Garh,right,,21.5,21.5,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.421,18.3787,WRIS,Course and name from WRIS only
+397,Kontala Vanka,,Kontala Vanka,14006,Local stream,34,Pennar,,213.0,Pirchipadu Vanka,right,,21.5,21.5,,,,,,YSR Kadapa,YSR Kadapa,78.6534,14.455,WRIS,Course and name from WRIS only
+398,Tungala Madugu,,Tungala Madugu,25425,Local stream,35,Swarnamukhi,,20.0,Swarnamukhi,right,,21.3,21.3,,,,,,Tirupati,Tirupati,79.6348,13.6648,WRIS,Course and name from WRIS only
+399,Pedda Kona,,Pedda Kona,19776,Local stream,33,Upputeru,,239.0,Alapaleru,left,,21.2,21.2,,,,,,Tirupati,Tirupati,79.5851,14.0954,WRIS,Course and name from WRIS only
+400,Madigamallu Revu,,Madigamallu Revu,15786,Local stream,20,Godavari,,724.0,Bandi Revu,right,,21.2,21.2,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.0264,17.9469,WRIS,Course and name from WRIS only
+401,Ralla Kalva,,Ralla Kalva,28875,Local stream,35,Swarnamukhi,,20.0,Swarnamukhi,left,,21.1,21.1,,,,,,Tirupati,Tirupati,79.5919,13.6467,WRIS,Course and name from WRIS only
+402,Vadee Vanka,,Vadee Vanka,25965,Local stream,34,Pennar,,18.0,Papagni,right,,21.1,21.1,,,,,,Annamayya; YSR Kadapa,YSR Kadapa,78.4716,14.235,WRIS,Course and name from WRIS only
+403,Peddagadi Vanka,,Peddagadi Vanka,19785,Local stream,34,Pennar,,206.0,Chinnagai Vanka,left,,21.1,21.1,,,,,,YSR Kadapa,YSR Kadapa,78.9044,14.356,WRIS,Course and name from WRIS only
+404,Sitapalli Vagu,,Sitapalli Vagu,23266,Local stream,20,Godavari,,0.0,Godavari,left,,21.1,21.1,,,,,,Polavaram,Polavaram,81.6783,17.3019,WRIS,Course and name from WRIS only
+405,Godu Vagu,,Godu Vagu,8495,Local stream,25,Krishna,,3.0,Tungabhadra,right,,21.0,21.0,,,,,,Kurnool,Kurnool,77.2877,15.9541,WRIS,Course and name from WRIS only
+406,Repalli Kalva,,Repalli Kalva,21157,Local stream,33,Upputeru,,207.0,Venkatagiri Eru,right,,21.0,21.0,,,,,,Tirupati,Tirupati,79.5758,13.9411,WRIS,Course and name from WRIS only
+407,Etumala Vagu,,Etumala Vagu,7275,Local stream,31,Manneru,,55.0,Pillaperu,right,,21.0,21.0,,,,,,Nellore,Nellore,79.4192,14.9301,WRIS,Course and name from WRIS only
+408,Gede Gedda,,Gede Gedda,8008,Local stream,20,Godavari,,9.0,Sileru,left,,21.0,21.0,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.6232,18.1644,WRIS,Course and name from WRIS only
+409,Erga,,Erga,29984,Local stream,25,Krishna,,554.0,Bugga Vagu,right,,20.9,20.9,,,,,,Palnadu,Palnadu,79.9136,16.4966,WRIS,Course and name from WRIS only
+410,Mallamkona Vagu,,Mallamkona Vagu,16107,Local stream,34,Pennar,,2.0,Pennar (Penna),right,,20.9,20.9,,,,,,Nellore,Nellore,79.3731,14.5216,WRIS,Course and name from WRIS only
+411,Piligunta Kalva,,Piligunta Kalva,20118,Local stream,33,Upputeru,,139.0,Chakirevu Madugu,right,,20.7,20.7,,,,,,Nellore; Tirupati,Nellore,79.7224,14.1109,WRIS,Course and name from WRIS only
+412,Chinna Kalva,,Chinna Kalva,5020,Local stream,36,Kalangi,,295.0,Kaleru,left,,20.7,20.7,,,,,,Tirupati,Tirupati,79.9591,13.6809,WRIS,Course and name from WRIS only
+413,Nippula Valgu,,Nippula Valgu,18487,Local stream,34,Pennar,,115.0,Gal Eru,right,,20.7,20.7,,,,,,Nandyal,Nandyal,78.5458,15.6818,WRIS,Course and name from WRIS only
+414,Pedda Vagu,,Pedda Vagu,26776,Local stream,29,Musi,,28.0,Musi (Prakasam),right,,20.6,20.6,,,,,,Markapuram,Markapuram,79.4904,15.7069,WRIS,Course and name from WRIS only
+415,Kondaraju Vanka,,Kondaraju Vanka,13972,Local stream,34,Pennar,,18.0,Papagni,right,,20.6,20.6,,,,,,YSR Kadapa,YSR Kadapa,78.4823,14.3457,WRIS,Course and name from WRIS only
+416,Gadldela Vagu,,Gadldela Vagu,7397,Local stream,25,Krishna,,1.0,Krishna,right,,20.6,20.6,,,,,,Palnadu,Palnadu,79.6274,16.6603,WRIS,Course and name from WRIS only
+417,Taruguleti Kaluva,,Taruguleti Kaluva,24387,Local stream,34,Pennar,,115.0,Gal Eru,left,,20.6,20.6,,,,,,Nandyal,Nandyal,78.562,15.6857,WRIS,Course and name from WRIS only
+418,Yerra Vanka,,Yerra Vanka,26569,Local stream,34,Pennar,,49.0,Mandavya,left,,20.5,20.5,,,,,,Annamayya; YSR Kadapa,YSR Kadapa,78.8199,14.1419,WRIS,Course and name from WRIS only
+419,Doddipalle,,Doddipalle R,6647,Local stream,34,Pennar,,254.0,Satyavati,right,,20.4,20.4,,,,,,Annamayya,Annamayya,78.7729,13.827,WRIS,Course and name from WRIS only
+420,Pullava Drain,,Pullava Drain,20432,Local stream,24,Budameru,,17.0,Budameru,right,,20.4,20.4,,,,,,Eluru,Eluru,81.3463,16.572,WRIS,Course and name from WRIS only
+421,Raja Madugu,,Raja Madugu,20658,Local stream,20,Godavari,,0.0,Godavari,right,,20.4,15.5,,,,,,Eluru,Polavaram,81.3586,17.5009,WRIS,Course and name from WRIS only
+422,Bhaga Vatama Kona,,Bhaga Vatama Kona,2769,Local stream,34,Pennar,,175.0,Pulang Vagu,left,,20.4,20.4,,,,,,Tirupati; YSR Kadapa,YSR Kadapa,79.148,14.2193,WRIS,Course and name from WRIS only
+423,Utla Kona,,Utla Kona,29892,Local stream,35,Swarnamukhi,,401.0,Ralla Kalva,right,,20.3,20.3,,,,,,Tirupati,Tirupati,79.4948,13.6492,WRIS,Course and name from WRIS only
+424,Akuru Kalva,,Akuru Kalva,214,Local stream,20,Godavari,,0.0,Godavari,left,,20.3,20.3,,,,,,Polavaram,Polavaram,81.5596,17.4411,WRIS,Course and name from WRIS only
+425,Vadlamannddu Drain,,Vadlamannddu Drain,25967,Local stream,25,Krishna,yes,328.0,Lazabanda Drain,left,,20.3,20.3,,,,,,Krishna,Krishna,81.1543,16.2809,WRIS,Course and name from WRIS only
+426,Tajangi Gedda,,Tajangi Gedda,24107,Local stream,20,Godavari,,135.0,Musali Madugu,right,,20.3,20.3,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.4559,17.8503,WRIS,Course and name from WRIS only
+427,Griddaluru Kalva,,Griddaluru Kalva,8784,Local stream,32,Kandaleru,,264.0,Penner,right,,20.2,20.2,,,,,,Nellore,Nellore,79.7946,14.263,WRIS,Course and name from WRIS only
+428,Jalla Vagu,,Jalla Vagu,29437,Local stream,26,Romperu,yes,127.0,Konda Vagu,left,,20.2,20.2,,,,,,Guntur,Guntur,80.4782,16.1209,WRIS,Course and name from WRIS only
+429,Bugga Vagu,,Bugga Vagu,3883,Local stream,34,Pennar,,666.0,Talakondapalle Vanka,right,,20.2,20.2,,,,,,Tirupati,Tirupati,79.0837,13.8083,WRIS,Course and name from WRIS only
+430,Pedda Vanka,,Pedda Vanka,27097,Local stream,39,Palar,yes,293.0,Penrevulu Reu,right,,20.2,20.2,,,,,,Chittoor,Chittoor,78.9611,13.26,WRIS,Course and name from WRIS only
+431,Mutteru Nala,,Mutteru N,17492,Local stream,31,Manneru,,22.0,Manneru,left,,20.2,20.2,,,,,,Prakasam,Prakasam,79.9933,15.2121,WRIS,Course and name from WRIS only
+432,Bandaleruvu Vanka,,Bandaleruvu Vanka,1723,Local stream,34,Pennar,,467.0,Pacherimani Vanka,right,,20.1,20.1,,,,,,Tirupati; YSR Kadapa,YSR Kadapa,79.174,14.1674,WRIS,Course and name from WRIS only
+433,Marrivutla Vagu,,Marrivutla Vagu,16589,Local stream,31,Manneru,,55.0,Pillaperu,right,,20.1,20.1,,,,,,Nellore,Nellore,79.2157,14.9767,WRIS,Course and name from WRIS only
+434,Ralla,,Ralla,20744,Local stream,36,Kalangi,,295.0,Kaleru,right,,20.1,20.1,,,,,,Tirupati,Tirupati,79.9187,13.5624,WRIS,Course and name from WRIS only
+435,Alli Vagu,,Alli Vagu,279,Local stream,29,Musi,,436.0,Kppala Vagu,right,,20.1,20.1,,,,,,Prakasam,Prakasam,79.5739,15.7613,WRIS,Course and name from WRIS only
+436,Kppala Vagu,,Kppala Vagu,14211,Local stream,29,Musi,,28.0,Musi (Prakasam),left,,20.0,20.0,,,,,,Prakasam,Prakasam,79.6023,15.7402,WRIS,Course and name from WRIS only
+437,Goll Vagu,,Goll Vagu,8582,Local stream,25,Krishna,,1.0,Krishna,right,,19.9,19.9,,,,,,Palnadu,Palnadu,79.5233,16.6322,WRIS,Course and name from WRIS only
+438,Irla Vanka,,Irla Vanka,9865,Local stream,25,Krishna,,111.0,Katta Vanka,right,,19.8,15.2,,,,,,Kurnool,,77.1092,15.2626,WRIS,Course and name from WRIS only
+439,Erra Vanka,,Erra Vanka,28212,Local stream,34,Pennar,,141.0,Pageru,right,,19.8,19.8,,,,,,YSR Kadapa,YSR Kadapa,78.5524,14.5964,WRIS,Course and name from WRIS only
+440,Nalla Vagu,,Nalla Vagu,27881,Local stream,34,Pennar,,14.0,Kunderu (Kundu),right,,19.7,19.7,,,,,,YSR Kadapa,YSR Kadapa,78.6005,14.7905,WRIS,Course and name from WRIS only
+441,Tummalapalem Vagu,,Tummalapalem Vagu,25396,Local stream,26,Romperu,,123.0,Nakka Vagu,left,,19.7,19.7,,,,,,Palnadu; Guntur,Guntur,80.3294,16.0819,WRIS,Course and name from WRIS only
+442,Rella Gedda,,Rella Gedda,29530,Local stream,6,Nagavali,,59.0,Vottigedda,left,,19.7,19.7,,,,,,Parvathipuram Manyam,Parvathipuram Manyam,83.6962,18.8865,WRIS,Course and name from WRIS only
+443,Nallagonda Vagu,,Nallagonda Vagu,17875,Local stream,27,Gundlakamma,,638.0,Vemuleru,left,,19.7,19.7,,,,,,Markapuram,Markapuram,79.1345,15.4673,WRIS,Course and name from WRIS only
+444,Kottapalem Nala,,Kottapalem Nala,14176,Local stream,25,Krishna,,114.0,Uppu Drain,left,,19.7,19.7,,,,,,Bapatla,Bapatla,80.7809,15.9042,WRIS,Course and name from WRIS only
+445,Nangetti Revu,,Nangetti Revu,17990,Local stream,26,Romperu,yes,,,,,19.7,19.7,,,,,,Bapatla,,80.6629,15.9026,WRIS,Course and name from WRIS only
+446,Mahendratanaya,,Mahendratanaya,27563,Local stream,2,Mahendratanaya,,66.0,Mahendratanaya (independent),right,,19.5,13.2,,,,,,Srikakulam,Srikakulam,84.4931,18.9162,WRIS,Course and name from WRIS only
+447,Duna Vanka,,Duna Vanka,7081,Local stream,34,Pennar,,302.0,Pal Eru,right,,19.4,19.4,,,,,,Nandyal,Nandyal,78.1592,15.2357,WRIS,Course and name from WRIS only
+448,Swarnamuki,,Swarnamuki R,24039,Local stream,35,Swarnamukhi,,20.0,Swarnamukhi,left,,19.4,19.4,,,,,,Chittoor; Tirupati,Tirupati,79.2956,13.6035,WRIS,Course and name from WRIS only
+449,Nimmata Kalava,,Nimmata Kalava,18457,Local stream,20,Godavari,,656.0,Rampa Kalva,right,,19.4,19.4,,,,,,Polavaram,Polavaram,81.7436,17.4493,WRIS,Course and name from WRIS only
+450,Kabbala,,Kabbala,29021,Local stream,25,Krishna,,81.0,Chinna Hagari,right,,19.4,19.4,,,,,,Anantapuramu,Anantapuramu,76.9593,14.9232,WRIS,Course and name from WRIS only
+451,Votti Gedda,,Votti Gedda_Vegavati,26292,Local stream,6,Nagavali,,54.0,Vegavathi,right,,19.4,19.4,,,,,,Parvathipuram Manyam; Vizianagaram,Parvathipuram Manyam,83.2386,18.5263,WRIS,Course and name from WRIS only
+452,Chennampalli Vanka,,Chennampalli Vanka,4565,Local stream,25,Krishna,,23.0,Hundri (Handri),left,,19.4,19.4,,,,,,Kurnool,Kurnool,77.4841,15.5639,WRIS,Course and name from WRIS only
+453,Guru Vagu,,Guru Vagu,28729,Local stream,20,Godavari,,0.0,Godavari,left,,19.3,19.3,,,,,,Polavaram,Eluru,81.103,17.6208,WRIS,Course and name from WRIS only
+454,Pallavolu Vagu,,Pallavolu Vagu,19051,Local stream,34,Pennar,,488.0,Keta Maneru Vagu,left,,19.3,19.3,,,,,,Nellore,Nellore,79.3734,14.5684,WRIS,Course and name from WRIS only
+455,Chappangadda Nala,,Chappangadda N,4389,Local stream,19,Yeleru,,25.0,Yeleru,right,,19.3,19.3,,,,,,Polavaram,Polavaram,81.9507,17.5086,WRIS,Course and name from WRIS only
+456,Challa Kaluva,,Challa Kaluva,4143,Local stream,35,Swarnamukhi,,20.0,Swarnamukhi,left,,19.3,19.3,,,,,,Nellore,Nellore,80.1128,14.0767,WRIS,Course and name from WRIS only
+457,Pedda Kalva,,Pedda Kalva,19773,Local stream,20,Godavari,,750.0,Uppudu Kalava,left,,19.3,19.3,,,,,,Polavaram,Polavaram,81.9015,17.3384,WRIS,Course and name from WRIS only
+458,Bugga Vagu,,Bugga Vagu,3884,Local stream,34,Pennar,,915.0,Nakkala Vagu,right,,19.2,19.2,,,,,,Nandyal,Nandyal,78.3451,15.4306,WRIS,Course and name from WRIS only
+459,Kandurla Vagu,,Kandurla Vagu,11699,Local stream,27,Gundlakamma,,161.0,Kandleru,right,,19.2,19.2,,,,,,Markapuram,Markapuram,79.5623,16.0127,WRIS,Course and name from WRIS only
+460,Gundlamadugu,,Gundlamadugu R,8983,Local stream,36,Kalangi,,29.0,Kalangi,left,,19.1,19.1,,,,,,Tirupati,Tirupati,79.7854,13.7134,WRIS,Course and name from WRIS only
+461,Yadala Vagu,,Yadala Vagu,26486,Local stream,27,Gundlakamma,,11.0,Gundlakamma,right,,19.1,19.1,,,,,,Markapuram,Markapuram,79.3045,15.7811,WRIS,Course and name from WRIS only
+462,Maruna Vanka,,Maruna Vanka,16606,Local stream,34,Pennar,,2.0,Pennar (Penna),left,,19.1,19.1,,,,,,Anantapuramu,Anantapuramu,77.8926,14.9584,WRIS,Course and name from WRIS only
+463,Luni Vagu,,Luni Vagu,15641,Local stream,34,Pennar,,87.0,Jurreru,left,,19.1,19.1,,,,,,Nandyal,Nandyal,78.0926,15.3265,WRIS,Course and name from WRIS only
+464,Uppu Vagu,,Uppu Vagu,28865,Local stream,34,Pennar,,14.0,Kunderu (Kundu),right,,19.0,19.0,,,,,,YSR Kadapa,YSR Kadapa,78.6175,14.783,WRIS,Course and name from WRIS only
+465,Pedda Tummidi Drain,,Pedda Tummidi Drain,19780,Local stream,25,Krishna,yes,158.0,Pedda Lanka Drain,right,,19.0,19.0,,,,,,Krishna; Eluru (border),Krishna,81.3044,16.4378,WRIS,Course and name from WRIS only
+466,Tlingal Eru,,Tlingal Eru,25056,Local stream,39,Palar,,486.0,Garisala Vanka,left,,19.0,15.4,,,,,,Chittoor,,78.6467,12.8799,WRIS,Course and name from WRIS only
+467,Pacherimani Vanka,,Pacherimani Vanka,18808,Local stream,34,Pennar,,175.0,Pulang Vagu,left,,19.0,19.0,,,,,,Tirupati; YSR Kadapa,YSR Kadapa,79.1686,14.1867,WRIS,Course and name from WRIS only
+468,Kaipa Vagu,,Kaipa Vagu,11089,Local stream,34,Pennar,,14.0,Kunderu (Kundu),right,,18.9,18.9,,,,,,Nandyal,Nandyal,78.3412,15.2901,WRIS,Course and name from WRIS only
+469,Gunam Vagu,,Gunam Vagu,8942,Local stream,34,Pennar,,906.0,Enipaya Vagu,right,,18.8,18.8,,,,,,Nandyal,Nandyal,78.2196,15.5272,WRIS,Course and name from WRIS only
+470,Yeleru,,Yeleru R,26550,Local stream,19,Yeleru,,25.0,Yeleru,left,,18.7,18.7,,,,,,Polavaram,Polavaram,81.9518,17.515,WRIS,Course and name from WRIS only
+471,Iduna Kalva,,Iduna Kalva,9774,Local stream,35,Swarnamukhi,,20.0,Swarnamukhi,left,,18.7,18.7,,,,,,Tirupati,Tirupati,79.6984,13.78,WRIS,Course and name from WRIS only
+472,Pottellu Kalava,,Pottellu Kalava,20365,Local stream,32,Kandaleru,,375.0,Yellamanda Kalava,right,,18.7,18.7,,,,,,Nellore,Nellore,79.826,14.295,WRIS,Course and name from WRIS only
+473,Mehadri Gedda,,Mehadri Gedda,16842,Local stream,12,Narvagedda,,75.0,Naravagedda,left,,18.7,18.7,,,,,,Vizianagaram; Visakhapatnam,Visakhapatnam,83.1869,17.7728,WRIS,Course and name from WRIS only
+474,Nasagunta Vagu,,Nasagunta Vagu,18145,Local stream,34,Pennar,,488.0,Keta Maneru Vagu,right,,18.6,18.6,,,,,,Nellore,Nellore,79.2988,14.6179,WRIS,Course and name from WRIS only
+475,Mangaleru Drain,,Mangaleru Drain,16278,Local stream,25,Krishna,,999.0,Gaddigondi Kaluva,left,,18.6,18.6,,,,,,Krishna,Krishna,80.9904,15.8279,WRIS,Course and name from WRIS only
+476,Uppu Kalva,,Uppu Kalva,25846,Local stream,25,Krishna,,,,,,18.6,18.6,,,,,,Krishna,,81.0381,15.8865,WRIS,Course and name from WRIS only
+477,Maddividu Vagu,,Maddividu Vagu,15755,Local stream,20,Godavari,,656.0,Rampa Kalva,left,,18.5,18.5,,,,,,Polavaram,Polavaram,81.7634,17.4482,WRIS,Course and name from WRIS only
+478,Pallekanta Vagu,,Pallekanta Vagu,19053,Local stream,29,Musi,,388.0,Dondleru,right,,18.5,18.5,,,,,,Markapuram,Markapuram,79.6318,15.6351,WRIS,Course and name from WRIS only
+479,Gangoli Gedda,,Gangoli Gedda,7722,Local stream,20,Godavari,,5.0,Sabari,left,,18.5,4.7,,,,,,Alluri Sitharama Raju,,82.867,18.5292,WRIS,Course and name from WRIS only
+480,Mulakunta Vagu,,Mulakunta Vagu,17316,Local stream,34,Pennar,,52.0,Boggeru,left,,18.5,18.5,,,,,,Nellore,Nellore,79.3023,14.7535,WRIS,Course and name from WRIS only
+481,Maddulasari Vagu,,Maddulasari Vagu,15757,Local stream,25,Krishna,,1.0,Krishna,right,,18.5,18.5,,,,,,Markapuram,Markapuram,79.1924,16.2164,WRIS,Course and name from WRIS only
+482,Pilla Kalava,,Pilla Kalava,20119,Local stream,34,Pennar,,110.0,Biraperu,right,,18.4,18.4,,,,,,Nellore,Nellore,79.6893,14.6268,WRIS,Course and name from WRIS only
+483,Chaparayl Vagu,,Chaparayl Vagu,4380,Local stream,20,Godavari,,0.0,Godavari,left,,18.4,18.4,,,,,,Polavaram,Polavaram,81.1669,17.5745,WRIS,Course and name from WRIS only
+484,Muni Madugu,,Muni Madugu,17373,Local stream,34,Pennar,,296.0,Kannikala Vagu,right,,18.3,18.3,,,,,,Nandyal,Nandyal,78.4119,15.5689,WRIS,Course and name from WRIS only
+485,Pedda Gedda,,Pedda Gedda,19771,Local stream,20,Godavari,,156.0,Pala Eru,right,,18.3,18.0,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.3437,18.0575,WRIS,Course and name from WRIS only
+486,Garisala Vanka,,Garisala Vanka,7865,Local stream,39,Palar,,6.0,Palar,right,,18.3,5.8,,,,,,Chittoor,,78.6921,12.9035,WRIS,Course and name from WRIS only
+487,Mada Vagu,,Mada Vagu,15723,Local stream,34,Pennar,,667.0,Kanala Vagu,right,,18.2,18.2,,,,,,Nandyal,Nandyal,78.2564,15.0904,WRIS,Course and name from WRIS only
+488,Keta Maneru Vagu,,Keta Maneru Vagu,12751,Local stream,34,Pennar,,2.0,Pennar (Penna),left,,18.2,18.2,,,,,,Nellore,Nellore,79.4179,14.5375,WRIS,Course and name from WRIS only
+489,Narangliodi Nala,,Narangliodi Nala,18043,Local stream,20,Godavari,,86.0,Patala,left,,18.1,18.1,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.7886,18.3416,WRIS,Course and name from WRIS only
+490,Gubala Vagu,,Gubala Vagu,8788,Local stream,34,Pennar,,275.0,Kaveru,right,,18.1,18.1,,,,,,Nellore,Nellore,79.493,14.7573,WRIS,Course and name from WRIS only
+491,Turubaka Vagu,,Turubaka Vagu,25469,Local stream,20,Godavari,,0.0,Godavari,left,,18.1,8.2,,,,,,Polavaram,Polavaram,80.8865,17.7328,WRIS,Course and name from WRIS only
+492,Vala Eru,,Vala Eru,26015,Local stream,27,Gundlakamma,,11.0,Gundlakamma,right,,18.1,18.1,,,,,,Prakasam; Palnadu,Palnadu,79.6886,16.0007,WRIS,Course and name from WRIS only
+493,Pedda Gedda,,Pedda Gedda,27124,Local stream,6,Nagavali,,12.0,Nagavali,left,,18.0,18.0,,,,,,Parvathipuram Manyam,Vizianagaram,83.7483,18.5844,WRIS,Course and name from WRIS only
+494,Makeru Nala,,Makeru N,16007,Local stream,30,Paleru,,229.0,Makeru,right,,17.9,17.9,,,,,,Markapuram,Markapuram,79.5585,15.4619,WRIS,Course and name from WRIS only
+495,Kunderu Vagu,,Kunderu Vagu,14560,Local stream,34,Pennar,,14.0,Kunderu (Kundu),left,,17.9,17.9,,,,,,Nandyal,Nandyal,78.3629,15.2028,WRIS,Course and name from WRIS only
+496,Durmapadu Vagu,,Durmapadu Vagu,7150,Local stream,20,Godavari,,240.0,Chandra Vanka,left,,17.9,6.3,,,,,,Polavaram,Polavaram,81.1748,17.8096,WRIS,Course and name from WRIS only
+497,Goddu Vanka,,Goddu Vanka,8469,Local stream,39,Palar,yes,225.0,Kuyya Vanka,left,,17.9,17.9,,,,,,Chittoor,Chittoor,78.9734,13.2668,WRIS,Course and name from WRIS only
+498,Pala Vagu,,Pala Vagu,27702,Local stream,20,Godavari,,5.0,Sabari,left,,17.8,17.8,,,,,,Polavaram,Polavaram,81.3906,17.756,WRIS,Course and name from WRIS only
+499,Pala Eru,,Pala Eru,18983,Local stream,34,Pennar,,14.0,Kunderu (Kundu),right,,17.8,17.8,,,,,,Nandyal,Nandyal,78.3541,15.1326,WRIS,Course and name from WRIS only
+500,Cheluna Kalva,,Cheluna Kalva,4530,Local stream,20,Godavari,,281.0,Burda Kalva,right,,17.8,17.8,,,,,,Polavaram,Polavaram,81.9209,17.2996,WRIS,Course and name from WRIS only
+501,Kotala Vanka,,Kotala Vanka,14113,Local stream,34,Pennar,,432.0,Bandaleruvu Vanka,right,,17.7,17.7,,,,,,Tirupati,Tirupati,79.1559,14.1197,WRIS,Course and name from WRIS only
+502,Pandala Vagu,,Pandala Vagu,19190,Local stream,34,Pennar,,2.0,Pennar (Penna),right,,17.5,17.5,,,,,,Nellore,Nellore,79.66,14.5817,WRIS,Course and name from WRIS only
+503,Pandi Vagu,,Pandi Vagu,28732,Local stream,30,Paleru,,33.0,Paleru (Prakasam),right,,17.5,17.5,,,,,,Prakasam,Prakasam,79.9673,15.3065,WRIS,Course and name from WRIS only
+504,Darbhagiri,,Darbhagiri R,5723,Local stream,27,Gundlakamma,,11.0,Gundlakamma,left,,17.5,17.5,,,,,,Markapuram,Prakasam,79.4425,15.9476,WRIS,Course and name from WRIS only
+505,Bodeddula Vanka,,Bodeddula Vanka,3640,Local stream,35,Swarnamukhi,,20.0,Swarnamukhi,left,,17.5,17.5,,,,,,Tirupati,Tirupati,79.4104,13.5913,WRIS,Course and name from WRIS only
+506,Pedda Kalava,,Pedda Kalava,29517,Local stream,20,Godavari,,311.0,Kovvada Vagu,right,,17.4,17.4,,,,,,Eluru,Eluru,81.4709,17.2435,WRIS,Course and name from WRIS only
+507,Paderu Kalava,,Paderu Kalava,18843,Local stream,32,Kandaleru,,50.0,Kandaleru,left,,17.4,17.4,,,,,,Nellore,Nellore,79.7088,14.3335,WRIS,Course and name from WRIS only
+508,Devarabanda Kona,,Devarabanda Kona,29979,Local stream,36,Kalangi,,295.0,Kaleru,left,,17.4,17.4,,,,,,Tirupati,Tirupati,79.9579,13.6459,WRIS,Course and name from WRIS only
+509,Chintala Vagu,,Chintala Vagu,5055,Local stream,25,Krishna,,1.0,Krishna,right,,17.3,17.3,,,,,,Palnadu,Palnadu,80.1413,16.7157,WRIS,Course and name from WRIS only
+510,Chikkala Kona,,Chikkala Kona,4919,Local stream,34,Pennar,,576.0,Godimadugu Vanka,left,,17.3,17.3,,,,,,Tirupati; YSR Kadapa; Annamayya (border),Tirupati,79.0214,13.8958,WRIS,Course and name from WRIS only
+511,Papavinasa Kona,,Papavinasa Kona,19360,Local stream,35,Swarnamukhi,,237.0,Tummuru Kona,right,,17.3,17.3,,,,,,Tirupati,Tirupati,79.4393,13.7761,WRIS,Course and name from WRIS only
+512,Lower Kowsika Drain,,Lower Kowsika Drain,15523,Local stream,20,Godavari,,192.0,Vainateyam Godavari,right,,17.3,17.3,,,,,,Konaseema,Konaseema,81.9726,16.5042,WRIS,Course and name from WRIS only
+513,Pandula Vagu,,Pandula Vagu,19228,Local stream,34,Pennar,,499.0,Pala Eru,right,,17.3,17.3,,,,,,Nandyal,Nandyal,78.3403,15.134,WRIS,Course and name from WRIS only
+514,Pedda Vagu,,Pedda Vagu,26783,Local stream,20,Godavari,,5.0,Sabari,left,,17.2,17.2,,,,,,Polavaram,Polavaram,81.3722,17.7126,WRIS,Course and name from WRIS only
+515,Padda Vanka,,Padda Vanka,18839,Local stream,34,Pennar,,487.0,Mada Vagu,left,,17.2,17.2,,,,,,Anantapuramu; Nandyal,Nandyal,78.1278,15.0604,WRIS,Course and name from WRIS only
+516,Chavata Vanka,,Chavata Vanka,4509,Local stream,34,Pennar,,49.0,Mandavya,right,,17.2,17.2,,,,,,Annamayya; YSR Kadapa,YSR Kadapa,78.8138,14.0809,WRIS,Course and name from WRIS only
+517,Duppalabanda Badu,,Duppalabanda Badu,7122,Local stream,31,Manneru,,22.0,Manneru,left,,17.2,17.2,,,,,,Markapuram; Prakasam,Nellore,79.6364,15.0355,WRIS,Course and name from WRIS only
+518,Nalla Vagu,,Nalla Vagu,27885,Local stream,27,Gundlakamma,,11.0,Gundlakamma,left,,17.1,17.1,,,,,,Prakasam,Prakasam,80.0503,15.6349,WRIS,Course and name from WRIS only
+519,Mallidevi Vagu,,Mallidevi Vagu,16121,Local stream,34,Pennar,,21.0,Sagileru,left,,17.1,17.1,,,,,,YSR Kadapa,YSR Kadapa,78.9623,15.024,WRIS,Course and name from WRIS only
+520,Gundala Vanka,,Gundala Vanka,29425,Local stream,34,Pennar,,82.0,Gunjana Vagu,right,,17.0,17.0,,,,,,Tirupati,Tirupati,79.348,13.976,WRIS,Course and name from WRIS only
+521,Tadika Vagu,,Tadika Vagu,24069,Local stream,20,Godavari,,9.0,Sileru,left,,17.0,17.0,,,,,,Polavaram,Polavaram,81.6476,17.8497,WRIS,Course and name from WRIS only
+522,Gundala Kona,,Gundala Kona,8953,Local stream,34,Pennar,,607.0,Alugu Vanka,left,,17.0,17.0,,,,,,Tirupati,Tirupati,79.3786,14.1657,WRIS,Course and name from WRIS only
+523,Chandravanka,,Chandravanka,28051,Local stream,25,Krishna,,193.0,Erra Vagu,right,,16.9,16.9,,,,,,Palnadu,Palnadu,79.4766,16.4076,WRIS,Course and name from WRIS only
+524,Nirudu Vagu,,Nirudu Vagu,18511,Local stream,28,Minor drainages between Gundlakamma and Musi,,76.0,Mudugandi Eru,left,,16.9,16.9,,,,,,Prakasam,Prakasam,80.0023,15.6078,WRIS,Course and name from WRIS only
+525,Chippaleru Nala,,Chippaleru Nala,5067,Local stream,34,Pennar,yes,995.0,Uppeteru,left,,16.9,16.9,,,,,,Nellore,Nellore,80.0541,14.8124,WRIS,Course and name from WRIS only
+526,Tati,,Tati,30074,Local stream,25,Krishna,,70.0,Chandravanka,left,,16.8,16.8,,,,,,Palnadu,Palnadu,79.4073,16.5375,WRIS,Course and name from WRIS only
+527,Klupulapaya Vanka,,Klupulapaya Vanka,13733,Local stream,34,Pennar,,18.0,Papagni,left,,16.8,16.8,,,,,,YSR Kadapa,YSR Kadapa,78.4671,14.3591,WRIS,Course and name from WRIS only
+528,Vadali Drain,,Vadali Drain,25957,Local stream,20,Godavari,,162.0,Nakkala Drain,left,,16.8,16.8,,,,,,West Godavari,West Godavari,81.7843,16.5987,WRIS,Course and name from WRIS only
+529,Madira Vanka,,Madira Vanka,15791,Local stream,34,Pennar,,2.0,Pennar (Penna),left,,16.7,16.7,,,,,,Anantapuramu,Anantapuramu,77.7597,14.8943,WRIS,Course and name from WRIS only
+530,Godda Eru,,Godda Eru,8465,Local stream,39,Palar,,486.0,Garisala Vanka,left,,16.7,13.2,,,,,,Chittoor,,78.6421,12.876,WRIS,Course and name from WRIS only
+531,Pata Kaluva,,Pata Kaluva,19531,Local stream,25,Krishna,,114.0,Uppu Drain,left,,16.7,16.7,,,,,,Guntur; Bapatla,Bapatla,80.7034,16.2082,WRIS,Course and name from WRIS only
+532,Kavukora Vanka,,Kavukora Vanka,12577,Local stream,34,Pennar,,202.0,Ganganeru,left,,16.6,16.6,,,,,,YSR Kadapa; Annamayya,Annamayya,78.7551,14.2382,WRIS,Course and name from WRIS only
+533,Alumeru Vagu,,Alumeru Vagu,300,Local stream,20,Godavari,,9.0,Sileru,left,,16.6,16.6,,,,,,Polavaram,Polavaram,81.7633,17.9021,WRIS,Course and name from WRIS only
+534,Garla Vagu,,Garla Vagu,29880,Local stream,34,Pennar,,499.0,Pala Eru,right,,16.6,16.6,,,,,,Nandyal,Nandyal,78.2841,15.1549,WRIS,Course and name from WRIS only
+535,Gopalapuram Nalla,,Gopalapuram Nalla,8656,Local stream,34,Pennar,,84.0,Vakkileru,right,,16.6,16.6,,,,,,Nandyal,Nandyal,78.505,15.1602,WRIS,Course and name from WRIS only
+536,Lotu Vagu,,Lotu Vagu,28781,Local stream,20,Godavari,,5.0,Sabari,left,,16.5,16.5,,,,,,Polavaram,Polavaram,81.2844,17.5977,WRIS,Course and name from WRIS only
+537,Jalataru Kalva,,Jalataru Kalva,10042,Local stream,20,Godavari,,0.0,Godavari,right,,16.5,16.5,,,,,,Eluru,Polavaram,81.6061,17.3806,WRIS,Course and name from WRIS only
+538,Kalperu Vagu,,Kalperu Vagu,11464,Local stream,20,Godavari,,0.0,Godavari,right,,16.5,12.9,,,,,,Eluru,Polavaram,81.1971,17.5727,WRIS,Course and name from WRIS only
+539,Peratala Vagu,,Peratala Vagu,29772,Local stream,31,Manneru,,55.0,Pillaperu,left,,16.5,16.5,,,,,,Nellore,Nellore,79.2823,14.9882,WRIS,Course and name from WRIS only
+540,Ummitala Eru,,Ummitala Eru,25731,Local stream,34,Pennar,,895.0,Kammalareyu,right,,16.4,16.4,,,,,,Tirupati,Tirupati,79.15,13.9086,WRIS,Course and name from WRIS only
+541,Chitteelupu Gedda,,Chitteelupu Gedda,5150,Local stream,6,Nagavali,,451.0,Votti Gedda,right,,16.4,16.4,,,,,,Parvathipuram Manyam,Parvathipuram Manyam,83.1429,18.448,WRIS,Course and name from WRIS only
+542,Koneti Vagu,,Koneti Vagu,13984,Local stream,30,Paleru,,33.0,Paleru (Prakasam),left,,16.4,16.4,,,,,,Markapuram,Markapuram,79.5607,15.3339,WRIS,Course and name from WRIS only
+543,Kota Jeri,,Kota Jeri,14108,Local stream,34,Pennar,,302.0,Pal Eru,right,,16.3,16.3,,,,,,Nandyal,Nandyal,78.0916,15.2163,WRIS,Course and name from WRIS only
+544,Dosala Vanka,,Dosala Vanka,6836,Local stream,35,Swarnamukhi,,20.0,Swarnamukhi,right,,16.3,16.3,,,,,,Tirupati,Tirupati,79.352,13.5849,WRIS,Course and name from WRIS only
+545,Mamidivaka Gedda,,Mamidivaka Gedda,16167,Local stream,14,Sarada,,24.0,Sarada,right,,16.2,16.2,,,,,,Anakapalli,Anakapalli,82.9116,17.6136,WRIS,Course and name from WRIS only
+546,Thokapodu Kaluva,,Thokapodu Kaluva,24803,Local stream,32,Kandaleru,,50.0,Kandaleru,right,,16.1,16.1,,,,,,Nellore,Nellore,79.5483,14.3209,WRIS,Course and name from WRIS only
+547,Bodapadu Drain,,Bodapadu Drain,3632,Local stream,21,Yerrakalva,,63.0,Enamadurru drain,right,,16.1,16.1,,,,,,West Godavari,West Godavari,81.6232,16.7932,WRIS,Course and name from WRIS only
+548,Kudluru Vanka,,Kudluru Vanka,14277,Local stream,25,Krishna,,195.0,Erra Vagu,right,,16.0,16.0,,,,,,Kurnool,Kurnool,77.0849,15.7965,WRIS,Course and name from WRIS only
+549,Mida Vanka,,Mida Vanka,16933,Local stream,39,Palar,yes,225.0,Kuyya Vanka,left,,16.0,16.0,,,,,,Annamayya; Chittoor,Chittoor,78.9166,13.3161,WRIS,Course and name from WRIS only
+550,Gundala Vanka,,Gundala Vanka,29424,Local stream,34,Pennar,,331.0,Gundala Eru,left,,16.0,16.0,,,,,,Tirupati,Tirupati,79.2588,13.8977,WRIS,Course and name from WRIS only
+551,Gondra Vagu,,Gondra Vagu,29813,Local stream,34,Pennar,,499.0,Pala Eru,left,,16.0,16.0,,,,,,Nandyal,Nandyal,78.3442,15.1363,WRIS,Course and name from WRIS only
+552,Naguleru,,Naguleru,17694,Local stream,25,Krishna,,61.0,Naguleru,left,,16.0,16.0,,,,,,Palnadu,Palnadu,79.7052,16.3325,WRIS,Course and name from WRIS only
+553,Gajjaleru,,Gajjaleru R,7499,Local stream,29,Musi,,28.0,Musi (Prakasam),left,,15.9,15.9,,,,,,Markapuram (border); Prakasam,Markapuram,79.4976,15.7085,WRIS,Course and name from WRIS only
+554,Bugga Vagu,,Bugga Vagu,3881,Local stream,25,Krishna,,165.0,Pilleru Vagu,left,,15.8,15.8,,,,,,Palnadu,Palnadu,79.9198,16.5061,WRIS,Course and name from WRIS only
+555,Pandala Vagu,,Pandala Vagu,19191,Local stream,34,Pennar,,116.0,Puleti Vanka,left,,15.8,15.8,,,,,,Anantapuramu,Anantapuramu,77.6559,14.9588,WRIS,Course and name from WRIS only
+556,Mekaleru,,Mekaleru,16856,Local stream,27,Gundlakamma,,11.0,Gundlakamma,right,,15.8,15.8,,,,,,Markapuram,Markapuram,79.1989,15.6163,WRIS,Course and name from WRIS only
+557,Kaleru Drain,,Kaleru Drain,11306,Local stream,20,Godavari,,365.0,Nalluru Drain,left,,15.8,15.8,,,,,,East Godavari,East Godavari,81.923,16.8863,WRIS,Course and name from WRIS only
+558,Upputeru,,Upputeru,25854,Local stream,33,Upputeru,,56.0,Upputeru (Nellore),left,,15.7,15.7,,,,,,Nellore,Nellore,80.1004,14.2449,WRIS,Course and name from WRIS only
+559,Machara Drain,,Machara Drain,15667,Local stream,20,Godavari,,0.0,Godavari,left,,15.7,15.7,,,,,,Konaseema; East Godavari,East Godavari,81.9125,16.7357,WRIS,Course and name from WRIS only
+560,Samala Vanka,,Samala Vanka,21797,Local stream,25,Krishna,,90.0,Garchi Vanka,left,,15.7,15.7,,,,,,Kurnool,Kurnool,77.1492,15.6177,WRIS,Course and name from WRIS only
+561,Uppu Vagu,,Uppu Vagu,25847,Local stream,34,Pennar,,796.0,Nerella Yeru,right,,15.7,15.7,,,,,,Nellore,Nellore,79.3812,14.7745,WRIS,Course and name from WRIS only
+562,Paleru Vagu,,Paleru Vagu,28681,Local stream,20,Godavari,,0.0,Godavari,right,,15.7,12.2,,,,,,Eluru,Polavaram,81.0436,17.5989,WRIS,Course and name from WRIS only
+563,Vedimanbala Vagu,,Vedimanbala Vagu,26179,Local stream,26,Romperu,,133.0,Nallanda Vagu,right,,15.6,15.6,,,,,,Palnadu,Palnadu,80.1116,16.1475,WRIS,Course and name from WRIS only
+564,Turpu Vagu,,Turpu Vagu,25462,Local stream,34,Pennar,,344.0,Nalla Vagu,left,,15.5,15.5,,,,,,Nellore,Nellore,79.5433,14.4851,WRIS,Course and name from WRIS only
+565,Vedurla Kalava,,Vedurla Kalava,26184,Local stream,34,Pennar,,734.0,Kodipilla Vagu,left,,15.5,15.5,,,,,,Nandyal,Nandyal,78.5817,15.3112,WRIS,Course and name from WRIS only
+566,Sudda Vagu,,Sudda Vagu,29546,Local stream,20,Godavari,,902.0,Eduru Vagu,left,,15.4,15.4,,,,,,Polavaram,Polavaram,81.1512,17.7532,WRIS,Course and name from WRIS only
+567,Kalugu Vagu,,Kalugu Vagu,11485,Local stream,21,Yerrakalva,,93.0,Baineru Vagu,left,,15.4,15.4,,,,,,Eluru,Eluru,81.3991,17.2996,WRIS,Course and name from WRIS only
+568,Pulusu Vagu,,Pulusu Vagu,20441,Local stream,20,Godavari,,121.0,Sokal Eru,right,,15.3,15.3,,,,,,Polavaram,Polavaram,81.4922,17.7312,WRIS,Course and name from WRIS only
+569,Gottimani Kona,,Gottimani Kona,8758,Local stream,34,Pennar,,82.0,Gunjana Vagu,right,,15.2,15.2,,,,,,Tirupati,Tirupati,79.3543,14.0733,WRIS,Course and name from WRIS only
+570,Tatteru,,Tatteru R,24423,Local stream,33,Upputeru,,207.0,Venkatagiri Eru,left,,15.2,15.2,,,,,,Tirupati,Tirupati,79.6168,14.0135,WRIS,Course and name from WRIS only
+571,Chabolu Paya,,Chabolu Paya,4044,Local stream,34,Pennar,,474.0,Nasagunta Vagu,left,,15.1,15.1,,,,,,Nellore,Nellore,79.2227,14.6892,WRIS,Course and name from WRIS only
+572,Tota Vagu,,Tota Vagu,27775,Local stream,26,Romperu,yes,127.0,Konda Vagu,right,,15.1,15.1,,,,,,Palnadu; Guntur,Guntur,80.3861,16.1914,WRIS,Course and name from WRIS only
+573,Edlda Drain,,Edlda Drain,7189,Local stream,20,Godavari,,365.0,Nalluru Drain,right,,15.1,15.1,,,,,,Konaseema; East Godavari (border),East Godavari,81.8943,16.8874,WRIS,Course and name from WRIS only
+574,Pedda Vagu,,Pedda Vagu,26796,Local stream,34,Pennar,,2.0,Pennar (Penna),right,,15.1,15.1,,,,,,YSR Kadapa,YSR Kadapa,79.0442,14.448,WRIS,Course and name from WRIS only
+575,Peddagunta Kona,,Peddagunta Kona,19787,Local stream,34,Pennar,,2.0,Pennar (Penna),right,,15.1,15.1,,,,,,YSR Kadapa,YSR Kadapa,79.1577,14.4248,WRIS,Course and name from WRIS only
+576,Godimadugu Vanka,,Godimadugu Vanka,8482,Local stream,34,Pennar,,60.0,Pincha,right,,15.0,15.0,,,,,,Tirupati; YSR Kadapa; Annamayya,Annamayya,79.0004,13.9047,WRIS,Course and name from WRIS only
+577,Dhara Gadda,,Dhara Gadda,6201,Local stream,16,Thandava,,38.0,Thandava,left,,15.0,15.0,,,,,,Anakapalli,Anakapalli,82.4577,17.6368,WRIS,Course and name from WRIS only
+578,Eduru Vagu,,Eduru Vagu,29805,Local stream,20,Godavari,,536.0,Lotu Vagu,left,,14.9,14.9,,,,,,Polavaram,Polavaram,81.2901,17.5972,WRIS,Course and name from WRIS only
+579,Mogadingi Drain,,Mogadingi Drain,17035,Local stream,24,Budameru,,17.0,Budameru,left,,14.9,14.9,,,,,,West Godavari,West Godavari,81.3774,16.468,WRIS,Course and name from WRIS only
+580,Murligandi Kalava,,Murligandi Kalava,17445,Local stream,20,Godavari,,583.0,Uparutgoti Kalva,left,,14.9,14.9,,,,,,Eluru,Eluru,81.4174,17.439,WRIS,Course and name from WRIS only
+581,Utla Vagu,,Utla Vagu,25927,Local stream,34,Pennar,,204.0,Tigaeru,left,,14.9,14.9,,,,,,YSR Kadapa,YSR Kadapa,79.0727,14.7775,WRIS,Course and name from WRIS only
+582,Gaderu,,Gaderu,7365,Local stream,20,Godavari,,,,,,14.8,14.0,,,,,,Konaseema; Kakinada,,82.3147,16.8429,WRIS,Course and name from WRIS only
+583,Uparutgoti Kalva,,Uparutgoti Kalva,25817,Local stream,20,Godavari,,0.0,Godavari,right,,14.7,14.7,,,,,,Eluru,Polavaram,81.4453,17.4624,WRIS,Course and name from WRIS only
+584,Gollavani Kaluva,,Gollavani Kaluva,8588,Local stream,25,Krishna,,765.0,Golumuttapaya,left,,14.7,14.7,,,,,,Krishna,Krishna,80.9342,15.8131,WRIS,Course and name from WRIS only
+585,Man Ar,,Man Ar,16171,Local stream,39,Palar,,6.0,Palar,left,,14.6,4.7,,,,,,Chittoor (border),Chittoor,78.5328,12.6846,WRIS,Course and name from WRIS only
+586,Kappala Vagu,,Kappala Vagu,11937,Local stream,34,Pennar,,14.0,Kunderu (Kundu),right,,14.6,14.6,,,,,,Nandyal,Nandyal,78.396,15.4288,WRIS,Course and name from WRIS only
+587,Ganneru,,Ganneru,7761,Local stream,25,Krishna,,1.0,Krishna,right,,14.6,14.6,,,,,,Palnadu,Palnadu,79.9313,16.6308,WRIS,Course and name from WRIS only
+588,Ippaleru,,Ippaleru R,9858,Local stream,33,Upputeru,,399.0,Pedda Kona,right,,14.5,14.5,,,,,,Tirupati,Tirupati,79.5772,14.1012,WRIS,Course and name from WRIS only
+589,Gundalakanurna Vanka,,Gundalakanurna Vanka,8956,Local stream,39,Palar,,41.0,Ponnai (Neeva),right,,14.5,14.5,,,,,,Annamayya; Chittoor; Tirupati,Tirupati,79.0477,13.4598,WRIS,Course and name from WRIS only
+590,Muntaluti Vagu,,Muntaluti Vagu,17384,Local stream,27,Gundlakamma,,136.0,Ralla Vagu,left,,14.5,14.5,,,,,,Markapuram,Markapuram,79.1689,16.0302,WRIS,Course and name from WRIS only
+591,Dayyala Madugu,,Dayyala Madugu,5856,Local stream,20,Godavari,,404.0,Sitapalli Vagu,right,,14.5,14.5,,,,,,Polavaram,Polavaram,81.7682,17.3845,WRIS,Course and name from WRIS only
+592,Konda Vagu,,Konda Vagu,27773,Local stream,30,Paleru,,229.0,Makeru,left,,14.4,14.4,,,,,,Markapuram; Prakasam,Markapuram,79.6555,15.3962,WRIS,Course and name from WRIS only
+593,Alan Kalva,,Alan Kalva,230,Local stream,37,Araniar,,30.0,Araniar,left,,14.4,14.4,,,,,,Tirupati; Chittoor,Tirupati,79.7319,13.4144,WRIS,Course and name from WRIS only
+594,Elupukona Vagu,,Elupukona Vagu,7222,Local stream,34,Pennar,,153.0,Tummmala Vagu,left,,14.4,14.4,,,,,,YSR Kadapa,YSR Kadapa,79.2095,14.4991,WRIS,Course and name from WRIS only
+595,Zilla Vagu,,Zilla Vagu,26633,Local stream,34,Pennar,,52.0,Boggeru,right,,14.3,14.3,,,,,,Nellore,Nellore,79.5719,14.6113,WRIS,Course and name from WRIS only
+596,Gadi Vagu,,Gadi Vagu,7389,Local stream,29,Musi,,28.0,Musi (Prakasam),left,,14.3,14.3,,,,,,Prakasam,Prakasam,79.771,15.582,WRIS,Course and name from WRIS only
+597,Pedda Vagu,,Pedda Vagu,26778,Local stream,26,Romperu,yes,89.0,Tungabhadra Drain,right,,14.3,14.3,,,,,,Guntur,Guntur,80.5509,16.3105,WRIS,Course and name from WRIS only
+598,Mudigundi Vagu,,Mudigundi Vagu,17257,Local stream,28,Minor drainages between Gundlakamma and Musi,,76.0,Mudugandi Eru,right,,14.3,14.3,,,,,,Prakasam,Prakasam,80.0012,15.6078,WRIS,Course and name from WRIS only
+599,Mallamma Sela,,Mallamma Sela,16108,Local stream,34,Pennar,,296.0,Kannikala Vagu,right,,14.2,14.2,,,,,,Nandyal,Nandyal,78.4185,15.5831,WRIS,Course and name from WRIS only
+600,Kunderu Drain,,Kunderu Drain,14558,Local stream,26,Romperu,,,,,,14.2,14.2,,,,,,Bapatla,,80.5167,15.8591,WRIS,Course and name from WRIS only
+601,Kasu Vagu,,Kasu Vagu,12361,Local stream,20,Godavari,,348.0,Alugu Vagu,left,,14.2,8.7,,,,,,Polavaram,Polavaram,81.0435,17.6852,WRIS,Course and name from WRIS only
+602,Kallantangu Vagu,,Kallantangu Vagu,11411,Local stream,20,Godavari,,0.0,Godavari,left,,14.2,14.2,,,,,,Polavaram,Polavaram,81.3614,17.5002,WRIS,Course and name from WRIS only
+603,Pogulagundam Vagu,,Pogulagundam Vagu,20274,Local stream,34,Pennar,,172.0,Gundlapaya Vagu,left,,14.2,14.2,,,,,,Markapuram,Markapuram,79.0067,15.2787,WRIS,Course and name from WRIS only
+604,Mutyalamma Kalva,,Mutyalamma Kalva,17499,Local stream,20,Godavari,,0.0,Godavari,left,,14.2,14.2,,,,,,Polavaram,Eluru,81.615,17.4018,WRIS,Course and name from WRIS only
+605,Kanakavidu Vanka,,Kanakavidu Vanka,11595,Local stream,25,Krishna,,3.0,Tungabhadra,right,,14.2,14.2,,,,,,Kurnool,Kurnool,77.641,15.8942,WRIS,Course and name from WRIS only
+606,Pedda Vanka,,Pedda Vanka,27108,Local stream,25,Krishna,,7.0,Vedavathi (Hagari),right,,14.2,14.2,,,,,,Kurnool,Kurnool,77.0309,15.587,WRIS,Course and name from WRIS only
+607,Alugu Vanka,,Alugu Vanka,298,Local stream,34,Pennar,,82.0,Gunjana Vagu,right,,14.1,14.1,,,,,,Tirupati,Tirupati,79.3248,14.1883,WRIS,Course and name from WRIS only
+608,Malla Eru,,Malla Eru,16098,Local stream,35,Swarnamukhi,,237.0,Tummuru Kona,right,,14.1,14.1,,,,,,Tirupati,Tirupati,79.4862,13.7505,WRIS,Course and name from WRIS only
+609,Chintala Vagu,,Chintala Vagu,5054,Local stream,30,Paleru,,33.0,Paleru (Prakasam),left,,14.1,14.1,,,,,,Prakasam,Prakasam,79.8224,15.3213,WRIS,Course and name from WRIS only
+610,Maddimadugu Vanka,,Maddimadugu Vanka,15754,Local stream,34,Pennar,,357.0,Chinnagadi Vanka,right,,14.1,14.1,,,,,,YSR Kadapa,YSR Kadapa,78.793,14.3847,WRIS,Course and name from WRIS only
+611,Padamata Eru,,Padamata Eru,18831,Local stream,33,Upputeru,,411.0,Piligunta Kalva,left,,14.1,14.1,,,,,,Tirupati,Tirupati,79.7061,14.0711,WRIS,Course and name from WRIS only
+612,Meyala Vagu,,Meyala Vagu,16924,Local stream,20,Godavari,,0.0,Godavari,right,,14.1,14.1,,,,,,Eluru,Eluru,81.2923,17.5142,WRIS,Course and name from WRIS only
+613,Mamidikona Vagu,,Mamidikona Vagu,16165,Local stream,32,Kandaleru,,971.0,Bodayettulamarri Kaluva,right,,14.1,14.1,,,,,,Nellore,Nellore,79.5113,14.3214,WRIS,Course and name from WRIS only
+614,Somannapalle Vagu,,Somannapalle Vagu,23389,Local stream,30,Paleru,,33.0,Paleru (Prakasam),left,,14.0,14.0,,,,,,Markapuram,Markapuram,79.6232,15.3325,WRIS,Course and name from WRIS only
+615,Doracheruvu Vanka,,Doracheruvu Vanka,6820,Local stream,39,Palar,,585.0,Man Ar,right,,14.0,10.6,,,,,,Chittoor,Chittoor,78.5084,12.726,WRIS,Course and name from WRIS only
+616,Peddarutlapenta,,Peddarutlapenta,30143,Local stream,25,Krishna,,958.0,Karakali,left,,14.0,14.0,,,,,,Markapuram,Markapuram,78.9392,16.0809,WRIS,Course and name from WRIS only
+617,Voddula Vagu,,Voddula Vagu,26281,Local stream,27,Gundlakamma,,83.0,Tigaleru,left,,13.9,13.9,,,,,,Markapuram,Markapuram,79.3256,15.901,WRIS,Course and name from WRIS only
+618,Paddauppu Vagu,,Paddauppu Vagu,18841,Local stream,34,Pennar,,499.0,Pala Eru,left,,13.9,13.9,,,,,,Nandyal,Nandyal,78.2609,15.1782,WRIS,Course and name from WRIS only
+619,Wallipaya Vagu,,Wallipaya Vagu,26392,Local stream,34,Pennar,,2.0,Pennar (Penna),right,,13.9,13.9,,,,,,Nellore,Nellore,79.4019,14.5368,WRIS,Course and name from WRIS only
+620,Bominilla Vagu,,Bominilla Vagu,3707,Local stream,30,Paleru,,33.0,Paleru (Prakasam),left,,13.9,13.9,,,,,,Prakasam,Prakasam,79.7496,15.3428,WRIS,Course and name from WRIS only
+621,Sanipaya,,Sanipaya,21958,Local stream,34,Pennar,,49.0,Mandavya,right,,13.9,13.9,,,,,,YSR Kadapa,YSR Kadapa,78.9204,14.2011,WRIS,Course and name from WRIS only
+622,Pedda Vagu,,Pedda Vagu,26785,Local stream,20,Godavari,,9.0,Sileru,left,,13.8,13.8,,,,,,Polavaram,Polavaram,81.6145,17.8222,WRIS,Course and name from WRIS only
+623,Talakona Eru,,Talakona Eru,24164,Local stream,34,Pennar,,60.0,Pincha,right,,13.8,13.8,,,,,,Tirupati; Annamayya (border),Annamayya,78.9801,13.8415,WRIS,Course and name from WRIS only
+624,Chikati Vagu,,Chikati Vagu,4903,Local stream,34,Pennar,,52.0,Boggeru,right,,13.8,13.8,,,,,,Nellore,Nellore,79.5476,14.6563,WRIS,Course and name from WRIS only
+625,Kolni Gedda,,Kolni Gedda,13930,Local stream,20,Godavari,,86.0,Patala,left,,13.7,13.7,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.8322,18.3251,WRIS,Course and name from WRIS only
+626,Alugu Vagu,,Alugu Vagu,28728,Local stream,34,Pennar,,113.0,Maddi Eru,left,,13.7,13.7,,,,,,Kurnool; Nandyal,Nandyal,78.3128,15.6649,WRIS,Course and name from WRIS only
+627,Konda Vagu,,Konda Vagu,13967,Local stream,34,Pennar,,167.0,Tigaleru,left,,13.7,13.7,,,,,,YSR Kadapa,YSR Kadapa,78.4669,14.9692,WRIS,Course and name from WRIS only
+628,Nalla Nalla,,Nalla Nalla,28192,Local stream,25,Krishna,,177.0,Dandi Vagu,left,,13.6,13.6,,,,,,Palnadu,Palnadu,79.6436,16.5146,WRIS,Course and name from WRIS only
+629,Tondambedu Kalava Or China Eru,,Tondambedu Kalava Or China Eru,25108,Local stream,36,Kalangi,,295.0,Kaleru,left,,13.6,13.6,,,,,,Tirupati,Tirupati,79.9187,13.5624,WRIS,Course and name from WRIS only
+630,Chilakalamamidi Gedda,,Chilakalamamidi Gedda,4945,Local stream,20,Godavari,,273.0,Dippa Gedda,right,,13.6,13.6,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.6793,18.0894,WRIS,Course and name from WRIS only
+631,Singarakona Kaluva,,Singarakona Kaluva,23099,Local stream,36,Kalangi,,29.0,Kalangi,right,,13.5,13.5,,,,,,Tirupati,Tirupati,79.7303,13.5427,WRIS,Course and name from WRIS only
+632,Ali Madugu,,Ali Madugu,260,Local stream,20,Godavari,,0.0,Godavari,right,,13.5,11.8,,,,,,Eluru,Eluru,81.3182,17.4885,WRIS,Course and name from WRIS only
+633,Eddula Vagu,,Eddula Vagu,7187,Local stream,34,Pennar,,2.0,Pennar (Penna),right,,13.4,13.4,,,,,,YSR Kadapa,YSR Kadapa,78.2433,14.7983,WRIS,Course and name from WRIS only
+634,Akkantoka Vagu,,Akkantoka Vagu,193,Local stream,28,Minor drainages between Gundlakamma and Musi,,76.0,Mudugandi Eru,right,,13.4,13.4,,,,,,Prakasam,Prakasam,80.0582,15.5456,WRIS,Course and name from WRIS only
+635,Daring Kalva,,Daring Kalva,5743,Local stream,20,Godavari,,240.0,Chandra Vanka,left,,13.4,6.8,,,,,,Polavaram,Polavaram,81.1748,17.8096,WRIS,Course and name from WRIS only
+636,Andrangi Drain,,Andrangi Drain,578,Local stream,20,Godavari,,,,,,13.4,13.4,,,,,,Konaseema; Kakinada,,82.1756,16.788,WRIS,Course and name from WRIS only
+637,Turka Kalava,,Turka Kalava,25452,Local stream,32,Kandaleru,,375.0,Yellamanda Kalava,left,,13.3,13.3,,,,,,Nellore,Nellore,79.909,14.2523,WRIS,Course and name from WRIS only
+638,Vemuleru,,Vemuleru R,26219,Local stream,27,Gundlakamma,,11.0,Gundlakamma,right,,13.3,13.3,,,,,,Markapuram,Markapuram,79.1239,15.5602,WRIS,Course and name from WRIS only
+639,Ralla Vanka,,Ralla Vanka,20748,Local stream,34,Pennar,,241.0,Bugga Vanka,left,,13.3,13.3,,,,,,YSR Kadapa,YSR Kadapa,78.8064,14.4969,WRIS,Course and name from WRIS only
+640,Gondra Vagu,,Gondra Vagu,29812,Local stream,34,Pennar,,499.0,Pala Eru,right,,13.3,13.3,,,,,,Nandyal,Nandyal,78.299,15.1411,WRIS,Course and name from WRIS only
+641,Amudaleru,,Amudaleru,497,Local stream,34,Pennar,,204.0,Tigaeru,left,,13.2,13.2,,,,,,YSR Kadapa,YSR Kadapa,79.0521,14.8286,WRIS,Course and name from WRIS only
+642,Taderu Drain,,Taderu Drain,24068,Local stream,20,Godavari,,162.0,Nakkala Drain,left,,13.2,13.2,,,,,,West Godavari,West Godavari,81.8,16.549,WRIS,Course and name from WRIS only
+643,Poduru Vanka,,Poduru Vanka,20271,Local stream,39,Palar,,6.0,Palar,right,,13.2,13.2,,,,,,Chittoor,Chittoor,78.4008,12.8085,WRIS,Course and name from WRIS only
+644,Konderu Nala,,Konderu Nala,13977,Local stream,26,Romperu,yes,89.0,Tungabhadra Drain,right,,13.1,13.1,,,,,,Bapatla; Guntur (border),Guntur,80.5576,16.0989,WRIS,Course and name from WRIS only
+645,Kakivaya Vagu,,Kakivaya Vagu,11156,Local stream,34,Pennar,,1048.0,Kaikae Vagu,left,,13.1,13.1,,,,,,Nellore,Nellore,79.5088,14.5141,WRIS,Course and name from WRIS only
+646,Jammala Eru,,Jammala Eru,10147,Local stream,34,Pennar,,302.0,Pal Eru,right,,13.0,13.0,,,,,,Nandyal,Nandyal,78.0623,15.2385,WRIS,Course and name from WRIS only
+647,Malavuta Vagu,,Malavuta Vagu,16064,Local stream,34,Pennar,,84.0,Vakkileru,right,,13.0,13.0,,,,,,Nandyal,Nandyal,78.5365,15.2776,WRIS,Course and name from WRIS only
+648,Kuntalapadugu Vagu,,Kuntalapadugu Vagu,14615,Local stream,25,Krishna,,363.0,Palanka Vagu,right,,12.8,12.8,,,,,,Markapuram,Markapuram,79.0437,16.1661,WRIS,Course and name from WRIS only
+649,Katariki Vanka,,Katariki Vanka,12404,Local stream,25,Krishna,,3.0,Tungabhadra,right,,12.8,12.7,,,,,,Kurnool,Kurnool,77.0571,15.887,WRIS,Course and name from WRIS only
+650,Kukurhagarh,,Kukurhagarh,14368,Local stream,20,Godavari,,86.0,Patala,left,,12.8,11.4,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.7249,18.3249,WRIS,Course and name from WRIS only
+651,Dunnapotu Vagu,,Dunnapotu Vagu,7113,Local stream,31,Manneru,,979.0,Bodigundla Vagu,right,,12.7,12.7,,,,,,Nellore,Nellore,79.2308,14.9194,WRIS,Course and name from WRIS only
+652,Janne Kaluva,,Janne Kaluva,10277,Local stream,25,Krishna,,444.0,Kottapalem Nala,right,,12.7,12.7,,,,,,Bapatla,Bapatla,80.808,15.8994,WRIS,Course and name from WRIS only
+653,Mannimanu Vanka,,Mannimanu Vanka,16414,Local stream,39,Palar,,585.0,Man Ar,left,,12.7,11.7,,,,,,Chittoor,Chittoor,78.5209,12.7123,WRIS,Course and name from WRIS only
+654,Korigadda Kalava,,Korigadda Kalava,14073,Local stream,20,Godavari,,404.0,Sitapalli Vagu,right,,12.6,12.6,,,,,,Polavaram,Polavaram,81.7362,17.353,WRIS,Course and name from WRIS only
+655,Ummitala Eru,,Ummitala Eru,29894,Local stream,34,Pennar,,938.0,Pedda Kona,left,,12.6,12.6,,,,,,Tirupati,Tirupati,79.1585,13.9692,WRIS,Course and name from WRIS only
+656,Rampa Kalva,,Rampa Kalva,20813,Local stream,20,Godavari,,404.0,Sitapalli Vagu,right,,12.5,12.5,,,,,,Polavaram,Polavaram,81.7918,17.3964,WRIS,Course and name from WRIS only
+657,Utla Vagu,,Utla Vagu,25928,Local stream,34,Pennar,,216.0,Bavanasi,left,,12.4,12.4,,,,,,Nandyal,Nandyal,78.6765,15.1037,WRIS,Course and name from WRIS only
+658,Nagapatlakanamapalem Vanka,,Nagapatlakanamapalem Vanka,17574,Local stream,35,Swarnamukhi,,448.0,Swarnamuki,left,,12.4,12.4,,,,,,Tirupati,Tirupati,79.2759,13.6185,WRIS,Course and name from WRIS only
+659,Narasimhalu Kona,,Narasimhalu Kona,18047,Local stream,34,Pennar,,2.0,Pennar (Penna),right,,12.4,12.4,,,,,,YSR Kadapa,YSR Kadapa,78.4229,14.7902,WRIS,Course and name from WRIS only
+660,Kankdi Gedda,,Kankdi Gedda,11798,Local stream,20,Godavari,,86.0,Patala,right,,12.3,12.3,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.8161,18.3485,WRIS,Course and name from WRIS only
+661,Puli Vagu,,Puli Vagu,20417,Local stream,27,Gundlakamma,,742.0,Pulli Vagu,right,,12.3,12.3,,,,,,Markapuram,Markapuram,79.1722,15.5854,WRIS,Course and name from WRIS only
+662,Gandhapuneti Vanka,,Gandhapuneti Vanka,7617,Local stream,39,Palar,,148.0,Kaigallu Eru,right,,12.3,12.3,,,,,,Chittoor,Chittoor,78.6383,12.9722,WRIS,Course and name from WRIS only
+663,Ralla Revu,,Ralla Revu,20745,Local stream,20,Godavari,,681.0,Suka Revu,right,,12.3,12.3,,,,,,Polavaram,Polavaram,81.9922,17.8866,WRIS,Course and name from WRIS only
+664,Vedulapaya,,Vedulapaya,26182,Local stream,25,Krishna,,387.0,Bugga,left,,12.3,12.3,,,,,,Palnadu,Palnadu,79.5447,16.4002,WRIS,Course and name from WRIS only
+665,Gundlamada Vanka,,Gundlamada Vanka,8982,Local stream,34,Pennar,,15.0,Chitravathi,left,,12.3,12.3,,,,,,Anantapuramu,Anantapuramu,78.0767,14.7449,WRIS,Course and name from WRIS only
+666,Talakondapalle Vanka,,Talakondapalle Vanka,24165,Local stream,34,Pennar,,623.0,Talakona Eru,right,,12.3,12.3,,,,,,Tirupati,Tirupati,79.0423,13.8141,WRIS,Course and name from WRIS only
+667,Kanala Vagu,,Kanala Vagu,11606,Local stream,34,Pennar,,499.0,Pala Eru,right,,12.3,12.3,,,,,,Nandyal,Nandyal,78.3055,15.1397,WRIS,Course and name from WRIS only
+668,Pull Vagu,,Pull Vagu,20429,Local stream,34,Pennar,,172.0,Gundlapaya Vagu,left,,12.3,12.3,,,,,,Markapuram,Markapuram,78.9575,15.291,WRIS,Course and name from WRIS only
+669,Dunnapotu Vagu,,Dunnapotu Vagu,7114,Local stream,20,Godavari,,0.0,Godavari,left,,12.2,12.2,,,,,,Polavaram,Eluru,81.1091,17.622,WRIS,Course and name from WRIS only
+670,Kadali Drain,,Kadali Drain,10977,Local stream,20,Godavari,,192.0,Vainateyam Godavari,left,,12.2,12.2,,,,,,Konaseema,Konaseema,81.9606,16.4341,WRIS,Course and name from WRIS only
+671,Jala Kona,,Jala Kona,10022,Local stream,34,Pennar,,175.0,Pulang Vagu,right,,12.1,12.1,,,,,,Tirupati,Tirupati,79.1946,14.0049,WRIS,Course and name from WRIS only
+672,Pandikodu Drain,,Pandikodu Drain,29870,Local stream,24,Budameru,,196.0,Tokalapalle Drain,left,,12.1,12.1,,,,,,Eluru,Eluru,81.3264,16.7199,WRIS,Course and name from WRIS only
+673,Nityapuja Vagu,,Nityapuja Vagu,18522,Local stream,34,Pennar,,2.0,Pennar (Penna),left,,12.1,12.1,,,,,,YSR Kadapa,YSR Kadapa,78.9262,14.4681,WRIS,Course and name from WRIS only
+674,Nerella Vagu,,Nerella Vagu,28629,Local stream,31,Manneru,,22.0,Manneru,left,,12.1,12.1,,,,,,Prakasam,Prakasam,79.6909,15.0404,WRIS,Course and name from WRIS only
+675,Bottala,,Bottala,3783,Local stream,25,Krishna,,193.0,Erra Vagu,left,,12.0,12.0,,,,,,Palnadu,Palnadu,79.4102,16.3697,WRIS,Course and name from WRIS only
+676,Uppu Vagu,,Uppu Vagu_Paleru R,25848,Local stream,30,Paleru,,33.0,Paleru (Prakasam),left,,12.0,12.0,,,,,,Prakasam,Prakasam,79.9462,15.3135,WRIS,Course and name from WRIS only
+677,Pacherla Vagu,,Pacherla Vagu,18809,Local stream,34,Pennar,,14.0,Kunderu (Kundu),right,,12.0,12.0,,,,,,Nandyal,Nandyal,78.3684,15.3905,WRIS,Course and name from WRIS only
+678,Barimeda,,Barimeda,2194,Local stream,25,Krishna,,777.0,Nendra,right,,12.0,12.0,,,,,,Palnadu,Palnadu,79.8104,16.6816,WRIS,Course and name from WRIS only
+679,Chinna Eru,,Chinna Eru,5013,Local stream,39,Palar,,6.0,Palar,right,,11.9,11.9,,,,,,Chittoor,Chittoor,78.4583,12.7093,WRIS,Course and name from WRIS only
+680,Bolagunta Vagu,,Bolagunta Vagu,3694,Local stream,34,Pennar,,302.0,Pal Eru,left,,11.9,11.9,,,,,,Nandyal,Nandyal,78.1498,15.2334,WRIS,Course and name from WRIS only
+681,Suka Revu,,Suka Revu,23642,Local stream,20,Godavari,,862.0,Manipa Revu,left,,11.9,11.9,,,,,,Polavaram,Polavaram,82.0017,17.9,WRIS,Course and name from WRIS only
+682,Sangam Vagu,,Sangam Vagu,21920,Local stream,21,Yerrakalva,,106.0,Alleru Vagu,left,,11.9,11.9,,,,,,Eluru,Eluru,81.2199,17.265,WRIS,Course and name from WRIS only
+683,Nachu Vagu,,Nachu Vagu,17524,Local stream,31,Manneru,,22.0,Manneru,left,,11.9,11.9,,,,,,Markapuram,Markapuram,79.4491,15.1328,WRIS,Course and name from WRIS only
+684,Isuka Vagu,,Isuka Vagu,9900,Local stream,31,Manneru,,22.0,Manneru,left,,11.9,11.9,,,,,,Prakasam,Prakasam,79.8011,15.0974,WRIS,Course and name from WRIS only
+685,Kanda Vagu,,Kanda Vagu,27709,Local stream,24,Budameru,,17.0,Budameru,right,,11.8,7.1,,,,,,NTR,NTR,80.6502,16.7589,WRIS,Course and name from WRIS only
+686,Pala Kalava,,Pala Kalava,18978,Local stream,20,Godavari,,404.0,Sitapalli Vagu,left,,11.8,11.8,,,,,,Polavaram,Polavaram,81.7918,17.3964,WRIS,Course and name from WRIS only
+687,Pattadumanu Kona,,Pattadumanu Kona,19708,Local stream,36,Kalangi,,434.0,Ralla,left,,11.8,11.8,,,,,,Tirupati,Tirupati,79.8759,13.4892,WRIS,Course and name from WRIS only
+688,Erra Vanka,,Erra Vanka,28211,Local stream,34,Pennar,,191.0,Vangaperu,left,,11.8,11.8,,,,,,Sri Sathya Sai,Sri Sathya Sai,77.712,14.1655,WRIS,Course and name from WRIS only
+689,Pedda Gedda,,Pedda Gedda,27122,Local stream,9,Champavathi,,46.0,Champavathi,left,,11.8,11.8,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,83.1211,18.3045,WRIS,Course and name from WRIS only
+690,Borramma Gedda,,Borramma Gedda,29775,Local stream,12,Narvagedda,,75.0,Naravagedda,left,,11.8,11.8,,,,,,Anakapalli; Visakhapatnam,Visakhapatnam,83.1697,17.7873,WRIS,Course and name from WRIS only
+691,Endagandi Drain,,Endagandi Drain,29624,Local stream,24,Budameru,,187.0,Bondada Drain,left,,5.0,5.0,,,,,,West Godavari,West Godavari,81.4606,16.6209,WRIS,Course and name from WRIS only
+692,Kunti Kaluva,,Kunti Kaluva,14618,Local stream,33,Upputeru,,56.0,Upputeru (Nellore),left,,11.8,11.8,,,,,,Nellore,Nellore,79.7333,14.138,WRIS,Course and name from WRIS only
+693,Uppu Vagu,,Uppu Vagu,28866,Local stream,34,Pennar,,618.0,Paddauppu Vagu,right,,11.8,11.8,,,,,,Nandyal,Nandyal,78.23,15.2138,WRIS,Course and name from WRIS only
+694,Pedda Gedda,,Pedda Gedda,27118,Local stream,12,Narvagedda,,690.0,Borramma Gedda,right,,11.7,11.7,,,,,,Anakapalli,Anakapalli,83.1244,17.812,WRIS,Course and name from WRIS only
+695,Singavaram Gadda,,Singavaram Gadda,29115,Local stream,16,Thandava,,38.0,Thandava,left,,11.7,11.7,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.3825,17.7228,WRIS,Course and name from WRIS only
+696,Pacha Vagu,,Pacha Vagu,18794,Local stream,34,Pennar,,14.0,Kunderu (Kundu),right,,11.7,11.7,,,,,,Nandyal,Nandyal,78.3347,15.6973,WRIS,Course and name from WRIS only
+697,Marava Kona Vanka,,Marava Kona Vanka,16501,Local stream,34,Pennar,,522.0,Gundala Kona,left,,11.7,11.7,,,,,,Tirupati,Tirupati,79.3888,14.1312,WRIS,Course and name from WRIS only
+698,Podugu Kona,,Podugu Kona,20270,Local stream,34,Pennar,,520.0,Gundala Vanka,right,,11.7,11.7,,,,,,Tirupati,Tirupati,79.4055,13.9517,WRIS,Course and name from WRIS only
+699,Pedda Vagu,,Pedda Vagu,26800,Local stream,34,Pennar,,468.0,Kaipa Vagu,left,,11.6,11.6,,,,,,Nandyal,Nandyal,78.257,15.3307,WRIS,Course and name from WRIS only
+700,Gundla Vagu,,Gundla Vagu,8981,Local stream,34,Pennar,,204.0,Tigaeru,left,,11.6,11.6,,,,,,YSR Kadapa,YSR Kadapa,79.0705,14.786,WRIS,Course and name from WRIS only
+701,Erra Vagu,,Erra Vagu,29100,Local stream,34,Pennar,,14.0,Kunderu (Kundu),right,,11.6,11.6,,,,,,YSR Kadapa; Nandyal,Nandyal,78.3878,15.093,WRIS,Course and name from WRIS only
+702,Nerell Vagu,,Nerell Vagu,27612,Local stream,34,Pennar,yes,98.0,Upputeru,left,,11.6,11.6,,,,,,Nellore,Nellore,79.6344,14.9523,WRIS,Course and name from WRIS only
+703,Gollachalama Vanka,,Gollachalama Vanka,8584,Local stream,34,Pennar,,18.0,Papagni,left,,11.6,11.6,,,,,,Sri Sathya Sai,Sri Sathya Sai,78.3286,13.9327,WRIS,Course and name from WRIS only
+704,Padka Vagu,,Padka Vagu,18853,Local stream,20,Godavari,,622.0,Pedda Vagu,left,,11.6,11.6,,,,,,Polavaram,Polavaram,81.6221,17.8182,WRIS,Course and name from WRIS only
+705,Erra Vagu,,Erra Vagu,29119,Local stream,27,Gundlakamma,,11.0,Gundlakamma,right,,11.5,11.5,,,,,,Markapuram,Markapuram,79.1942,15.5999,WRIS,Course and name from WRIS only
+706,Nadimi Eru,,Nadimi Eru,29280,Local stream,25,Krishna,,1.0,Krishna,left,,11.5,11.5,,,,,,Krishna,Bapatla,80.8679,15.8362,WRIS,Course and name from WRIS only
+707,Tottimadugu Vanka,,Tottimadugu Vanka,25152,Local stream,39,Palar,,6.0,Palar,left,,11.5,2.6,,,,,,Chittoor,,78.6494,12.7766,WRIS,Course and name from WRIS only
+708,Nalla Vagu,,Nalla Vagu,27884,Local stream,29,Musi,,414.0,Pedda Vagu,left,,11.5,11.5,,,,,,Markapuram,Markapuram,79.4625,15.6665,WRIS,Course and name from WRIS only
+709,Kuruva Vagu,,Kuruva Vagu,14728,Local stream,27,Gundlakamma,,208.0,China Kandleru Vagu,left,,11.4,11.4,,,,,,Markapuram,Markapuram,79.4374,16.2261,WRIS,Course and name from WRIS only
+710,Nurugundla Vagu,,Nurugundla Vagu,18638,Local stream,34,Pennar,,488.0,Keta Maneru Vagu,left,,11.4,11.4,,,,,,Nellore,Nellore,79.2988,14.6179,WRIS,Course and name from WRIS only
+711,Ippagondi Vanka,,Ippagondi Vanka,9853,Local stream,34,Pennar,,731.0,Kalikiri Kona,right,,11.4,11.4,,,,,,Tirupati,Tirupati,79.0778,14.0368,WRIS,Course and name from WRIS only
+712,Dammidi Drain,,Dammidi Drain,5591,Local stream,24,Budameru,,17.0,Budameru,right,,11.3,11.3,,,,,,Eluru,Eluru,81.346,16.5612,WRIS,Course and name from WRIS only
+713,Donalamma Vagu,,Donalamma Vagu,6755,Local stream,34,Pennar,,175.0,Pulang Vagu,right,,11.3,11.3,,,,,,Tirupati,Tirupati,79.2083,14.1593,WRIS,Course and name from WRIS only
+714,Ralla Vagu,,Ralla Vagu,28271,Local stream,20,Godavari,,5.0,Sabari,right,,11.3,11.3,,,,,,Polavaram,Polavaram,81.3321,17.7038,WRIS,Course and name from WRIS only
+715,Paleru Vanka,,Paleru Vanka,28802,Local stream,34,Pennar,,15.0,Chitravathi,left,,11.3,11.3,,,,,,Sri Sathya Sai,Sri Sathya Sai,77.7999,14.4594,WRIS,Course and name from WRIS only
+716,Errati Kona,,Errati Kona,7264,Local stream,34,Pennar,,711.0,Ippagondi Vanka,left,,11.3,11.3,,,,,,Tirupati,Tirupati,79.096,14.0225,WRIS,Course and name from WRIS only
+717,Pala Vagu,,Pala Vagu,27703,Local stream,24,Budameru,,17.0,Budameru,left,,11.2,11.2,,,,,,NTR,NTR,80.6249,16.8436,WRIS,Course and name from WRIS only
+718,Pendluru Vanka,,Pendluru Vanka,19817,Local stream,34,Pennar,,249.0,Pamluru Vanka,left,,11.2,11.2,,,,,,YSR Kadapa,YSR Kadapa,78.3951,14.4591,WRIS,Course and name from WRIS only
+719,Pamba Kaluva,,Pamba Kaluva,19097,Local stream,35,Swarnamukhi,,20.0,Swarnamukhi,right,,11.2,11.2,,,,,,Tirupati,Tirupati,79.6619,13.6869,WRIS,Course and name from WRIS only
+720,Kalla Vagu,,Kalla Vagu,11404,Local stream,27,Gundlakamma,,152.0,Dornapu Vagu,right,,11.2,11.2,,,,,,Prakasam,Prakasam,79.8188,15.728,WRIS,Course and name from WRIS only
+721,Rustumbada Drain,,Rustumbada Drain,21485,Local stream,24,Budameru,,105.0,Gonteru Drain,left,,11.1,11.1,,,,,,West Godavari,West Godavari,81.5838,16.4224,WRIS,Course and name from WRIS only
+722,Chinna Kapavaram Drain,,Chinna Kapavaram Drain,5021,Local stream,24,Budameru,,17.0,Budameru,left,,11.1,11.1,,,,,,West Godavari,Eluru,81.3461,16.5925,WRIS,Course and name from WRIS only
+723,Lotu Kalva,,Lotu Kalva,15515,Local stream,20,Godavari,,566.0,Sudda Vagu,right,,11.1,11.1,,,,,,Polavaram,Polavaram,81.1605,17.7468,WRIS,Course and name from WRIS only
+724,Bandi Revu,,Bandi Revu,1763,Local stream,20,Godavari,,9.0,Sileru,left,,11.1,11.1,,,,,,Alluri Sitharama Raju (border); Polavaram (border),Polavaram,81.9794,18.0144,WRIS,Course and name from WRIS only
+725,Karnalapattu Eru,,Karnalapattu Eru,12195,Local stream,39,Palar,,585.0,Man Ar,left,,11.1,11.1,,,,,,Chittoor,Chittoor,78.5048,12.7751,WRIS,Course and name from WRIS only
+726,Pata Eru,,Pata Eru,19530,Local stream,30,Paleru,,33.0,Paleru (Prakasam),left,,11.1,11.1,,,,,,Prakasam,Prakasam,80.0405,15.321,WRIS,Course and name from WRIS only
+727,Chillala Kona,,Chillala Kona,4960,Local stream,34,Pennar,,331.0,Gundala Eru,left,,11.1,11.1,,,,,,Tirupati,Tirupati,79.2738,13.9181,WRIS,Course and name from WRIS only
+728,Bajugunta Vagu,,Bajugunta Vagu,29016,Local stream,30,Paleru,,33.0,Paleru (Prakasam),right,,11.0,11.0,,,,,,Prakasam,Prakasam,79.7755,15.3312,WRIS,Course and name from WRIS only
+729,Mar Vanka,,Mar Vanka,16466,Local stream,34,Pennar,,210.0,Kuthal Eru,left,,11.0,11.0,,,,,,Anantapuramu,Anantapuramu,77.7889,14.8193,WRIS,Course and name from WRIS only
+730,Pala Kalva,,Pala Kalva,18980,Local stream,36,Kalangi,,29.0,Kalangi,left,,10.9,10.9,,,,,,Tirupati,Tirupati,79.9073,13.775,WRIS,Course and name from WRIS only
+731,Kalikiri Kona,,Kalikiri Kona,11364,Local stream,34,Pennar,,44.0,Cheyyeru,right,,10.9,10.9,,,,,,Tirupati; YSR Kadapa,YSR Kadapa,79.044,14.0976,WRIS,Course and name from WRIS only
+732,Repalle Drain,,Repalle Drain,21155,Local stream,26,Romperu,yes,445.0,Nangetti Revu,left,,10.9,10.9,,,,,,Bapatla,Bapatla,80.6596,16.0152,WRIS,Course and name from WRIS only
+733,Mottisila Vagu,,Mottisila Vagu,17226,Local stream,32,Kandaleru,,50.0,Kandaleru,right,,10.8,10.8,,,,,,Nellore,Nellore,79.5151,14.3372,WRIS,Course and name from WRIS only
+734,Kodipilla Vagu,,Kodipilla Vagu,13784,Local stream,34,Pennar,,84.0,Vakkileru,left,,10.8,10.8,,,,,,Nandyal,Nandyal,78.5436,15.28,WRIS,Course and name from WRIS only
+735,Alugu Vagu / Kundereu,,Alugu Vagu / Kundereu,294,Local stream,34,Pennar,,14.0,Kunderu (Kundu),right,,10.8,10.8,,,,,,Nandyal,Nandyal,78.3517,15.3226,WRIS,Course and name from WRIS only
+736,Nakkanti Vagu,,Nakkanti Vagu,17814,Local stream,25,Krishna,,341.0,Nekkanmu Vagu,right,,10.7,10.7,,,,,,Markapuram,Markapuram,79.0091,16.1056,WRIS,Course and name from WRIS only
+737,Gurappadu Kona,,Gurappadu Kona,9047,Local stream,36,Kalangi,,29.0,Kalangi,right,,10.7,10.7,,,,,,Tirupati,Tirupati,79.7517,13.5628,WRIS,Course and name from WRIS only
+738,Muttalamvati Vanka,,Muttalamvati Vanka,17487,Local stream,34,Pennar,,153.0,Tummmala Vagu,left,,10.7,10.7,,,,,,YSR Kadapa,YSR Kadapa,79.1304,14.6773,WRIS,Course and name from WRIS only
+739,Thumuleru,,Thumuleru R,24849,Local stream,31,Manneru,,22.0,Manneru,left,,10.6,10.6,,,,,,Prakasam,Prakasam,79.9093,15.1259,WRIS,Course and name from WRIS only
+740,Nakka Vagu,,Nakka Vagu,28063,Local stream,26,Romperu,,384.0,Kappala Vagu,left,,10.6,10.6,,,,,,Bapatla,Bapatla,80.2674,15.921,WRIS,Course and name from WRIS only
+741,Talakotti Sela,,Talakotti Sela,24166,Local stream,34,Pennar,,432.0,Bandaleruvu Vanka,left,,10.6,10.6,,,,,,Tirupati,YSR Kadapa,79.1574,14.1222,WRIS,Course and name from WRIS only
+742,Pulli Vagu,,Pulli Vagu,29017,Local stream,27,Gundlakamma,,11.0,Gundlakamma,right,,10.6,10.6,,,,,,Markapuram,Markapuram,79.1817,15.5976,WRIS,Course and name from WRIS only
+743,Lotu Vagu,,Lotu Vagu,28780,Local stream,20,Godavari,,131.0,Pedda Vagu,right,,10.6,5.5,,,,,,Eluru,Eluru,81.206,17.4764,WRIS,Course and name from WRIS only
+744,Pala Vagu,,Pala Vagu,27701,Local stream,20,Godavari,,0.0,Godavari,right,,10.6,10.6,,,,,,Eluru,Eluru,81.1242,17.5947,WRIS,Course and name from WRIS only
+745,Nalla Vagu,,Nalla Vagu,27883,Local stream,34,Pennar,,14.0,Kunderu (Kundu),right,,10.6,10.6,,,,,,Nandyal,Nandyal,78.3502,15.3138,WRIS,Course and name from WRIS only
+746,Vatti Vagu,,Vatti Vagu,26163,Local stream,34,Pennar,,144.0,Enumaleru,left,,10.6,10.6,,,,,,Markapuram,Markapuram,78.8066,15.3515,WRIS,Course and name from WRIS only
+747,Jambu Kai,,Jambu Kai,10111,Local stream,35,Swarnamukhi,,20.0,Swarnamukhi,right,,10.5,10.5,,,,,,Tirupati,Tirupati,79.5786,13.6152,WRIS,Course and name from WRIS only
+748,Gandi Vagu,,Gandi Vagu,7628,Local stream,31,Manneru,,22.0,Manneru,left,,10.5,10.5,,,,,,Prakasam,Prakasam,79.789,15.0744,WRIS,Course and name from WRIS only
+749,Narlapaya Vagu,,Narlapaya Vagu,18109,Local stream,27,Gundlakamma,,83.0,Tigaleru,right,,10.5,10.5,,,,,,Markapuram,Markapuram,78.9173,15.8318,WRIS,Course and name from WRIS only
+750,Uppudu Kalava,,Uppudu Kalava,25850,Local stream,20,Godavari,,281.0,Burda Kalva,right,,10.4,10.4,,,,,,Polavaram,Polavaram,81.9209,17.2996,WRIS,Course and name from WRIS only
+751,Nerella Kaluva,,Nerella Kaluva,18304,Local stream,33,Upputeru,,411.0,Piligunta Kalva,left,,10.4,10.4,,,,,,Tirupati,Tirupati,79.7159,14.0363,WRIS,Course and name from WRIS only
+752,Kurla Vagu,,Kurla Vagu,14693,Local stream,34,Pennar,,564.0,Turpu Vagu,left,,10.3,10.3,,,,,,Nellore,Nellore,79.4977,14.4566,WRIS,Course and name from WRIS only
+753,Sangam Kaluva,,Sangam Kaluva,21919,Local stream,20,Godavari,,0.0,Godavari,left,,10.3,10.3,,,,,,Konaseema,Konaseema,82.2602,16.6425,WRIS,Course and name from WRIS only
+754,Pedda Vanka,,Pedda Vanka,27098,Local stream,34,Pennar,,18.0,Papagni,left,,10.2,10.2,,,,,,Annamayya,Annamayya,78.4881,14.1209,WRIS,Course and name from WRIS only
+755,Utukutu Drain,,Utukutu Drain,25943,Local stream,25,Krishna,yes,465.0,Pedda Tummidi Drain,left,,10.1,10.1,,,,,,Eluru; Krishna,Eluru,81.2722,16.4242,WRIS,Course and name from WRIS only
+756,Kaleti Vanka,,Kaleti Vanka,11309,Local stream,34,Pennar,,18.0,Papagni,left,,10.1,10.1,,,,,,Sri Sathya Sai; YSR Kadapa,YSR Kadapa,78.4723,14.2401,WRIS,Course and name from WRIS only
+757,Erra Vanka,,Erra Vanka,28214,Local stream,34,Pennar,,701.0,Erra Vagu,right,,10.1,10.1,,,,,,YSR Kadapa; Nandyal,Nandyal,78.3665,15.08,WRIS,Course and name from WRIS only
+758,Garla Vagu,,Garla Vagu,29879,Local stream,34,Pennar,,657.0,Utla Vagu,left,,10.1,10.1,,,,,,Nandyal,Nandyal,78.6827,15.0824,WRIS,Course and name from WRIS only
+759,Erra Vanka,,Erra Vanka,28213,Local stream,34,Pennar,,343.0,Thadakal Eru,right,,10.1,10.1,,,,,,Anantapuramu,Anantapuramu,77.6536,14.7702,WRIS,Course and name from WRIS only
+760,Bairagi Nala,,Bairagi Nala,1363,Local stream,20,Godavari,,267.0,Pita Garh,right,,10.1,10.1,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.3463,18.2562,WRIS,Course and name from WRIS only
+761,Chelama Vanka,,Chelama Vanka,4526,Local stream,39,Palar,,653.0,Mannimanu Vanka,left,,10.0,4.7,,,,,,Chittoor,Chittoor,78.5406,12.7221,WRIS,Course and name from WRIS only
+762,Chaviti Vagu,,Chaviti Vagu,4511,Local stream,32,Kandaleru,,50.0,Kandaleru,left,,10.0,10.0,,,,,,Nellore,Nellore,79.614,14.3401,WRIS,Course and name from WRIS only
+763,Thodacheruvu Vanka,,Thodacheruvu Vanka,24799,Local stream,39,Palar,,725.0,Karnalapattu Eru,right,,10.0,10.0,,,,,,Chittoor,Chittoor,78.4929,12.8471,WRIS,Course and name from WRIS only
+764,Chakala Vagu,,Chakala Vagu,4088,Local stream,34,Pennar,,564.0,Turpu Vagu,right,,9.9,9.9,,,,,,Nellore,Nellore,79.5246,14.4654,WRIS,Course and name from WRIS only
+765,Golumuttapaya,,Golumuttapaya,26864,Local stream,25,Krishna,,1.0,Krishna,left,,9.9,9.9,,,,,,Krishna,Krishna,80.892,15.8719,WRIS,Course and name from WRIS only
+766,Mallappa Vagu,,Mallappa Vagu,16111,Local stream,34,Pennar,,879.0,Kollimagula Vagu,left,,9.9,9.9,,,,,,Nandyal,Nandyal,78.2702,15.5505,WRIS,Course and name from WRIS only
+767,Rapaka Vagu,,Rapaka Vagu,20951,Local stream,20,Godavari,,5.0,Sabari,right,,9.9,9.9,,,,,,Polavaram,Polavaram,81.2952,17.6572,WRIS,Course and name from WRIS only
+768,Takadla Vagu,,Takadla Vagu,24112,Local stream,34,Pennar,,204.0,Tigaeru,left,,9.9,9.9,,,,,,YSR Kadapa,YSR Kadapa,79.0397,14.871,WRIS,Course and name from WRIS only
+769,Erra Gedda,,Erra Gedda,7257,Local stream,9,Champavathi,,199.0,Eduvampula Gedda,right,,9.9,9.9,,,,,,Vizianagaram,Vizianagaram,83.2977,18.4131,WRIS,Course and name from WRIS only
+770,Sandra Vagu,,Sandra Vagu,21904,Local stream,34,Pennar,,499.0,Pala Eru,right,,9.8,9.8,,,,,,Nandyal,Nandyal,78.2278,15.2064,WRIS,Course and name from WRIS only
+771,Ippagundam,,Ippagundam,9854,Local stream,25,Krishna,,873.0,Kollamu,right,,9.8,9.8,,,,,,Markapuram; Nandyal,Nandyal,78.8845,16.0315,WRIS,Course and name from WRIS only
+772,Swamp Drain,,Swamp Drain,24035,Local stream,24,Budameru,,164.0,Polrayu Drain,right,,9.7,9.7,,,,,,Eluru,Eluru,81.2049,16.5703,WRIS,Course and name from WRIS only
+773,Murlkikalava Drain,,Murlkikalava Drain,17446,Local stream,24,Budameru,,17.0,Budameru,left,,9.7,9.7,,,,,,Eluru,Eluru,81.1163,16.592,WRIS,Course and name from WRIS only
+774,Kukkalagundam Kona,,Kukkalagundam Kona,14330,Local stream,34,Pennar,,44.0,Cheyyeru,left,,9.6,9.6,,,,,,YSR Kadapa,YSR Kadapa,79.0254,14.1142,WRIS,Course and name from WRIS only
+775,Penchalakona Vagu,,Penchalakona Vagu,19815,Local stream,32,Kandaleru,,50.0,Kandaleru,right,,9.6,9.6,,,,,,Nellore,Nellore,79.4576,14.3562,WRIS,Course and name from WRIS only
+776,Nalla Vagu,,Nalla Vagu,27886,Local stream,26,Romperu,,220.0,Ramaih Vagu,right,,9.6,9.6,,,,,,Prakasam,Prakasam,80.1186,15.7961,WRIS,Course and name from WRIS only
+777,Nendra,,Nendra,18281,Local stream,25,Krishna,,1.0,Krishna,right,,9.5,9.5,,,,,,Palnadu,Palnadu,79.817,16.6917,WRIS,Course and name from WRIS only
+778,Gogana Vagu,,Gogana Vagu,8501,Local stream,30,Paleru,,297.0,Nerella Vagu,right,,9.5,9.5,,,,,,Markapuram,Markapuram,79.4317,15.2758,WRIS,Course and name from WRIS only
+779,Gorugummi Gedda,,Gorugummi Gedda,8731,Local stream,6,Nagavali,,35.0,Suvarnamukhi (Nagavali),left,,9.4,7.7,,,,,,Parvathipuram Manyam,Parvathipuram Manyam,83.0922,18.5858,WRIS,Course and name from WRIS only
+780,Uilliga Vagu,,Uilliga Vagu,25542,Local stream,27,Gundlakamma,,11.0,Gundlakamma,left,,9.4,9.4,,,,,,Markapuram,Markapuram,78.8113,15.6141,WRIS,Course and name from WRIS only
+781,Sapa Gedda,,Sapa Gedda,22041,Local stream,20,Godavari,,485.0,Pedda Gedda,right,,9.4,9.4,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.4398,18.1321,WRIS,Course and name from WRIS only
+782,Konda Vagu,,Konda Vagu,27772,Local stream,31,Manneru,,317.0,Dokkala Vagu,left,,9.4,9.4,,,,,,Markapuram,Markapuram,79.1296,15.1279,WRIS,Course and name from WRIS only
+783,Bankasari Kona,,Bankasari Kona,1877,Local stream,33,Upputeru,,139.0,Chakirevu Madugu,left,,9.4,9.4,,,,,,Nellore,Nellore,79.5088,14.2048,WRIS,Course and name from WRIS only
+784,Ralla Kalva,,Ralla Kalva,28874,Local stream,37,Araniar,,30.0,Araniar,left,,9.4,9.4,,,,,,Tirupati,Tirupati,79.6172,13.4061,WRIS,Course and name from WRIS only
+785,Allikodu Drain,,Allikodu Drain,282,Local stream,20,Godavari,,670.0,Kadali Drain,left,,9.4,9.4,,,,,,Konaseema,Konaseema,81.9348,16.4515,WRIS,Course and name from WRIS only
+786,Tanldepindi Vagu,,Tanldepindi Vagu,24295,Local stream,31,Manneru,,22.0,Manneru,left,,9.4,9.4,,,,,,Markapuram; Prakasam,Nellore,79.6625,15.0362,WRIS,Course and name from WRIS only
+787,Swngal Kalava,,Swngal Kalava,24043,Local stream,20,Godavari,,173.0,Pedda Vagu,right,,9.3,9.3,,,,,,Eluru,Eluru,81.508,17.3427,WRIS,Course and name from WRIS only
+788,Baluchugudem Kalva,,Baluchugudem Kalva,1614,Local stream,20,Godavari,,0.0,Godavari,left,,9.3,9.3,,,,,,Polavaram,Polavaram,81.5341,17.4389,WRIS,Course and name from WRIS only
+789,Thodukkona Vanka,,Thodukkona Vanka,24801,Local stream,32,Kandaleru,,50.0,Kandaleru,right,,9.3,9.3,,,,,,Nellore,Nellore,79.4653,14.3506,WRIS,Course and name from WRIS only
+790,Gollaguppa Vagu,,Gollaguppa Vagu,8585,Local stream,20,Godavari,,453.0,Guru Vagu,left,,9.3,8.7,,,,,,Polavaram,Polavaram,81.1323,17.7576,WRIS,Course and name from WRIS only
+791,Bhiravudukona Vagu,,Bhiravudukona Vagu,3186,Local stream,32,Kandaleru,,50.0,Kandaleru,right,,9.3,9.3,,,,,,Nellore,Nellore,79.4697,14.3517,WRIS,Course and name from WRIS only
+792,Chinnagadi Vanka,,Chinnagadi Vanka,29391,Local stream,34,Pennar,,241.0,Bugga Vanka,left,,9.3,9.3,,,,,,YSR Kadapa,YSR Kadapa,78.8695,14.3461,WRIS,Course and name from WRIS only
+793,Savati Vagu,,Savati Vagu,22373,Local stream,26,Romperu,,176.0,Sakki Vagu,right,,9.2,9.2,,,,,,Bapatla,Bapatla,80.2021,15.9961,WRIS,Course and name from WRIS only
+794,Irlakodu Drain,,Irlakodu Drain,9866,Local stream,21,Yerrakalva,,63.0,Enamadurru drain,left,,9.2,9.2,,,,,,West Godavari,West Godavari,81.5375,16.6398,WRIS,Course and name from WRIS only
+795,Karnalapattu Ar,,Karnalapattu Ar,12194,Local stream,39,Palar,,585.0,Man Ar,left,,9.1,9.1,,,,,,Chittoor,Chittoor,78.5048,12.7751,WRIS,Course and name from WRIS only
+796,Nerella Yeru,,Nerella Yeru,18306,Local stream,34,Pennar,,52.0,Boggeru,left,,9.1,9.1,,,,,,Nellore,Nellore,79.4262,14.7163,WRIS,Course and name from WRIS only
+797,Erra Kalva,,Erra Kalva,7259,Local stream,35,Swarnamukhi,,237.0,Tummuru Kona,right,,9.0,9.0,,,,,,Tirupati,Tirupati,79.4889,13.7532,WRIS,Course and name from WRIS only
+798,Gumma Revu,,Gumma Revu,8920,Local stream,20,Godavari,,862.0,Manipa Revu,right,,8.9,8.9,,,,,,Alluri Sitharama Raju (border); Polavaram,Polavaram,82.0017,17.9,WRIS,Course and name from WRIS only
+799,Bhima Vagu,,Bhima Vagu,3153,Local stream,39,Palar,,369.0,Duggamma Eru,right,,8.9,8.9,,,,,,Chittoor,Chittoor,78.5202,13.0005,WRIS,Course and name from WRIS only
+800,Ali Vagu,,Ali Vagu,261,Local stream,20,Godavari,,790.0,Gollaguppa Vagu,left,,8.8,7.8,,,,,,Polavaram,Polavaram,81.1245,17.7804,WRIS,Course and name from WRIS only
+801,Molu Vagu,,Molu Vagu,17103,Local stream,34,Pennar,,474.0,Nasagunta Vagu,right,,8.8,8.8,,,,,,Nellore; YSR Kadapa,Nellore,79.2316,14.6731,WRIS,Course and name from WRIS only
+802,Biladu Reyu,,Biladu Reyu,3451,Local stream,20,Godavari,,299.0,Kilumulu Revu,left,,8.8,8.8,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.3947,18.043,WRIS,Course and name from WRIS only
+803,Rommaligural Kalva,,Rommaligural Kalva,21312,Local stream,33,Upputeru,,381.0,Marriminupenta Yeru,left,,8.8,8.8,,,,,,Tirupati,Tirupati,79.5171,13.9633,WRIS,Course and name from WRIS only
+804,Tikkala Gedda,,Tikkala Gedda,24903,Local stream,20,Godavari,,485.0,Pedda Gedda,right,,8.8,8.8,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.4398,18.1321,WRIS,Course and name from WRIS only
+805,Parakala Vagu,,Parakala Vagu,28856,Local stream,20,Godavari,,5.0,Sabari,left,,8.7,8.7,,,,,,Polavaram,Polavaram,81.311,17.6786,WRIS,Course and name from WRIS only
+806,Salla Vagu,,Salla Vagu,21768,Local stream,34,Pennar,,14.0,Kunderu (Kundu),left,,8.7,8.7,,,,,,Nandyal,Nandyal,78.4092,15.697,WRIS,Course and name from WRIS only
+807,Peddapaya Vagu,,Peddapaya Vagu,19791,Local stream,25,Krishna,,1.0,Krishna,right,,8.7,8.7,,,,,,Nandyal,Nandyal,78.5653,16.0483,WRIS,Course and name from WRIS only
+808,Tadikota Vagu,,Tadikota Vagu,24070,Local stream,19,Yeleru,,25.0,Yeleru,left,,8.7,8.7,,,,,,Polavaram,Polavaram,81.8719,17.6235,WRIS,Course and name from WRIS only
+809,Kamakshiamma,,Kamakshiamma,11511,Local stream,25,Krishna,,341.0,Nekkanmu Vagu,left,,8.6,8.6,,,,,,Markapuram,Markapuram,78.9691,16.0978,WRIS,Course and name from WRIS only
+810,Muchukona Vanka,,Muchukona Vanka,17245,Local stream,34,Pennar,,610.0,Maddimadugu Vanka,right,,8.6,8.6,,,,,,YSR Kadapa,YSR Kadapa,78.7739,14.3334,WRIS,Course and name from WRIS only
+811,Yalaboti Vagu,,Yalaboti Vagu,26505,Local stream,25,Krishna,,61.0,Naguleru,right,,8.6,8.6,,,,,,Palnadu,Palnadu,79.7017,16.3288,WRIS,Course and name from WRIS only
+812,Annava Drain,,Annava Drain,637,Local stream,24,Budameru,,420.0,Pullava Drain,right,,8.6,8.6,,,,,,Eluru,Eluru,81.3302,16.5699,WRIS,Course and name from WRIS only
+813,Vemeieru Vagu,,Vemeieru Vagu,26217,Local stream,34,Pennar,,624.0,Chikati Vagu,right,,8.6,8.6,,,,,,Nellore,Nellore,79.5145,14.6769,WRIS,Course and name from WRIS only
+814,Chinna Vagu,,Chinna Vagu,5029,Local stream,26,Romperu,,345.0,Martutu Turpu Vagu,left,,8.6,8.6,,,,,,Bapatla,Bapatla,80.1206,16.0094,WRIS,Course and name from WRIS only
+815,Gavvala Vagu,,Gavvala Vagu,7992,Local stream,34,Pennar,,323.0,Lokki Vagu,right,,8.5,8.5,,,,,,Markapuram,Markapuram,78.8134,15.5069,WRIS,Course and name from WRIS only
+816,Guvva Gedda,,Guvva Gedda,9109,Local stream,6,Nagavali,,54.0,Vegavathi,right,,8.5,8.5,,,,,,Parvathipuram Manyam,Parvathipuram Manyam,83.1693,18.4985,WRIS,Course and name from WRIS only
+817,Chintagunta Vanka,,Chintagunta Vanka,5051,Local stream,35,Swarnamukhi,,337.0,Kalyani,right,,8.4,8.4,,,,,,Tirupati,Tirupati,79.2688,13.6596,WRIS,Course and name from WRIS only
+818,Nalla Vagu,,Nalla Vagu,27882,Local stream,30,Paleru,,33.0,Paleru (Prakasam),left,,8.4,8.4,,,,,,Prakasam,Prakasam,79.8774,15.3099,WRIS,Course and name from WRIS only
+819,Darbharavu,,Darbharavu,5724,Local stream,24,Budameru,,105.0,Gonteru Drain,left,,8.4,8.4,,,,,,West Godavari,West Godavari,81.5727,16.4058,WRIS,Course and name from WRIS only
+820,Muttipalli Vagu,,Muttipalli Vagu,17494,Local stream,32,Kandaleru,,50.0,Kandaleru,right,,8.4,8.4,,,,,,Nellore,Nellore,79.6272,14.3348,WRIS,Course and name from WRIS only
+821,Pedda Vagu,,Pedda Vagu,26797,Local stream,34,Pennar,,2.0,Pennar (Penna),right,,8.4,8.4,,,,,,Tirupati; YSR Kadapa,YSR Kadapa,79.2553,14.4701,WRIS,Course and name from WRIS only
+822,Antarvedi Drain,,Antarvedi Drain,650,Local stream,20,Godavari,,320.0,Sankaraguptam Creek,left,,8.4,8.4,,,,,,Konaseema,Konaseema,81.8031,16.3765,WRIS,Course and name from WRIS only
+823,Kanduru Vagu,,Kanduru Vagu,11700,Local stream,34,Pennar,,262.0,Valligatla,right,,8.4,8.4,,,,,,Annamayya,Annamayya,78.7522,13.5348,WRIS,Course and name from WRIS only
+824,Gudalapalle Drain,,Gudalapalle Drain,8799,Local stream,20,Godavari,,320.0,Sankaraguptam Creek,left,,8.3,8.3,,,,,,Konaseema,Konaseema,81.916,16.4157,WRIS,Course and name from WRIS only
+825,Ralala Kona,,Ralala Kona,20737,Local stream,34,Pennar,,716.0,Errati Kona,left,,8.3,8.3,,,,,,Tirupati,Tirupati,79.0907,14.0133,WRIS,Course and name from WRIS only
+826,Kummaraborlu Vanka,,Kummaraborlu Vanka,14502,Local stream,34,Pennar,,252.0,Kalleti Vagu,left,,8.3,8.3,,,,,,Tirupati,Tirupati,79.3945,14.265,WRIS,Course and name from WRIS only
+827,Suteda Bokka,,Suteda Bokka,29807,Local stream,20,Godavari,,578.0,Eduru Vagu,right,,8.2,8.2,,,,,,Polavaram,Polavaram,81.3767,17.5826,WRIS,Course and name from WRIS only
+828,Nallgunta Vagu,,Nallgunta Vagu,17885,Local stream,34,Pennar,,474.0,Nasagunta Vagu,left,,8.2,8.2,,,,,,Nellore,Nellore,79.2317,14.673,WRIS,Course and name from WRIS only
+829,Koyyaleru Nala,,Koyyaleru N,14208,Local stream,29,Musi,,171.0,Atleru,right,,8.2,8.2,,,,,,Prakasam,Prakasam,79.8335,15.4367,WRIS,Course and name from WRIS only
+830,Sudam Vagu,,Sudam Vagu,23602,Local stream,34,Pennar,,319.0,Bugga Vanka,left,,8.2,8.2,,,,,,Nandyal,Nandyal,78.6577,15.7015,WRIS,Course and name from WRIS only
+831,Mogili Vagu,,Mogili Vagu,17041,Local stream,34,Pennar,,14.0,Kunderu (Kundu),left,,8.2,8.2,,,,,,Nandyal,Nandyal,78.3861,15.6986,WRIS,Course and name from WRIS only
+832,Vadamurugu Kalava,,Vadamurugu Kalava,25960,Local stream,26,Romperu,yes,445.0,Nangetti Revu,left,,8.2,8.2,,,,,,Bapatla,Bapatla,80.6596,16.0152,WRIS,Course and name from WRIS only
+833,Kudumala Vagu,,Kudumala Vagu,14290,Local stream,29,Musi,,171.0,Atleru,right,,8.2,8.2,,,,,,Prakasam,Prakasam,79.8081,15.4552,WRIS,Course and name from WRIS only
+834,Lotu Vagu,,Lotu Vagu,15517,Local stream,32,Kandaleru,,613.0,Mamidikona Vagu,left,,8.2,8.2,,,,,,Nellore,Nellore,79.4968,14.3005,WRIS,Course and name from WRIS only
+835,Chimmili Vagu,,Chimmili Vagu,4973,Local stream,20,Godavari,,453.0,Guru Vagu,right,,8.2,6.7,,,,,,Polavaram,Polavaram,81.1323,17.7576,WRIS,Course and name from WRIS only
+836,Dhabalkona Nala,,Dhabalkona Nala,6053,Local stream,34,Pennar,,44.0,Cheyyeru,right,,8.2,8.2,,,,,,Tirupati; YSR Kadapa,YSR Kadapa,79.2357,14.3632,WRIS,Course and name from WRIS only
+837,Chapagedda Kalava,,Chapagedda Kalava,4376,Local stream,16,Thandava,,38.0,Thandava,left,,8.1,8.1,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.3647,17.7548,WRIS,Course and name from WRIS only
+838,Attakodalu Vagu,,Attakodalu Vagu,888,Local stream,20,Godavari,,514.0,Pedda Vagu,right,,8.1,8.1,,,,,,Polavaram,Polavaram,81.3797,17.7053,WRIS,Course and name from WRIS only
+839,Jonaganjilanka Vagu,,Jonaganjilanka Vagu,10756,Local stream,20,Godavari,,477.0,Maddividu Vagu,left,,8.1,8.1,,,,,,Polavaram,Polavaram,81.7543,17.5387,WRIS,Course and name from WRIS only
+840,Guntapoti Kaluva,,Guntapoti Kaluva,9024,Local stream,32,Kandaleru,,546.0,Thokapodu Kaluva,left,,8.1,8.1,,,,,,Nellore,Nellore,79.5295,14.2945,WRIS,Course and name from WRIS only
+841,Sunnapu Kona,,Sunnapu Kona,23894,Local stream,35,Swarnamukhi,,318.0,Avachari Kona,left,,8.1,8.1,,,,,,Tirupati,Tirupati,79.4198,13.6902,WRIS,Course and name from WRIS only
+842,Kalli Vagu,,Kalli Vagu,11430,Local stream,34,Pennar,,2.0,Pennar (Penna),left,,8.1,8.1,,,,,,Nellore,Nellore,79.3027,14.4868,WRIS,Course and name from WRIS only
+843,Chinna Kona,,Chinna Kona,5025,Local stream,34,Pennar,,731.0,Kalikiri Kona,left,,8.1,8.1,,,,,,Tirupati,Tirupati,79.0419,14.0821,WRIS,Course and name from WRIS only
+844,Panchanadi Drain,,Panchanadi Drain,19169,Local stream,20,Godavari,,512.0,Lower Kowsika Drain,left,,8.0,8.0,,,,,,Konaseema,Konaseema,82.0402,16.4499,WRIS,Course and name from WRIS only
+845,Mallayakunta Vagu,,Mallayakunta Vagu,16116,Local stream,34,Pennar,,410.0,Mallamkona Vagu,left,,8.0,8.0,,,,,,Nellore,Nellore,79.3853,14.4736,WRIS,Course and name from WRIS only
+846,Enamalakona Vanka,,Enamalakona Vanka,7234,Local stream,34,Pennar,,175.0,Pulang Vagu,left,,8.0,8.0,,,,,,Tirupati,Tirupati,79.2002,14.0228,WRIS,Course and name from WRIS only
+847,Pilakodu Drain,,Pilakodu Drain,30122,Local stream,24,Budameru,,243.0,Chandrayya Drain,right,,8.0,8.0,,,,,,Krishna,Krishna,81.037,16.4072,WRIS,Course and name from WRIS only
+848,Nakkala Vagu,,Nakkala Vagu,30123,Local stream,34,Pennar,,356.0,Paleru Vanka,left,,8.0,8.0,,,,,,Nandyal,Nandyal,78.4261,15.3789,WRIS,Course and name from WRIS only
+849,Edurava Drain,,Edurava Drain,7193,Local stream,24,Budameru,,420.0,Pullava Drain,right,,8.0,8.0,,,,,,Eluru,Eluru,81.3122,16.5718,WRIS,Course and name from WRIS only
+850,Chavuta Vagu,,Chavuta Vagu,4512,Local stream,34,Pennar,,1011.0,Kurra Vagu,right,,7.9,7.9,,,,,,Nandyal,Nandyal,78.3719,15.4079,WRIS,Course and name from WRIS only
+851,Mamidikonda Vagu,,Mamidikonda Vagu,16166,Local stream,34,Pennar,,153.0,Tummmala Vagu,left,,7.8,7.8,,,,,,YSR Kadapa,YSR Kadapa,79.2346,14.4928,WRIS,Course and name from WRIS only
+852,Bandaru Vagu,,Bandaru Vagu,1739,Local stream,34,Pennar,,647.0,Malavuta Vagu,left,,7.8,7.8,,,,,,Nandyal,Nandyal,78.5424,15.3557,WRIS,Course and name from WRIS only
+853,Konda Kaluva,,Konda Kaluva,13966,Local stream,33,Upputeru,,56.0,Upputeru (Nellore),left,,7.8,7.8,,,,,,Nellore,Nellore,79.7595,14.1748,WRIS,Course and name from WRIS only
+854,Lotta Vagu,,Lotta Vagu,15513,Local stream,25,Krishna,,1.0,Krishna,right,,7.8,7.8,,,,,,Nandyal,Nandyal,78.4391,16.0734,WRIS,Course and name from WRIS only
+855,Puntie Vagu,,Puntie Vagu,20486,Local stream,34,Pennar,,474.0,Nasagunta Vagu,right,,7.8,7.8,,,,,,Nellore,Nellore,79.2507,14.6444,WRIS,Course and name from WRIS only
+856,Batedu Kona,,Batedu Kona,2408,Local stream,34,Pennar,,731.0,Kalikiri Kona,left,,7.8,7.8,,,,,,Tirupati,Tirupati,79.0778,14.0368,WRIS,Course and name from WRIS only
+857,Sarava Vagu,,Sarava Vagu,22138,Local stream,34,Pennar,,519.0,Mallidevi Vagu,left,,7.8,7.8,,,,,,YSR Kadapa,YSR Kadapa,79.0222,15.0987,WRIS,Course and name from WRIS only
+858,Somne Vagu,,Somne Vagu,23401,Local stream,34,Pennar,,855.0,Puntie Vagu,right,,7.8,7.8,,,,,,Nellore,Nellore,79.237,14.6421,WRIS,Course and name from WRIS only
+859,Palakodu Drain,,Palakodu Drain,30106,Local stream,24,Budameru,,105.0,Gonteru Drain,left,,7.8,7.8,,,,,,East Godavari (border); West Godavari,West Godavari,81.71,16.7048,WRIS,Course and name from WRIS only
+860,Kappala Vagu,,Kappala Vagu,11936,Local stream,25,Krishna,,58.0,Eddu Vagu,left,,7.8,7.8,,,,,,Palnadu,Palnadu,80.2329,16.5776,WRIS,Course and name from WRIS only
+861,Kankarapalli Vagu,,Kankarapalli Vagu,11792,Local stream,19,Yeleru,,470.0,Yeleru,right,,7.7,7.7,,,,,,Polavaram,Polavaram,81.9565,17.6022,WRIS,Course and name from WRIS only
+862,Manipa Revu,,Manipa Revu,16353,Local stream,20,Godavari,,724.0,Bandi Revu,left,,7.7,7.7,,,,,,Alluri Sitharama Raju (border); Polavaram,Alluri Sitharama Raju,82.0264,17.9469,WRIS,Course and name from WRIS only
+863,Kattunga Drain,,Kattunga Drain,12527,Local stream,20,Godavari,,0.0,Godavari,right,,7.7,7.7,,,,,,Konaseema,Konaseema,81.7575,16.8583,WRIS,Course and name from WRIS only
+864,Varlghedu Drain,,Varlghedu Drain,26120,Local stream,21,Yerrakalva,,63.0,Enamadurru drain,left,,7.7,7.7,,,,,,West Godavari,West Godavari,81.5925,16.7314,WRIS,Course and name from WRIS only
+865,Chintalapalle Drain,,Chintalapalle Drain,5056,Local stream,20,Godavari,,670.0,Kadali Drain,,,7.7,7.7,,,,,,Konaseema,Konaseema,81.8822,16.4495,WRIS,Course and name from WRIS only
+866,Kannappadu Kona,,Kannappadu Kona,11823,Local stream,36,Kalangi,,29.0,Kalangi,right,,7.6,7.6,,,,,,Tirupati,Tirupati,79.7889,13.59,WRIS,Course and name from WRIS only
+867,Chinnapenchalakona Kaluva,,Chinnapenchalakona Kaluva,5039,Local stream,32,Kandaleru,,980.0,Alugu Vagu,right,,7.6,7.6,,,,,,Nellore,Nellore,79.4507,14.3649,WRIS,Course and name from WRIS only
+868,Palakodu Drain,,Palakodu Drain,30105,Local stream,21,Yerrakalva,,63.0,Enamadurru drain,left,,7.6,7.6,,,,,,West Godavari,West Godavari,81.5389,16.6777,WRIS,Course and name from WRIS only
+869,Teki Drain,,Teki Drain,24471,Local stream,20,Godavari,,559.0,Machara Drain,right,,7.6,7.6,,,,,,Konaseema; East Godavari,East Godavari,81.9212,16.741,WRIS,Course and name from WRIS only
+870,Alli Kalva,,Alli Kalva,278,Local stream,36,Kalangi,,412.0,Chinna Kalva,right,,7.5,7.5,,,,,,Tirupati,Tirupati,79.8478,13.6252,WRIS,Course and name from WRIS only
+871,Pokri Chala,,Pokri Chala,20288,Local stream,25,Krishna,,1.0,Krishna,right,,7.5,7.5,,,,,,Palnadu,Palnadu,79.2337,16.4589,WRIS,Course and name from WRIS only
+872,Tandakula Dari,,Tandakula Dari,24253,Local stream,34,Pennar,,1006.0,Karuku Yeru,right,,7.5,7.5,,,,,,Tirupati,Tirupati,79.1019,13.9827,WRIS,Course and name from WRIS only
+873,Kollamu,,Kollamu,13920,Local stream,25,Krishna,,1.0,Krishna,right,,7.5,7.5,,,,,,Nandyal,Nandyal,78.8285,16.062,WRIS,Course and name from WRIS only
+874,Eddula Kona,,Eddula Kona,7186,Local stream,34,Pennar,,659.0,Narasimhalu Kona,right,,7.5,7.5,,,,,,YSR Kadapa,YSR Kadapa,78.4148,14.7823,WRIS,Course and name from WRIS only
+875,Nerella Vagu,,Nerella Vagu,18305,Local stream,34,Pennar,,275.0,Kaveru,left,,7.5,7.5,,,,,,Nellore,Nellore,79.5099,14.7424,WRIS,Course and name from WRIS only
+876,Rudryajadu Drain,,Rudryajadu Drain,29696,Local stream,24,Budameru,,579.0,Mogadingi Drain,right,,7.4,7.4,,,,,,West Godavari,West Godavari,81.4028,16.4829,WRIS,Course and name from WRIS only
+877,Kottella Vagu,,Kottella Vagu,14179,Local stream,25,Krishna,,138.0,Pedda Vagu,left,,7.4,7.4,,,,,,Guntur,Guntur,80.5056,16.4662,WRIS,Course and name from WRIS only
+878,Bujugunta Vagu,,Bujugunta Vagu,3900,Local stream,30,Paleru,,33.0,Paleru (Prakasam),right,,7.4,7.4,,,,,,Prakasam,Prakasam,79.7999,15.3249,WRIS,Course and name from WRIS only
+879,Kollimagula Vagu,,Kollimagula Vagu,13928,Local stream,34,Pennar,,336.0,Kollam Vagu,right,,7.4,7.4,,,,,,Nandyal,Nandyal,78.3016,15.5488,WRIS,Course and name from WRIS only
+880,Pedda Vagu,,Pedda Vagu,19781,Local stream,32,Kandaleru,,375.0,Yellamanda Kalava,left,,7.4,7.4,,,,,,Nellore,Nellore,79.826,14.295,WRIS,Course and name from WRIS only
+881,Pala Kona,,Pala Kona,29288,Local stream,34,Pennar,,44.0,Cheyyeru,left,,7.4,7.4,,,,,,YSR Kadapa,YSR Kadapa,79.0057,14.157,WRIS,Course and name from WRIS only
+882,Mudu Vagulu,,Mudu Vagulu,17263,Local stream,34,Pennar,,104.0,Paleru,left,,7.3,7.3,,,,,,Nandyal,Nandyal,78.6852,15.4868,WRIS,Course and name from WRIS only
+883,Nerella Vagu,,Nerella Vagu,28631,Local stream,30,Paleru,,229.0,Makeru,right,,7.3,7.3,,,,,,Markapuram,Markapuram,79.557,15.4625,WRIS,Course and name from WRIS only
+884,Devarakonda Vanka,,Devarakonda Vanka,30157,Local stream,35,Swarnamukhi,,976.0,Chintaginta Vanka,right,,7.3,7.3,,,,,,Tirupati,Tirupati,79.2505,13.7183,WRIS,Course and name from WRIS only
+885,Magalusi Sela,,Magalusi Sela,29328,Local stream,25,Krishna,,1.0,Krishna,right,,7.3,7.3,,,,,,Nandyal,Nandyal,78.8893,16.0848,WRIS,Course and name from WRIS only
+886,Sudda Kalava,,Sudda Kalava,23606,Local stream,32,Kandaleru,,546.0,Thokapodu Kaluva,right,,7.2,7.2,,,,,,Nellore,Nellore,79.5419,14.3093,WRIS,Course and name from WRIS only
+887,Medra Gedda,,Medra Gedda,16828,Local stream,14,Sarada,,24.0,Sarada,left,,7.2,7.2,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.9448,18.1814,WRIS,Course and name from WRIS only
+888,Nakkala Vagu,,Nakkala Vagu,17810,Local stream,29,Musi,,28.0,Musi (Prakasam),right,,7.2,7.2,,,,,,Markapuram,Prakasam,79.6462,15.6957,WRIS,Course and name from WRIS only
+889,Chilaka Vagu,,Chilaka Vagu,4943,Local stream,20,Godavari,,121.0,Sokal Eru,left,,7.2,7.2,,,,,,Polavaram,Polavaram,81.4689,17.7175,WRIS,Course and name from WRIS only
+890,Bhaggeswaram Drain,,Bhaggeswaram Drain,2783,Local stream,24,Budameru,,105.0,Gonteru Drain,left,,7.2,7.2,,,,,,West Godavari,West Godavari,81.6349,16.4847,WRIS,Course and name from WRIS only
+891,Anupu Kona,,Anupu Kona,656,Local stream,35,Swarnamukhi,,337.0,Kalyani,left,,7.2,7.2,,,,,,Tirupati,Tirupati,79.2654,13.6722,WRIS,Course and name from WRIS only
+892,Bonasi Vagu,,Bonasi Vagu,3713,Local stream,34,Pennar,,84.0,Vakkileru,left,,7.1,7.1,,,,,,Nandyal,Nandyal,78.5645,14.9693,WRIS,Course and name from WRIS only
+893,Turu Vagu,,Turu Vagu,25468,Local stream,20,Godavari,,121.0,Sokal Eru,left,,7.1,7.1,,,,,,Polavaram,Polavaram,81.5702,17.7204,WRIS,Course and name from WRIS only
+894,Tella Vagu,,Tella Vagu,30073,Local stream,20,Godavari,,902.0,Eduru Vagu,left,,7.1,7.1,,,,,,Polavaram,Polavaram,81.1471,17.7545,WRIS,Course and name from WRIS only
+895,Kammalareyu,,Kammalareyu,11555,Local stream,34,Pennar,,655.0,Ummitala Eru,right,,7.1,7.1,,,,,,Tirupati,Tirupati,79.1408,13.9211,WRIS,Course and name from WRIS only
+896,Pedda Kona,,Pedda Kona,29895,Local stream,34,Pennar,,741.0,Talakotti Sela,right,,7.0,7.0,,,,,,Tirupati,Tirupati,79.1024,14.0875,WRIS,Course and name from WRIS only
+897,Chama Kona,,Chama Kona,4157,Local stream,34,Pennar,,913.0,Rapur Kona,left,,7.0,7.0,,,,,,Tirupati,Tirupati,79.3991,14.1704,WRIS,Course and name from WRIS only
+898,Ponnamanda Drain2,,Ponnamanda Drain2,20310,Local stream,20,Godavari,,320.0,Sankaraguptam Creek,left,,6.9,6.9,,,,,,Konaseema,Konaseema,81.9435,16.4236,WRIS,Course and name from WRIS only
+899,Pedda Vanka,,Pedda Vanka,27095,Local stream,39,Palar,,6.0,Palar,left,,6.9,6.9,,,,,,Chittoor,Chittoor,78.4995,12.682,WRIS,Course and name from WRIS only
+900,Gorri Gadda,,Gorri Gadda,8728,Local stream,16,Thandava,,577.0,Dhara Gadda,right,,6.9,6.9,,,,,,Anakapalli,Anakapalli,82.4773,17.6788,WRIS,Course and name from WRIS only
+901,Mabbu Kona,,Mabbu Kona,15662,Local stream,35,Swarnamukhi,,337.0,Kalyani,left,,6.9,6.9,,,,,,Tirupati,Tirupati,79.2645,13.6749,WRIS,Course and name from WRIS only
+902,Eduru Vagu,,Eduru Vagu,29806,Local stream,20,Godavari,,453.0,Guru Vagu,left,,6.9,6.9,,,,,,Polavaram,Polavaram,81.1418,17.7486,WRIS,Course and name from WRIS only
+903,Tinralova Katva,,Tinralova Katva,24969,Local stream,20,Godavari,,477.0,Maddividu Vagu,left,,6.9,6.9,,,,,,Polavaram,Polavaram,81.769,17.5812,WRIS,Course and name from WRIS only
+904,Tumma Kona,,Tumma Kona,25393,Local stream,34,Pennar,,44.0,Cheyyeru,left,,6.8,6.8,,,,,,YSR Kadapa,YSR Kadapa,79.018,14.1258,WRIS,Course and name from WRIS only
+905,Tella Vagu,,Tella Vagu,30072,Local stream,20,Godavari,,889.0,Chilaka Vagu,right,,6.8,6.8,,,,,,Polavaram,Polavaram,81.4754,17.6976,WRIS,Course and name from WRIS only
+906,Enipaya Vagu,,Enipaya Vagu,7238,Local stream,34,Pennar,,766.0,Mallappa Vagu,right,,6.8,6.8,,,,,,Nandyal,Nandyal,78.2498,15.5505,WRIS,Course and name from WRIS only
+907,Konda Vagu,,Konda Vagu,27776,Local stream,24,Budameru,,685.0,Kanda Vagu,left,,6.8,4.6,,,,,,NTR,NTR,80.5972,16.8015,WRIS,Course and name from WRIS only
+908,Karakkona Vagu,,Karakkona Vagu,12003,Local stream,32,Kandaleru,,733.0,Mottisila Vagu,right,,6.8,6.8,,,,,,Nellore,Nellore,79.4628,14.3182,WRIS,Course and name from WRIS only
+909,Reddigunta Vagu,,Reddigunta Vagu,21093,Local stream,34,Pennar,,502.0,Pandala Vagu,left,,6.8,6.8,,,,,,Nellore,Nellore,79.6229,14.5224,WRIS,Course and name from WRIS only
+910,Nakka Vagu,,Nakka Vagu,17805,Local stream,34,Pennar,,275.0,Kaveru,left,,6.8,6.8,,,,,,Nellore,Nellore,79.5301,14.7321,WRIS,Course and name from WRIS only
+911,Iruku Sela,,Iruku Sela,9872,Local stream,34,Pennar,,14.0,Kunderu (Kundu),right,,6.8,6.8,,,,,,Nandyal,Nandyal,78.4338,15.6248,WRIS,Course and name from WRIS only
+912,Pilakodu Drain,,Pilakodu Drain,30121,Local stream,24,Budameru,,243.0,Chandrayya Drain,right,,6.8,6.8,,,,,,Krishna,Krishna,80.9881,16.3908,WRIS,Course and name from WRIS only
+913,Rapur Kona,,Rapur Kona,20962,Local stream,34,Pennar,,607.0,Alugu Vanka,left,,6.7,6.7,,,,,,Tirupati,Tirupati,79.3885,14.1729,WRIS,Course and name from WRIS only
+914,Vasagummi Guda,,Vasagummi Guda,26136,Local stream,20,Godavari,,256.0,Vasarevu Gadda,left,,6.7,6.7,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.4345,18.2801,WRIS,Course and name from WRIS only
+915,Nakkala Vagu,,Nakkala Vagu,30124,Local stream,34,Pennar,,1011.0,Kurra Vagu,left,,6.7,6.7,,,,,,Nandyal,Nandyal,78.3451,15.4306,WRIS,Course and name from WRIS only
+916,Chembadava Drain,,Chembadava Drain,4536,Local stream,19,Yeleru,yes,97.0,Tullabhanga Drain,right,,6.7,6.7,,,,,,East Godavari,East Godavari,82.0379,16.8841,WRIS,Course and name from WRIS only
+917,Nali Creek,,Nali Creek,17862,Local stream,24,Budameru,yes,,,,,6.7,6.7,,,,,,West Godavari,,81.6202,16.3491,WRIS,Course and name from WRIS only
+918,Balusuchanda Kalva,,Balusuchanda Kalva,1622,Local stream,25,Krishna,,1.0,Krishna,right,,6.6,6.5,,,,,,Nandyal,Nandyal,78.5588,16.0455,WRIS,Course and name from WRIS only
+919,Kona Kalva,,Kona Kalva,13955,Local stream,36,Kalangi,,629.0,Tondambedu Kalava Or China Eru,right,,6.6,6.6,,,,,,Tirupati,Tirupati,79.9022,13.5462,WRIS,Course and name from WRIS only
+920,Gunda Vagu,,Gunda Vagu,29778,Local stream,25,Krishna,,387.0,Bugga,left,,6.6,6.6,,,,,,Palnadu,Palnadu,79.5563,16.3673,WRIS,Course and name from WRIS only
+921,Patravani Sela,,Patravani Sela,19698,Local stream,34,Pennar,,550.0,Gundala Vanka,left,,6.5,6.5,,,,,,Tirupati,Tirupati,79.243,13.8728,WRIS,Course and name from WRIS only
+922,Boggulla Vagu,,Boggulla Vagu,3663,Local stream,34,Pennar,,52.0,Boggeru,right,,6.5,6.5,,,,,,Nellore,Nellore,79.1859,14.8119,WRIS,Course and name from WRIS only
+923,Erra Vagu,,Erra Vagu,29101,Local stream,34,Pennar,,640.0,Gondra Vagu,right,,6.5,6.5,,,,,,Nandyal,Nandyal,78.2428,15.1184,WRIS,Course and name from WRIS only
+924,Chillamani Kona Yeru,,Chillamani Kona Yeru,4962,Local stream,33,Upputeru,,239.0,Alapaleru,left,,6.4,6.4,,,,,,Tirupati,Tirupati,79.4828,14.0306,WRIS,Course and name from WRIS only
+925,Chikari Vagu,,Chikari Vagu,4902,Local stream,34,Pennar,,410.0,Mallamkona Vagu,right,,6.3,6.3,,,,,,Nellore,Nellore,79.3908,14.4282,WRIS,Course and name from WRIS only
+926,Saripalle Drain,,Saripalle Drain,22176,Local stream,20,Godavari,,0.0,Godavari,right,,6.3,6.3,,,,,,West Godavari,Konaseema,81.7113,16.4419,WRIS,Course and name from WRIS only
+927,Mamidimanu Kona,,Mamidimanu Kona,30158,Local stream,35,Swarnamukhi,,337.0,Kalyani,left,,6.3,6.3,,,,,,Tirupati,Tirupati,79.2593,13.7253,WRIS,Course and name from WRIS only
+928,Yeddupotu Kalva,,Yeddupotu Kalva,26541,Local stream,20,Godavari,,240.0,Chandra Vanka,left,,6.3,4.7,,,,,,Polavaram,Polavaram,81.2392,17.7963,WRIS,Course and name from WRIS only
+929,Munjuluru Drain,,Munjuluru Drain,17380,Local stream,25,Krishna,yes,328.0,Lazabanda Drain,left,,6.3,6.3,,,,,,Krishna,Krishna,81.2291,16.3084,WRIS,Course and name from WRIS only
+930,Nakkala Vanka,,Nakkala Vanka,17813,Local stream,35,Swarnamukhi,,505.0,Bodeddula Vanka,left,,6.3,6.3,,,,,,Tirupati,Tirupati,79.356,13.6036,WRIS,Course and name from WRIS only
+931,Ura Sela,,Ura Sela,25858,Local stream,34,Pennar,,484.0,Muni Madugu,left,,6.3,6.3,,,,,,Nandyal,Nandyal,78.3854,15.5743,WRIS,Course and name from WRIS only
+932,Gundala Vagu,,Gundala Vagu,8955,Local stream,25,Krishna,,387.0,Bugga,right,,6.3,6.3,,,,,,Palnadu,Palnadu,79.5521,16.4208,WRIS,Course and name from WRIS only
+933,Urinarava Vagu,,Urinarava Vagu,25874,Local stream,27,Gundlakamma,,11.0,Gundlakamma,left,,6.3,6.3,,,,,,Markapuram,Markapuram,78.7806,15.6308,WRIS,Course and name from WRIS only
+934,Chaviti Vagu,,Chaviti Vagu,4510,Local stream,29,Musi,,596.0,Gadi Vagu,left,,6.2,6.2,,,,,,Prakasam,Prakasam,79.7611,15.6162,WRIS,Course and name from WRIS only
+935,Pedda Vagu,,Pedda Vagu,26768,Local stream,25,Krishna,,444.0,Kottapalem Nala,right,,6.2,6.2,,,,,,Bapatla,Bapatla,80.8031,15.8564,WRIS,Course and name from WRIS only
+936,Pinna Drain,,Pinna Drain,20169,Local stream,20,Godavari,,528.0,Vadali Drain,left,,6.2,6.2,,,,,,West Godavari,West Godavari,81.7915,16.6225,WRIS,Course and name from WRIS only
+937,Mogadala Kona,,Mogadala Kona,17033,Local stream,34,Pennar,,731.0,Kalikiri Kona,left,,6.2,6.2,,,,,,Tirupati,Tirupati,79.0641,14.0609,WRIS,Course and name from WRIS only
+938,Pedda Kona,,Pedda Kona,29896,Local stream,34,Pennar,,175.0,Pulang Vagu,left,,6.1,6.1,,,,,,Tirupati,Tirupati,79.1946,14.0049,WRIS,Course and name from WRIS only
+939,Ponna Kalva,,Ponna Kalva,20308,Local stream,36,Kalangi,,29.0,Kalangi,left,,6.1,6.1,,,,,,Tirupati,Tirupati,79.8478,13.7635,WRIS,Course and name from WRIS only
+940,Ninni Gedda,,Ninni Gedda,18482,Local stream,14,Sarada,,24.0,Sarada,left,,6.1,6.1,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.9344,18.1786,WRIS,Course and name from WRIS only
+941,Mogaiturru Drain,,Mogaiturru Drain,17036,Local stream,24,Budameru,,721.0,Rustumbada Drain,right,,6.1,6.1,,,,,,West Godavari,West Godavari,81.6345,16.4357,WRIS,Course and name from WRIS only
+942,Guya Vagu,,Guya Vagu,9111,Local stream,20,Godavari,,0.0,Godavari,left,,6.0,6.0,,,,,,Polavaram,Polavaram,81.4894,17.4775,WRIS,Course and name from WRIS only
+943,Kopalla Drain,,Kopalla Drain,14013,Local stream,24,Budameru,,187.0,Bondada Drain,left,,6.0,6.0,,,,,,West Godavari,West Godavari,81.474,16.4946,WRIS,Course and name from WRIS only
+944,Erra Kalava,,Erra Kalava,7258,Local stream,20,Godavari,,500.0,Cheluna Kalva,right,,6.0,6.0,,,,,,Polavaram,Polavaram,81.9516,17.3451,WRIS,Course and name from WRIS only
+945,Artamuru Drain,,Artamuru Drain,799,Local stream,25,Krishna,yes,328.0,Lazabanda Drain,left,,6.0,6.0,,,,,,Krishna,Krishna,81.2373,16.3108,WRIS,Course and name from WRIS only
+946,Marriutla Vanka,,Marriutla Vanka,16588,Local stream,34,Pennar,,501.0,Kotala Vanka,right,,5.9,5.9,,,,,,Tirupati,Tirupati,79.1563,14.0629,WRIS,Course and name from WRIS only
+947,Thurpu Vagu,,Thurpu Vagu,24857,Local stream,27,Gundlakamma,,518.0,Nalla Vagu,left,,5.9,5.9,,,,,,Prakasam,Prakasam,80.0478,15.6962,WRIS,Course and name from WRIS only
+948,Kamperu Drain,,Kamperu Drain,11563,Local stream,26,Romperu,,600.0,Kunderu Drain,left,,5.9,5.9,,,,,,Bapatla,Bapatla,80.3893,15.8793,WRIS,Course and name from WRIS only
+949,Chinna Vagu,,Chinna Vagu,27468,Local stream,20,Godavari,,453.0,Guru Vagu,right,,5.9,5.9,,,,,,Polavaram,Polavaram,81.1071,17.6967,WRIS,Course and name from WRIS only
+950,Palakollu Drain,,Palakollu Drain,18993,Local stream,20,Godavari,,392.0,Kaja Drain,right,,5.9,5.9,,,,,,West Godavari,West Godavari,81.7655,16.4909,WRIS,Course and name from WRIS only
+951,Barudakunta Kalava,,Barudakunta Kalava,2284,Local stream,20,Godavari,,580.0,Murligandi Kalava,left,,5.9,5.9,,,,,,Eluru,Eluru,81.3709,17.4399,WRIS,Course and name from WRIS only
+952,Puliutla Kona,,Puliutla Kona,20422,Local stream,35,Swarnamukhi,,608.0,Malla Eru,right,,5.9,5.9,,,,,,Tirupati,Tirupati,79.428,13.7322,WRIS,Course and name from WRIS only
+953,Savudu Kalava,,Savudu Kalava,22379,Local stream,20,Godavari,,424.0,Akuru Kalva,left,,5.8,5.8,,,,,,Polavaram,Polavaram,81.6444,17.4933,WRIS,Course and name from WRIS only
+954,Erra Vagu,,Erra Vagu,29120,Local stream,27,Gundlakamma,,161.0,Kandleru,left,,5.8,5.8,,,,,,Palnadu,Markapuram,79.5603,16.2047,WRIS,Course and name from WRIS only
+955,Gaddigondi Kaluva,,Gaddigondi Kaluva,29263,Local stream,25,Krishna,,765.0,Golumuttapaya,right,,5.8,5.8,,,,,,Krishna,Krishna,80.9419,15.8086,WRIS,Course and name from WRIS only
+956,Kopila,,Kopila,14019,Local stream,25,Krishna,,58.0,Eddu Vagu,left,,5.8,5.8,,,,,,Palnadu,Palnadu,80.1827,16.5501,WRIS,Course and name from WRIS only
+957,Kottachedu Drain,,Kottachedu Drain,14170,Local stream,24,Budameru,,17.0,Budameru,left,,5.8,5.8,,,,,,West Godavari,Krishna,81.4486,16.4018,WRIS,Course and name from WRIS only
+958,Karakali,,Karakali,11999,Local stream,25,Krishna,,1.0,Krishna,right,,5.8,5.7,,,,,,Markapuram; Nandyal,Nandyal,78.9066,16.0961,WRIS,Course and name from WRIS only
+959,Singvaram Gadda,,Singvaram Gadda,29116,Local stream,16,Thandava,,695.0,Singavaram Gadda,left,,5.8,5.8,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.4394,17.7623,WRIS,Course and name from WRIS only
+960,Neradi Sela,,Neradi Sela,18299,Local stream,34,Pennar,,484.0,Muni Madugu,left,,5.8,5.8,,,,,,Nandyal,Nandyal,78.3881,15.5749,WRIS,Course and name from WRIS only
+961,Gadigandi Vagu,,Gadigandi Vagu,7392,Local stream,20,Godavari,,189.0,Kondeleru Vagu,right,,5.8,5.8,,,,,,Polavaram,Polavaram,81.5216,17.6145,WRIS,Course and name from WRIS only
+962,Bedchelam Vagu,,Bedchelam Vagu,2508,Local stream,20,Godavari,,790.0,Gollaguppa Vagu,left,,5.8,3.3,,,,,,Polavaram,Polavaram,81.1128,17.7966,WRIS,Course and name from WRIS only
+963,Malabanda Vanka,,Malabanda Vanka,16040,Local stream,39,Palar,,466.0,Tlingal Eru,left,,5.8,5.8,,,,,,Chittoor,Chittoor,78.5957,12.9127,WRIS,Course and name from WRIS only
+964,Bhimalagunda Vagu,,Bhimalagunda Vagu,3158,Local stream,20,Godavari,,578.0,Eduru Vagu,left,,5.7,5.7,,,,,,Polavaram,Polavaram,81.3464,17.5767,WRIS,Course and name from WRIS only
+965,Pala Kalava,,Pala Kalava,18979,Local stream,32,Kandaleru,,50.0,Kandaleru,left,,5.7,5.7,,,,,,Nellore,Nellore,79.5591,14.3332,WRIS,Course and name from WRIS only
+966,Enamala Kona,,Enamala Kona,7233,Local stream,34,Pennar,,846.0,Enamalakona Vanka,right,,5.7,5.7,,,,,,Tirupati,Tirupati,79.1804,14.0087,WRIS,Course and name from WRIS only
+967,Mottikona Vagu,,Mottikona Vagu,17225,Local stream,32,Kandaleru,,834.0,Lotu Vagu,right,,5.7,5.7,,,,,,Nellore,Nellore,79.4786,14.2956,WRIS,Course and name from WRIS only
+968,Malavanicheruvu Vanka,,Malavanicheruvu Vanka,16063,Local stream,35,Swarnamukhi,,20.0,Swarnamukhi,right,,5.7,5.7,,,,,,Tirupati,Tirupati,79.1985,13.4805,WRIS,Course and name from WRIS only
+969,Pikklli Kona,,Pikklli Kona,20108,Local stream,34,Pennar,,1006.0,Karuku Yeru,left,,5.7,5.7,,,,,,Tirupati,Tirupati,79.1019,13.9827,WRIS,Course and name from WRIS only
+970,Saddikulla Vanka,,Saddikulla Vanka,21517,Local stream,34,Pennar,,260.0,Gandaleru,right,,5.7,5.7,,,,,,Nandyal,Nandyal,78.7104,15.402,WRIS,Course and name from WRIS only
+971,Bodayettulamarri Kaluva,,Bodayettulamarri Kaluva,3637,Local stream,32,Kandaleru,,50.0,Kandaleru,right,,5.7,5.7,,,,,,Nellore,Nellore,79.5188,14.323,WRIS,Course and name from WRIS only
+972,Chirupalle Vagu,,Chirupalle Vagu,5097,Local stream,20,Godavari,,189.0,Kondeleru Vagu,right,,5.7,5.7,,,,,,Polavaram,Polavaram,81.5127,17.5456,WRIS,Course and name from WRIS only
+973,Mala Kalva,,Mala Kalva,16036,Local stream,25,Krishna,,1.0,Krishna,left,,5.6,5.6,,,,,,Krishna,Bapatla,80.8314,15.7147,WRIS,Course and name from WRIS only
+974,Bandlaoaya Vagu,,Bandlaoaya Vagu,1771,Local stream,25,Krishna,,807.0,Peddapaya Vagu,left,,5.6,5.6,,,,,,Nandyal,Nandyal,78.5742,16.0385,WRIS,Course and name from WRIS only
+975,Ayyanna Vagu,,Ayyanna Vagu,960,Local stream,25,Krishna,,877.0,Kottella Vagu,left,,5.6,5.6,,,,,,Palnadu; Guntur,Guntur,80.4438,16.466,WRIS,Course and name from WRIS only
+976,Chintaginta Vanka,,Chintaginta Vanka,5050,Local stream,35,Swarnamukhi,,337.0,Kalyani,right,,5.5,5.5,,,,,,Tirupati,Tirupati,79.2591,13.7115,WRIS,Course and name from WRIS only
+977,Bommiyata Vagu,,Bommiyata Vagu,3711,Local stream,34,Pennar,,474.0,Nasagunta Vagu,right,,5.5,5.5,,,,,,Nellore,Nellore,79.2555,14.6412,WRIS,Course and name from WRIS only
+978,Ubbala Vagu,,Ubbala Vagu,25494,Local stream,26,Romperu,,123.0,Nakka Vagu,right,,5.5,5.5,,,,,,Palnadu,Palnadu,80.2164,16.1515,WRIS,Course and name from WRIS only
+979,Bodigundla Vagu,,Bodigundla Vagu,29771,Local stream,31,Manneru,,55.0,Pillaperu,right,,5.5,5.5,,,,,,Nellore,Nellore,79.2488,14.9546,WRIS,Course and name from WRIS only
+980,Alugu Vagu,,Alugu Vagu,29716,Local stream,32,Kandaleru,,50.0,Kandaleru,left,,5.5,5.5,,,,,,Nellore,Nellore,79.4576,14.3562,WRIS,Course and name from WRIS only
+981,Panoibodu Sela,,Panoibodu Sela,19331,Local stream,34,Pennar,,801.0,Molu Vagu,right,,5.4,5.4,,,,,,Nellore,Nellore,79.2154,14.6709,WRIS,Course and name from WRIS only
+982,Utla Kona,,Utla Kona,29893,Local stream,35,Swarnamukhi,,930.0,Nakkala Vanka,right,,5.4,5.4,,,,,,Tirupati,Tirupati,79.3471,13.6315,WRIS,Course and name from WRIS only
+983,Mekapotu Kona,,Mekapotu Kona,16858,Local stream,34,Pennar,,938.0,Pedda Kona,left,,5.3,5.3,,,,,,Tirupati,Tirupati,79.1585,13.9692,WRIS,Course and name from WRIS only
+984,Darbharavu,,Darbharavu,5725,Local stream,20,Godavari,,0.0,Godavari,right,,5.3,5.3,,,,,,West Godavari; Konaseema,Konaseema,81.7225,16.3598,WRIS,Course and name from WRIS only
+985,Bandamurlanka North Drain,,Bandamurlanka North Drain,1724,Local stream,20,Godavari,,844.0,Panchanadi Drain,left,,5.3,5.3,,,,,,Konaseema,Konaseema,82.0325,16.4476,WRIS,Course and name from WRIS only
+986,Sadama Kona,,Sadama Kona,21512,Local stream,36,Kalangi,,687.0,Pattadumanu Kona,right,,5.3,5.3,,,,,,Tirupati,Tirupati,79.8214,13.5133,WRIS,Course and name from WRIS only
+987,Paya Kona,,Paya Kona,19748,Local stream,34,Pennar,,727.0,Chillala Kona,right,,5.3,5.3,,,,,,Tirupati,Tirupati,79.2267,13.9191,WRIS,Course and name from WRIS only
+988,Muntalatuvvakonda Kona,,Muntalatuvvakonda Kona,17383,Local stream,34,Pennar,,671.0,Jala Kona,right,,5.2,5.2,,,,,,Tirupati,Tirupati,79.2016,13.9757,WRIS,Course and name from WRIS only
+989,Narrapati Kalava,,Narrapati Kalava,18126,Local stream,25,Krishna,,1.0,Krishna,right,,5.2,5.1,,,,,,Markapuram,Markapuram,78.923,16.1386,WRIS,Course and name from WRIS only
+990,Chillaman Banda La Nala,,Chillaman Banda La N,4961,Local stream,34,Pennar,,1006.0,Karuku Yeru,right,,5.2,5.2,,,,,,Tirupati,Tirupati,79.1021,13.9807,WRIS,Course and name from WRIS only
+991,Alugu Vagu,,Alugu Vagu,29717,Local stream,32,Kandaleru,,50.0,Kandaleru,left,,5.2,5.2,,,,,,Nellore,Nellore,79.5141,14.346,WRIS,Course and name from WRIS only
+992,Nallakona Vanka,,Nallakona Vanka,17876,Local stream,34,Pennar,,60.0,Pincha,right,,5.2,5.2,,,,,,YSR Kadapa,YSR Kadapa,79.0018,13.9431,WRIS,Course and name from WRIS only
+993,Panasa Kona Yeru,,Panasa Kona Yeru,19151,Local stream,33,Upputeru,,239.0,Alapaleru,right,,5.2,5.2,,,,,,Tirupati,Tirupati,79.4981,14.0314,WRIS,Course and name from WRIS only
+994,Yemikalu Kona,,Yemikalu Kona,26559,Local stream,35,Swarnamukhi,,901.0,Mabbu Kona,left,,5.2,5.2,,,,,,Tirupati,Tirupati,79.2807,13.6914,WRIS,Course and name from WRIS only
+995,Uppeteru,,Uppeteru R_Bundala Kavla,25840,Local stream,34,Pennar,yes,,,,,5.1,5.1,,,,,,Nellore,,80.0908,14.8146,WRIS,Course and name from WRIS only
+996,Barhamula Nala,,Barhamula Nala,2156,Local stream,6,Nagavali,,12.0,Nagavali,left,,5.1,2.4,,,,,,Parvathipuram Manyam,Parvathipuram Manyam,83.507,19.0898,WRIS,Course and name from WRIS only
+997,Venkatagiri Yeru,,Venkatagiri Yeru,26228,Local stream,33,Upputeru,,207.0,Venkatagiri Eru,left,,5.1,5.1,,,,,,Tirupati,Tirupati,79.5277,13.9234,WRIS,Course and name from WRIS only
+998,Gorragudem Vagu,,Gorragudem Vagu,8726,Local stream,20,Godavari,,601.0,Kasu Vagu,right,,5.1,4.8,,,,,,Polavaram,Polavaram,81.0453,17.7154,WRIS,Course and name from WRIS only
+999,Gaddigondi Kaluva,,Gaddigondi Kaluva,29264,Local stream,25,Krishna,,,,,,5.0,5.0,,,,,,Krishna,,80.9982,15.8103,WRIS,Course and name from WRIS only
+1000,Kivalipuram Drain,,Kivalipuram Drain,13726,Local stream,24,Budameru,,105.0,Gonteru Drain,right,,5.0,5.0,,,,,,West Godavari,West Godavari,81.7067,16.7159,WRIS,Course and name from WRIS only
+1001,Chinna Kona,,Chinna Kona,5024,Local stream,33,Upputeru,,588.0,Ippaleru,right,,4.9,4.9,,,,,,Tirupati,Tirupati,79.4794,14.088,WRIS,Course and name from WRIS only
+1002,Mogalikuduru,,Mogalikuduru,17037,Local stream,20,Godavari,,670.0,Kadali Drain,left,,4.9,4.9,,,,,,Konaseema,Konaseema,81.88,16.4497,WRIS,Course and name from WRIS only
+1003,Mettu Kona,,Mettu Kona,16919,Local stream,34,Pennar,,153.0,Tummmala Vagu,left,,4.9,4.9,,,,,,YSR Kadapa,YSR Kadapa,79.1921,14.5244,WRIS,Course and name from WRIS only
+1004,Gummadi Vagu,,Gummadi Vagu,8921,Local stream,20,Godavari,,223.0,Pamuleru Vagu,left,,4.9,4.9,,,,,,Polavaram,Polavaram,81.846,17.7446,WRIS,Course and name from WRIS only
+1005,Reddakona Vanka,,Reddakona Vanka,21091,Local stream,34,Pennar,,843.0,Chinna Kona,left,,4.8,4.8,,,,,,Tirupati,Tirupati,79.041,14.0749,WRIS,Course and name from WRIS only
+1006,Karuku Yeru,,Karuku Yeru,12254,Local stream,34,Pennar,,711.0,Ippagondi Vanka,left,,4.8,4.8,,,,,,Tirupati,Tirupati,79.0978,14.0164,WRIS,Course and name from WRIS only
+1007,Netichintala Vagu,,Netichintala Vagu,18320,Local stream,30,Paleru,,609.0,Chintala Vagu,left,,4.8,4.8,,,,,,Prakasam,Prakasam,79.7894,15.353,WRIS,Course and name from WRIS only
+1008,Patapar Kalava,,Patapar Kalava,19561,Local stream,20,Godavari,,500.0,Cheluna Kalva,right,,4.8,4.8,,,,,,Polavaram,Polavaram,81.9605,17.3544,WRIS,Course and name from WRIS only
+1009,Maddi Gedda,,Maddi Gedda,28948,Local stream,12,Narvagedda,yes,,,,,4.8,4.7,,,,,,Visakhapatnam,,83.389,17.7891,WRIS,Course and name from WRIS only
+1010,Mekavati Vagu,,Mekavati Vagu,16859,Local stream,25,Krishna,,308.0,Jarri Vagu,right,,4.7,4.7,,,,,,Palnadu,Palnadu,79.276,16.3371,WRIS,Course and name from WRIS only
+1011,Kurra Vagu,,Kurra Vagu,14702,Local stream,34,Pennar,,14.0,Kunderu (Kundu),right,,4.7,4.7,,,,,,Nandyal,Nandyal,78.3762,15.4099,WRIS,Course and name from WRIS only
+1012,Chinalli Gumpulu,,Chinalli Gumpulu,4986,Local stream,34,Pennar,,825.0,Ralala Kona,left,,4.7,4.7,,,,,,Tirupati,Tirupati,79.054,13.9981,WRIS,Course and name from WRIS only
+1013,Kunta Kona,,Kunta Kona,14614,Local stream,34,Pennar,,82.0,Gunjana Vagu,right,,4.6,4.6,,,,,,Tirupati,Tirupati,79.36,14.0577,WRIS,Course and name from WRIS only
+1014,Badamma Vagu,,Badamma Vagu,1037,Local stream,34,Pennar,,624.0,Chikati Vagu,right,,4.6,4.6,,,,,,Nellore,Nellore,79.4933,14.6801,WRIS,Course and name from WRIS only
+1015,Kilumula Jora,,Kilumula Jora,13626,Local stream,20,Godavari,,360.0,Reyyala Gedda,left,,4.5,4.5,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.5463,18.2392,WRIS,Course and name from WRIS only
+1016,Pamuru Vagu,,Pamuru Vagu,19125,Local stream,20,Godavari,,85.0,Palmuleru Vagu,right,,4.5,4.5,,,,,,Polavaram,Polavaram,81.5033,17.5028,WRIS,Course and name from WRIS only
+1017,Gadi Kona,,Gadi Kona,7385,Local stream,35,Swarnamukhi,,994.0,Yemikalu Kona,left,,4.4,4.4,,,,,,Tirupati,Tirupati,79.2911,13.697,WRIS,Course and name from WRIS only
+1018,Chitta Gedda,,Chitta Gedda,5145,Local stream,6,Nagavali,,54.0,Vegavathi,right,,4.4,4.4,,,,,,Parvathipuram Manyam,Parvathipuram Manyam,83.1583,18.5021,WRIS,Course and name from WRIS only
+1019,Yaduru Sela,,Yaduru Sela,26491,Local stream,34,Pennar,,697.0,Marava Kona Vanka,left,,4.4,4.4,,,,,,Tirupati,Tirupati,79.3948,14.1131,WRIS,Course and name from WRIS only
+1020,Kalabandala Vagu,,Kalabandala Vagu,11231,Local stream,34,Pennar,,52.0,Boggeru,right,,4.3,4.3,,,,,,Nellore,Nellore,79.4434,14.7041,WRIS,Course and name from WRIS only
+1021,Pali Drain,,Pali Drain,19030,Local stream,21,Yerrakalva,,794.0,Irlakodu Drain,right,,4.3,4.3,,,,,,West Godavari,West Godavari,81.6093,16.6426,WRIS,Course and name from WRIS only
+1022,Kukkala Kona Vanka,,Kukkala Kona Vanka,14329,Local stream,35,Swarnamukhi,,337.0,Kalyani,left,,4.3,4.3,,,,,,Tirupati,Tirupati,79.2901,13.6379,WRIS,Course and name from WRIS only
+1023,Ippakona Vanka,,Ippakona Vanka,9856,Local stream,35,Swarnamukhi,,505.0,Bodeddula Vanka,left,,4.2,4.2,,,,,,Tirupati,Tirupati,79.3212,13.648,WRIS,Course and name from WRIS only
+1024,Nali Creek,,Nali Creek,17863,Local stream,20,Godavari,,0.0,Godavari,right,,4.2,4.2,,,,,,West Godavari,Konaseema,81.7213,16.332,WRIS,Course and name from WRIS only
+1025,Sirigattapalle Drain,,Sirigattapalle Drain,23206,Local stream,20,Godavari,,512.0,Lower Kowsika Drain,left,,4.2,4.2,,,,,,Konaseema,Konaseema,82.0051,16.4756,WRIS,Course and name from WRIS only
+1026,Pedda Vanka,,Pedda Vanka,27096,Local stream,39,Palar,,6.0,Palar,left,,4.2,4.2,,,,,,Chittoor,Chittoor,78.441,12.7409,WRIS,Course and name from WRIS only
+1027,Peddalli Gumpulu,,Peddalli Gumpulu,19789,Local stream,34,Pennar,,716.0,Errati Kona,left,,4.2,4.2,,,,,,Tirupati,Tirupati,79.0752,13.9713,WRIS,Course and name from WRIS only
+1028,Pati Kalva,,Pati Kalva,19633,Local stream,20,Godavari,,477.0,Maddividu Vagu,right,,4.2,4.2,,,,,,Polavaram,Polavaram,81.769,17.5812,WRIS,Course and name from WRIS only
+1029,Tallelikala Kona,,Tallelikala Kona,24190,Local stream,34,Pennar,,655.0,Ummitala Eru,left,,4.1,4.1,,,,,,Tirupati,Tirupati,79.1363,13.943,WRIS,Course and name from WRIS only
+1030,Tokkudu Drain,,Tokkudu Drain,25081,Local stream,24,Budameru,,105.0,Gonteru Drain,right,,4.1,4.1,,,,,,West Godavari,West Godavari,81.6089,16.4626,WRIS,Course and name from WRIS only
+1031,Rustumbada Drain,,Rustumbada Drain,21486,Local stream,20,Godavari,,0.0,Godavari,right,,4.0,4.0,,,,,,West Godavari,Konaseema,81.7112,16.4429,WRIS,Course and name from WRIS only
+1032,Reyyilagedda Nala,,Reyyilagedda N,21181,Local stream,20,Godavari,,360.0,Reyyala Gedda,left,,4.0,4.0,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.5325,18.2714,WRIS,Course and name from WRIS only
+1033,Marella Kona,,Marella Kona,16513,Local stream,34,Pennar,,569.0,Gottimani Kona,left,,3.9,3.9,,,,,,Tirupati,Tirupati,79.388,14.0714,WRIS,Course and name from WRIS only
+1034,Tummala Drain,,Tummala Drain,25395,Local stream,25,Krishna,,652.0,Janne Kaluva,left,,3.8,3.8,,,,,,Bapatla,Bapatla,80.8059,15.9148,WRIS,Course and name from WRIS only
+1035,Saddikudu Vanka,,Saddikudu Vanka,21516,Local stream,35,Swarnamukhi,,337.0,Kalyani,left,,3.8,3.8,,,,,,Tirupati,Tirupati,79.3104,13.6267,WRIS,Course and name from WRIS only
+1036,Thanthi Kona,,Thanthi Kona,29978,Local stream,36,Kalangi,,629.0,Tondambedu Kalava Or China Eru,left,,3.7,3.7,,,,,,Tirupati,Tirupati,79.8623,13.5456,WRIS,Course and name from WRIS only
+1037,Thumba Kona,,Thumba Kona,24844,Local stream,35,Swarnamukhi,,337.0,Kalyani,right,,3.6,3.6,,,,,,Tirupati,Tirupati,79.2634,13.6931,WRIS,Course and name from WRIS only
+1038,Pussa Vagu,,Pussa Vagu,20544,Local stream,20,Godavari,,964.0,Bhimalagunda Vagu,left,,3.6,3.6,,,,,,Polavaram,Polavaram,81.3526,17.5693,WRIS,Course and name from WRIS only
+1039,Nendragundala Penta Vanka,,Nendragundala Penta Vanka,18282,Local stream,32,Kandaleru,,613.0,Mamidikona Vagu,right,,3.6,3.6,,,,,,Nellore,Nellore,79.4468,14.2623,WRIS,Course and name from WRIS only
+1040,Pagala Kona,,Pagala Kona,18870,Local stream,34,Pennar,,44.0,Cheyyeru,left,,3.6,3.6,,,,,,YSR Kadapa,YSR Kadapa,79.0215,14.1856,WRIS,Course and name from WRIS only
+1041,Varra Kaluva,,Varra Kaluva,26124,Local stream,18,Suddagedda,,67.0,Suddagedda,right,,3.5,3.5,,,,,,Kakinada,Kakinada,82.2769,17.1326,WRIS,Course and name from WRIS only
+1042,Tellabanda Kona,,Tellabanda Kona,24502,Local stream,35,Swarnamukhi,,337.0,Kalyani,right,,3.5,3.5,,,,,,Tirupati,Tirupati,79.2634,13.6765,WRIS,Course and name from WRIS only
+1043,Kakileru Drain,,Kakileru Drain,11155,Local stream,24,Budameru,,105.0,Gonteru Drain,left,,3.5,3.5,,,,,,West Godavari,West Godavari,81.6983,16.6371,WRIS,Course and name from WRIS only
+1044,Pedda Vanka,,Pedda Vanka,19784,Local stream,34,Pennar,,607.0,Alugu Vanka,,,3.5,3.5,,,,,,Tirupati,Tirupati,79.3844,14.2143,WRIS,Course and name from WRIS only
+1045,Dayyalamadugu Vanka,,Dayyalamadugu Vanka,5857,Local stream,39,Palar,,486.0,Garisala Vanka,left,,3.5,3.5,,,,,,Chittoor,Chittoor,78.5887,12.8379,WRIS,Course and name from WRIS only
+1046,Kanugala Eru,,Kanugala Eru,11896,Local stream,30,Paleru,,33.0,Paleru (Prakasam),left,,3.4,3.4,,,,,,Markapuram,Markapuram,79.2581,15.3857,WRIS,Course and name from WRIS only
+1047,Cheviti Vagu,,Cheviti Vagu,4590,Local stream,20,Godavari,,669.0,Dunnapotu Vagu,left,,3.4,3.4,,,,,,Polavaram,Polavaram,81.1302,17.6431,WRIS,Course and name from WRIS only
+1048,Kaikae Vagu,,Kaikae Vagu,11065,Local stream,34,Pennar,,344.0,Nalla Vagu,left,,3.4,3.4,,,,,,Nellore,Nellore,79.517,14.5218,WRIS,Course and name from WRIS only
+1049,Peddatopukona Vanka,,Peddatopukona Vanka,19792,Local stream,34,Pennar,,44.0,Cheyyeru,left,,3.3,3.3,,,,,,YSR Kadapa,Tirupati,79.0079,14.0686,WRIS,Course and name from WRIS only
+1050,Mekapothu Kona,,Mekapothu Kona,16857,Local stream,34,Pennar,,1072.0,Mallelamma Kunta,right,,3.3,3.3,,,,,,Tirupati,Tirupati,79.1313,14.0119,WRIS,Course and name from WRIS only
+1051,Bapan Cheruvu,,Bapan Cheruvu,1956,Local stream,34,Pennar,,454.0,Pallavolu Vagu,right,,3.2,3.2,,,,,,Nellore,Nellore,79.3668,14.6271,WRIS,Course and name from WRIS only
+1052,Pulikolli,,Pulikolli R,20421,Local stream,32,Kandaleru,,507.0,Paderu Kalava,right,,3.2,3.2,,,,,,Nellore,Nellore,79.6503,14.3658,WRIS,Course and name from WRIS only
+1053,Tapal Kalva,,Tapal Kalva,24314,Local stream,36,Kalangi,,870.0,Alli Kalva,left,,3.2,3.2,,,,,,Tirupati,Tirupati,79.8473,13.599,WRIS,Course and name from WRIS only
+1054,Komalova Vagu,,Komalova Vagu,13946,Local stream,20,Godavari,,355.0,Pedda Kalava,right,,3.1,3.1,,,,,,Polavaram,Polavaram,81.8055,17.5349,WRIS,Course and name from WRIS only
+1055,Adurru Drain,,Adurru Drain,65,Local stream,20,Godavari,,670.0,Kadali Drain,left,,3.1,3.1,,,,,,Konaseema,Konaseema,81.9529,16.4557,WRIS,Course and name from WRIS only
+1056,Konda Vagu,,Konda Vagu,27777,Local stream,24,Budameru,,17.0,Budameru,left,,3.0,3.0,,,,,,NTR,NTR,80.6065,16.8506,WRIS,Course and name from WRIS only
+1057,Chuchula Drain,,Chuchula Drain,5261,Local stream,20,Godavari,,844.0,Panchanadi Drain,left,,3.0,3.0,,,,,,Konaseema,Konaseema,81.969,16.4312,WRIS,Course and name from WRIS only
+1058,Matayapur Drain,,Matayapur Drain,16683,Local stream,24,Budameru,,105.0,Gonteru Drain,right,,3.0,3.0,,,,,,West Godavari,West Godavari,81.6184,16.465,WRIS,Course and name from WRIS only
+1059,Chanchala Kona,,Chanchala Kona,4238,Local stream,34,Pennar,,872.0,Tandakula Dari,right,,3.0,3.0,,,,,,Tirupati,Tirupati,79.1142,13.9479,WRIS,Course and name from WRIS only
+1060,Gorupachala Vagu,,Gorupachala Vagu,8733,Local stream,34,Pennar,,480.0,Mulakunta Vagu,left,,2.9,2.9,,,,,,Nellore,Nellore,79.2463,14.8548,WRIS,Course and name from WRIS only
+1061,Sarla Kona,,Sarla Kona,22193,Local stream,34,Pennar,,607.0,Alugu Vanka,left,,2.9,2.9,,,,,,Tirupati,Tirupati,79.3844,14.2143,WRIS,Course and name from WRIS only
+1062,Machavaram Drain,,Machavaram Drain,15670,Local stream,20,Godavari,,557.0,Kaleru Drain,right,,2.9,2.9,,,,,,East Godavari,East Godavari,81.9715,16.8191,WRIS,Course and name from WRIS only
+1063,Bugga Vanka,,Bugga Vanka,28822,Local stream,34,Pennar,,429.0,Bugga Vagu,left,,2.8,2.8,,,,,,Tirupati,Tirupati,79.2265,13.8041,WRIS,Course and name from WRIS only
+1064,Peddagundala Kona Vagu,,Peddagundala Kona Vagu,19786,Local stream,34,Pennar,,252.0,Kalleti Vagu,right,,2.8,2.8,,,,,,Tirupati,Tirupati,79.3945,14.265,WRIS,Course and name from WRIS only
+1065,Murugugunta Kaluva,,Murugugunta Kaluva,17457,Local stream,32,Kandaleru,,791.0,Bhiravudukona Vagu,left,,2.8,2.8,,,,,,Nellore,Nellore,79.4608,14.3449,WRIS,Course and name from WRIS only
+1066,Kunnavaram Drain,,Kunnavaram Drain,14608,Local stream,20,Godavari,,824.0,Gudalapalle Drain,left,,2.7,2.7,,,,,,Konaseema,Konaseema,81.8916,16.4269,WRIS,Course and name from WRIS only
+1067,Mallappakona Vanka,,Mallappakona Vanka,16113,Local stream,34,Pennar,,44.0,Cheyyeru,left,,2.6,2.6,,,,,,YSR Kadapa,YSR Kadapa,79.0092,14.0385,WRIS,Course and name from WRIS only
+1068,Gaggiparru Drain,,Gaggiparru Drain,7428,Local stream,20,Godavari,,392.0,Kaja Drain,right,,2.6,2.6,,,,,,West Godavari,West Godavari,81.7726,16.5097,WRIS,Course and name from WRIS only
+1069,Mallalamma Vanka,,Mallalamma Vanka,16105,Local stream,34,Pennar,,569.0,Gottimani Kona,right,,2.5,2.5,,,,,,Tirupati,Tirupati,79.3683,14.0819,WRIS,Course and name from WRIS only
+1070,Mallu Kona,,Mallu Kona,16125,Local stream,34,Pennar,,49.0,Mandavya,left,,2.4,2.4,,,,,,YSR Kadapa,YSR Kadapa,79.0037,14.1706,WRIS,Course and name from WRIS only
+1071,Boggalu Kona,,Boggalu Kona,3659,Local stream,35,Swarnamukhi,,891.0,Anupu Kona,left,,2.2,2.2,,,,,,Tirupati,Tirupati,79.3061,13.6777,WRIS,Course and name from WRIS only
+1072,Mallelamma Kunta,,Mallelamma Kunta,16117,Local stream,34,Pennar,,501.0,Kotala Vanka,left,,2.1,2.1,,,,,,Tirupati,Tirupati,79.1371,14.0161,WRIS,Course and name from WRIS only
+1073,Sudda Gedda,,Sudda Gedda,23604,Local stream,18,Suddagedda,,149.0,Nakkala Khandi,right,,1.9,1.9,,,,,,Kakinada,Kakinada,82.1818,17.3404,WRIS,Course and name from WRIS only
+1074,Pala Kona,,Pala Kona,29287,Local stream,34,Pennar,,44.0,Cheyyeru,right,,1.8,1.8,,,,,,Tirupati,YSR Kadapa,79.009,14.0514,WRIS,Course and name from WRIS only
+1075,Ginnekakota,,Ginnekakota,29811,Local stream,20,Godavari,,380.0,Onnadi Jora,right,,1.7,1.7,,,,,,Alluri Sitharama Raju,Alluri Sitharama Raju,82.5108,18.2103,WRIS,Course and name from WRIS only
+1076,Kanam Kalava,,Kanam Kalava,11607,Local stream,20,Godavari,,583.0,Uparutgoti Kalva,right,,1.4,1.4,,,,,,Eluru,Eluru,81.4514,17.4233,WRIS,Course and name from WRIS only

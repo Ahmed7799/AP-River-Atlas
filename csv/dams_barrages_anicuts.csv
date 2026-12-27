@@ -1,0 +1,220 @@
+id,name,type,river,district,nearest_town,town_km,lon,lat,coordinate_source,status,year,purpose,ayacut_acres,gross_storage_tmc,storage_source,power_mw,height_m,length_m,upstream,downstream,note,source,reviewed
+0,Polavaram Project,Dam,Godavari,Eluru,Rampachodavaram,21,81.6556,17.2886,OSM,Under construction,,"Irrigation, hydropower, drinking water, diversion to the Krishna",,194.0,WP-D,960.0,,,,Sir Arthur Cotton Barrage (Dowleswaram),90.1% physical progress in Sept 2026; target June-July 2027. National project.,NIE,yes
+1,Sir Arthur Cotton Barrage (Dowleswaram),Barrage,Godavari,Konaseema,Rajamahendravaram,8,81.7562,16.9363,WRIS,Operational,1852; rebuilt 1970s,Godavari delta irrigation,,,,,,3599.0,Polavaram Project,,Built by Sir Arthur Cotton.,WP,yes
+2,Srisailam Dam (Neelam Sanjeeva Reddy Sagar),Dam,Krishna,Nandyal,Sundipenta,2,78.8968,16.0867,WRIS,Operational,1981 (WRIS: 1984),Hydropower; source of the Rayalaseema canals,,215.807,CMWSSB,1670.0,145.0,512.0,Jurala Project (Telangana),Nagarjuna Sagar Dam,"Left-bank station is in Telangana. 1,670 MW is both banks together.",WP,yes
+3,Nagarjuna Sagar Dam,Dam,Krishna,Palnadu,Macherla,17,79.3118,16.5765,WRIS,Operational,1967 (WRIS: 1974),Irrigation and hydropower,,312.0,WP-D,816.0,124.66,4865.0,Srisailam Dam (Neelam Sanjeeva Reddy Sagar),Nagarjuna Sagar Tail Pond,The Right Canal is the Jawahar Canal and the Left Canal is the Lal Bahadur Canal.,WP,yes
+4,Nagarjuna Sagar Tail Pond,Dam,Krishna,Palnadu,Macherla,17,79.4889,16.6281,WRIS,Operational,,Pumped-storage support,,,,,29.0,592.0,Nagarjuna Sagar Dam,Pulichintala Project (K.L. Rao Sagar),,WRIS,yes
+5,Pulichintala Project (K.L. Rao Sagar),Dam,Krishna,Palnadu,Jaggayyapeta,14,80.053,16.772,OSM,Operational,2013,Stabilises the Krishna delta; hydropower,1308000.0,45.77,WP-D,120.0,,,Nagarjuna Sagar Tail Pond,Vykuntapuram Barrage,Ayacut is stabilisation of 13.08 lakh acres in the delta.,APSAC-PLD,yes
+6,Prakasam Barrage,Barrage,Krishna,Guntur,Vijayawada,2,80.6048,16.5063,WRIS,Operational,1957 (first anicut 1855),Krishna delta irrigation,,3.07,WP-D,,,1138.73,Vykuntapuram Barrage,,,WRIS,yes
+7,Vykuntapuram Barrage,Barrage,Krishna,Palnadu,Amaravati,12,80.4223,16.5816,WRIS,Proposed / early stage,,Krishna storage near Amaravati,,10.0,WP-D,,,,Pulichintala Project (K.L. Rao Sagar),Prakasam Barrage,Sources disagree on status. See discrepancies.,WP-D,yes
+8,Jurala Project (Telangana),Dam,Krishna,outside AP,Gudur,62,77.706,16.337,OSM,Operational,1995,"Irrigation and hydropower, Telangana",,9.657,WP,234.0,,,,Srisailam Dam (Neelam Sanjeeva Reddy Sagar),"Upstream of AP, in Jogulamba Gadwal district.",WP,yes
+9,Tungabhadra Dam (Karnataka),Dam,Tungabhadra,outside AP,Rayadurg,83,76.332,15.265,OSM,Operational,1953,Feeds the TB High Level and Low Level canals into AP,,132.0,WP,127.0,,,,Rajolibanda Diversion Scheme,"Upstream of AP, at Hosapete. New gates were fitted in 2026.",WP,yes
+10,Rajolibanda Diversion Scheme,Anicut,Tungabhadra,Kurnool,Adoni,37,77.1839,15.9566,WRIS,Operational,1960,Irrigation,40000.0,,,,,820.0,Tungabhadra Dam (Karnataka),Sunkesula Barrage,On the Karnataka border. The ayacut shown is the proposed AP right canal.,APSAC-KNL,yes
+11,Sunkesula Barrage,Barrage,Tungabhadra,Kurnool,Gudur,12,77.8302,15.8806,WRIS,Operational,1861 (first anicut),Head of the Kurnool-Cuddapah (K.C.) Canal,,1.25,WP-D,,,633.0,Rajolibanda Diversion Scheme,,,WP-D,yes
+12,Gajuladinne Project (Sanjeevaiah Sagar),Dam,Hundri (Handri),Kurnool,Yemmiganur,17,77.6196,15.6935,WRIS,Operational,1979,Irrigation,25270.0,2.0,WP-D,,19.0,4400.0,,,,APSAC-KNL,yes
+13,Bhairavanithippa Project,Dam,Vedavathi (Hagari),Anantapuramu,Rayadurg,18,76.8391,14.538,WRIS,Operational,1961,Irrigation,,,,,20.0,2235.0,,,,WRIS,yes
+14,Upper Pennar Project,Dam,Pennar (Penna),Sri Sathya Sai,Kambaduru,13,77.3542,14.3367,WRIS,Operational,1959,Irrigation,,,,,16.74,3505.0,,Penna Ahobilam Balancing Reservoir (PABR),,WRIS,yes
+15,Penna Ahobilam Balancing Reservoir (PABR),Dam,Pennar (Penna),Anantapuramu,Kalyandurgam,33,77.2986,14.7909,WRIS,Operational,1994 (WP: 1983),Balancing reservoir on the TB High Level Canal,,11.1,WP-D,,46.0,2060.0,Upper Pennar Project,Mid Pennar Dam (MPR),,WRIS,yes
+16,Mid Pennar Dam (MPR),Dam,Pennar (Penna),Anantapuramu,Pamidi,21,77.4095,14.8709,WRIS,Operational,1968 (WP: 1980),Irrigation,,5.0,WP-D,,43.0,1175.0,Penna Ahobilam Balancing Reservoir (PABR),Chagallu Barrage,,WRIS,yes
+17,Gandikota Reservoir,Dam,Pennar (Penna),YSR Kadapa,Jammalamadugu,15,78.2514,14.8085,WRIS,Operational,2013,Balancing reservoir of Galeru-Nagari (GNSS),47500.0,26.84,WP-D,,38.0,325.0,Chagallu Barrage,Mylavaram Dam,The ayacut shown is that of the Gandikota Lift Scheme.,APSAC-KDP,yes
+18,Mylavaram Dam,Dam,Pennar (Penna),YSR Kadapa,Jammalamadugu,4,78.3406,14.8495,WRIS,Operational,1983,Irrigation,75000.0,9.96,WP-D,,24.0,2850.0,Gandikota Reservoir,Adinimmayapalli Anicut,,APSAC-KDP,yes
+19,Adinimmayapalli Anicut,Anicut,Pennar (Penna),YSR Kadapa,Kamalapuram,7,78.7342,14.6062,WRIS,Operational,,Feeds the K.C. Canal in Kadapa,,,,,,,Mylavaram Dam,Somasila Dam,,WRIS,yes
+20,Somasila Dam,Dam,Pennar (Penna),Nellore,Marripadu,23,79.3058,14.4881,WRIS,Operational,1986 (WP: 1989),Irrigation; Telugu Ganga link,139000.0,78.0,CMWSSB,,39.0,352.0,Adinimmayapalli Anicut,Sangam Barrage (Anicut),Largest storage in the Pennar basin.,APSAC-NLR,yes
+21,Sangam Barrage (Anicut),Barrage,Pennar (Penna),Nellore,Atmakuru,14,79.7448,14.5777,WRIS,Operational,1886 (anicut),Pennar delta irrigation,,,,,,1242.37,Somasila Dam,Nellore Barrage (Anicut),The new barrage replaced the old anicut.,WRIS,yes
+22,Nellore Barrage (Anicut),Barrage,Pennar (Penna),Nellore,Nellore,2,79.9856,14.4691,WRIS,Operational,,Pennar delta irrigation,,,,,,,Sangam Barrage (Anicut),,,WRIS,yes
+23,Chagallu Barrage,Barrage,Pennar (Penna),Anantapuramu,Tadipatri,19,77.8283,14.9183,WRIS,Operational,,Irrigation,,,,,21.43,291.5,Mid Pennar Dam (MPR),Gandikota Reservoir,WRIS still lists it as under construction.,WRIS,yes
+24,Chitravathi Balancing Reservoir,Dam,Chitravathi,YSR Kadapa,Dharmavaram,30,77.9588,14.5619,WRIS,Operational,2003,Balancing reservoir of the Lingala Canal,59400.0,10.0,WP-D,,,,,,,APSAC-KDP,yes
+25,Yogi Vemana (Maddileru) Reservoir,Dam,Maddileru,Sri Sathya Sai,Pulivendula,20,78.0516,14.3582,WRIS,Operational,2001,Irrigation,,,,,29.46,570.0,,,,WRIS,yes
+26,Veligallu Reservoir,Dam,Papagni,Annamayya,Rayachoty,30,78.4768,14.0313,WRIS,Operational,2008,Irrigation,24000.0,4.64,WP-D,,45.0,810.0,Chennarayaswamy Gudi Project,,,APSAC-ANM,yes
+27,Chennarayaswamy Gudi Project,Dam,Papagni,Sri Sathya Sai,B. Kothakota,24,78.1795,13.8616,WRIS,Operational,1969,Irrigation,,,,,15.0,465.0,,Veligallu Reservoir,,WRIS,yes
+28,Pedderu Reservoir (Annamayya),Dam,Pedda Eru,Annamayya,B. Kothakota,27,78.3705,13.8844,WRIS,Operational,1980,Irrigation,4300.0,,,,35.0,590.0,,,"On the Pedderu, a tributary of the Papagni.",APSAC-ANM,yes
+29,Bahuda Reservoir,Dam,Bahuda (Cheyyeru),Annamayya,Madanapalle,14,78.6288,13.5593,WRIS,Operational,1974,Irrigation,2880.0,,,,31.77,792.48,,,,APSAC-ANM,yes
+30,Pincha Project,Dam,Pincha,Annamayya,Pileru,29,79.0,13.9091,WRIS,Operational,1960,Irrigation,3773.0,,,,21.0,486.0,,,,APSAC-ANM,yes
+31,Annamayya Dam (Cheyyeru),Dam,Cheyyeru,YSR Kadapa,Rajampet,15,79.0176,14.2138,WRIS,Damaged,2003,Irrigation,22500.0,,,,25.0,409.0,,,Breached in the November 2021 floods. Rebuilding status not verified.,APSAC-ANM,yes
+32,Buggavanka Reservoir,Dam,Bugga Vanka,YSR Kadapa,Kadapa,8,78.8357,14.4002,WRIS,Operational,1998,Irrigation; Kadapa flood control,12850.0,,,,26.0,2060.0,,,,APSAC-KDP,yes
+33,Upper Sagileru Project,Anicut,Sagileru,YSR Kadapa,Porumamilla,17,78.9204,15.1438,WRIS,Operational,,Irrigation,5335.0,,,,,,,Lower Sagileru Project,,APSAC-KDP,yes
+34,Lower Sagileru Project,Dam,Sagileru,YSR Kadapa,Porumamilla,7,78.9482,14.9536,WRIS,Operational,1959,Irrigation,12869.0,,,,22.91,1905.0,Upper Sagileru Project,,,APSAC-KDP,yes
+35,Brahmamsagar (S.P.V.B. Reservoir),Dam,Telugu Ganga canal (off-river),YSR Kadapa,Brahmamgari Matam,2,78.8845,14.8054,WRIS,Operational,,Telugu Ganga storage,,17.73,WP-D,,,,,,,WRIS,yes
+36,Velugodu Balancing Reservoir,Dam,Telugu Ganga canal (off-river),Nandyal,Atmakuru,17,78.5913,15.7251,WRIS,Operational,,Telugu Ganga storage,,16.95,WP-D,,,,,,,WRIS,yes
+37,Gorakallu Balancing Reservoir,Dam,SRBC / GNSS canal (off-river),Nandyal,Nandyal,13,78.4033,15.5701,WRIS,Operational,,SRBC and GNSS storage,,,,,48.5,1731.0,,,WRIS still lists it as under construction.,WRIS,yes
+38,Owk Reservoir,Dam,SRBC / GNSS canal (off-river),Nandyal,Banaganapalle,20,78.097,15.1862,WRIS,Operational,1946 (old tank),SRBC and GNSS storage,,,,,10.15,622.0,,,,WRIS,yes
+39,Jurreru Reservoir,Dam,Jurreru,Nandyal,Banaganapalle,11,78.1261,15.3272,WRIS,Operational,1963,Irrigation,,,,,16.0,677.0,,,,WRIS,yes
+40,Kandaleru Reservoir,Dam,Kandaleru,Nellore,Atmakuru,31,79.6239,14.3361,WRIS,Operational,1995,Telugu Ganga: Chennai drinking water and irrigation,,68.03,CMWSSB,,49.0,10752.0,,,,WRIS,yes
+41,Yeleru Reservoir,Dam,Yeleru,Kakinada,Yeleswaram,2,82.0957,17.3079,WRIS,Operational,1991,Irrigation; Visakhapatnam city and steel plant water,53017.0,,,,43.0,2544.0,,,24 TMC is widely quoted but no official figure was reachable.,APSAC-KKD,yes
+42,Thandava Reservoir,Dam,Thandava,Alluri Sitharama Raju,Krishnadevipeta,10,82.4615,17.6213,WRIS,Operational,1974,Irrigation,16947.0,,,,32.7,201.0,,,Ayacut is the Kakinada district part.,APSAC-KKD,yes
+43,Pampa Reservoir,Dam,Pampa,Kakinada,Annavaram,0,82.4075,17.2873,WRIS,Operational,1969,Irrigation,12005.0,,,,15.0,1128.0,,,,APSAC-KKD,yes
+44,Subbareddy Sagar,Dam,Kuntidevi Vagu,Kakinada,Prathipadu,11,82.2042,17.3314,WRIS,Operational,1970,Irrigation,9900.0,,,,17.5,442.0,,,,APSAC-KKD,yes
+45,Surampalem Reservoir,Dam,Uppudu Kalava,Polavaram,Rampachodavaram,18,81.9027,17.3362,WRIS,Operational,2006,Irrigation,881.0,,,,,,,,Ayacut is the Kakinada district part.,APSAC-KKD,yes
+46,Bhupathipalem Reservoir,Dam,Rampa Kalva,Polavaram,Rampachodavaram,1,81.7655,17.4468,WRIS,Operational,,Irrigation,,,,,,748.0,,,,WRIS,yes
+47,Musurumilli Reservoir,Dam,Sitapalli Vagu,Polavaram,Rampachodavaram,7,81.7673,17.38,WRIS,Operational,,Irrigation,,,,,33.0,1040.0,,,WRIS still lists it as under construction.,WRIS,yes
+48,Maddigedda Reservoir,Dam,Maddi Gedda,Polavaram,Addateegala,1,82.0121,17.4858,WRIS,Operational,1981,Irrigation,,,,,27.0,862.0,,,In the Yeleru basin.,WRIS,yes
+49,Raiwada Reservoir,Dam,Sarada,Anakapalli,Srungavarapukota,21,82.9658,18.0066,WRIS,Operational,1981,Irrigation; Visakhapatnam water,,,,,28.0,5750.0,,,,WRIS,yes
+50,Konam Reservoir,Dam,Bodderu,Alluri Sitharama Raju,Paderu,23,82.8542,17.9661,WRIS,Operational,1980,Irrigation,,,,,23.0,339.0,,,In the Sarada basin.,WRIS,yes
+51,Varaha (Kalyanapulova) Reservoir,Dam,Sarpa,Anakapalli,Narsipatnam,17,82.6755,17.8108,WRIS,Operational,1975,Irrigation,,,,,25.0,1652.0,,,,WRIS,yes
+52,Meghadrigedda Reservoir,Dam,Mehadri Gedda,Visakhapatnam,Pendurthi,6,83.1908,17.765,WRIS,Operational,1977,Visakhapatnam water supply,,,,,13.716,1609.0,,,,WRIS,yes
+53,Gambhiramgedda Reservoir,Dam,Marikavalasa Gedda,Visakhapatnam,Tagarapuvalasa,10,83.3522,17.8757,WRIS,Operational,1957,Irrigation,,,,,13.0,369.0,,,,WRIS,yes
+54,Thatipudi Reservoir,Dam,Gosthani,Vizianagaram,Srungavarapukota,9,83.1914,18.1722,WRIS,Operational,1968,Visakhapatnam water; irrigation,15280.0,3.32,WP-D,,37.0,585.0,,,,APSAC-VZM,yes
+55,Andra Reservoir,Dam,Champavathi,Vizianagaram,Gajapatinagaram,16,83.1976,18.3427,WRIS,Operational,1998,Irrigation,9426.0,,,,22.0,1890.0,,Tarakarama Thirtha Sagaram Barrage,,APSAC-VZM,yes
+56,Denkada Anicut,Anicut,Champavathi,Vizianagaram,Nellimarla,5,83.4772,18.1313,WRIS,Operational,1968,Irrigation,5203.0,,,,,182.88,Tarakarama Thirtha Sagaram Barrage,,,APSAC-VZM,yes
+57,Tarakarama Thirtha Sagaram Barrage,Barrage,Champavathi,Vizianagaram,Nellimarla,9,83.4333,18.2413,WRIS,Under construction,,Irrigation; Vizianagaram water,24710.0,,,,,184.0,Andra Reservoir,Denkada Anicut,Listed as ongoing in the APSAC report.,APSAC-VZM,yes
+58,Peddagedda Reservoir,Dam,Pedda Gedda,Parvathipuram Manyam,Salur,11,83.113,18.4704,WRIS,Operational,,Irrigation,12000.0,,,,24.0,2430.0,,,"On a tributary of the Vegavathi, in the Nagavali basin.",APSAC-VZM,yes
+59,Vengalaraya Sagaram,Dam,Suvarnamukhi (Nagavali),Parvathipuram Manyam,Salur,12,83.2216,18.6232,WRIS,Operational,1988,Irrigation,24700.0,,,,21.0,1765.0,,Seethanagaram Anicut,,APSAC-VZM,yes
+60,Madduvalasa Reservoir,Dam,Suvarnamukhi (Nagavali),Vizianagaram,Palakonda,14,83.6192,18.5873,WRIS,Operational,2002,Irrigation,24700.0,,,,16.0,2320.0,Peddankalam Anicut,,,APSAC-VZM,yes
+61,Seethanagaram Anicut,Anicut,Suvarnamukhi (Nagavali),Parvathipuram Manyam,Seethanagaram,7,83.3189,18.6927,WRIS,Operational,,Irrigation,,,,,,,Vengalaraya Sagaram,Peddankalam Anicut,,WRIS,yes
+62,Peddankalam Anicut,Anicut,Suvarnamukhi (Nagavali),Parvathipuram Manyam,Seethanagaram,9,83.4574,18.6673,WRIS,Operational,,Irrigation,7693.0,,,,,108.25,Seethanagaram Anicut,Madduvalasa Reservoir,,APSAC-VZM,yes
+63,Thotapalli Barrage (Sardar Gouthu Latchanna),Barrage,Nagavali,Parvathipuram Manyam,Parvathipuram,7,83.4966,18.7853,WRIS,Operational,2015,Irrigation,120000.0,2.51,WP-D,,,221.0,,Narayanapuram Anicut,APSAC lists its new canals as ongoing.,WP,yes
+64,Narayanapuram Anicut,Anicut,Nagavali,Srikakulam,Amadalavalasa,12,83.8096,18.4867,WRIS,Operational,,Irrigation,35215.0,,,,,,Thotapalli Barrage (Sardar Gouthu Latchanna),,Ayacut is the Srikakulam district part.,APSAC-SKL,yes
+65,Jhanjhavathi Project (rubber dam),Barrage,Jhanjhavathi,Parvathipuram Manyam,Parvathipuram,9,83.4346,18.8627,WRIS,Partly operational,,Irrigation,,,,,34.0,4370.0,,,Limited by submergence in Odisha.,WRIS,yes
+66,Vottigedda Reservoir,Dam,Vottigedda,Parvathipuram Manyam,Parvathipuram,18,83.5881,18.8386,WRIS,Operational,1976,Irrigation,,,,,27.0,2152.0,,,,WRIS,yes
+67,Gotta Barrage (Boddepalli Rajagopala Rao Vamsadhara),Barrage,Vamsadhara,Srikakulam,Pathapatnam,15,83.9626,18.6885,WRIS,Operational,,Irrigation (Vamsadhara Stage I),148230.0,,,,,475.75,Neradi Barrage,,,APSAC-SKL,yes
+68,Hiramandalam Reservoir (Vamsadhara Phase II),Dam,Vamsadhara (off-river),Srikakulam,Sarubujjili,14,83.9465,18.6649,WRIS,Under construction,,Vamsadhara Stage II storage,37918.0,,,,,200.0,,,Listed as ongoing in the APSAC report.,APSAC-SKL,yes
+69,Neradi Barrage,Barrage,Vamsadhara,Parvathipuram Manyam,Pathapatnam,39,83.8102,18.992,WRIS,Proposed,,Interstate project with Odisha,,,,,,,,Gotta Barrage (Boddepalli Rajagopala Rao Vamsadhara),,WRIS,yes
+70,Paidigam Anicut,Anicut,Mahendratanaya (independent),Srikakulam,Sompeta,12,84.4763,18.9847,WRIS,Operational,,Irrigation,5187.0,,,,,,,,,APSAC-SKL,yes
+71,Jalaput Dam (Machkund),Dam,Sileru,Alluri Sitharama Raju,Araku Valley,38,82.5485,18.4592,WRIS,Operational,,"Machkund hydropower, shared with Odisha",,34.27,WP-D,120.0,60.65,419.0,,Guntawada Dam (Upper Sileru),,WP,yes
+72,Guntawada Dam (Upper Sileru),Dam,Sileru,Alluri Sitharama Raju,Sileru,1,82.0394,18.0598,WRIS,Operational,,Hydropower,,,,240.0,,,Jalaput Dam (Machkund),Donkarayi Dam,,WP,yes
+73,Donkarayi Dam,Dam,Sileru,Polavaram,Gurtedu,18,81.7951,17.9343,WRIS,Operational,1983,Hydropower,,,,25.0,71.0,1398.0,Guntawada Dam (Upper Sileru),Lower Sileru Forebay,,WP,yes
+74,Lower Sileru Forebay,Dam,Sileru,Polavaram,Gurtedu,25,81.7019,17.8652,WRIS,Operational,1978,Hydropower,,,,460.0,67.0,548.0,Donkarayi Dam,,,WP,yes
+75,Yerrakalva Reservoir,Dam,Yerrakalva,Eluru,Jangareddygudem,5,81.2567,17.0998,WRIS,Operational,1988,Irrigation,34360.0,,,,19.79,2700.0,,,,APSAC-ELR,yes
+76,Jalleru Reservoir,Dam,Jilleru Vagu,Eluru,Jangareddygudem,19,81.3457,17.29,WRIS,Operational,1992,Irrigation,4200.0,,,,31.42,1790.0,,,,APSAC-ELR,yes
+77,Kovvada Kalva Reservoir,Dam,Kovvada Vagu,East Godavari,Jangareddygudem,24,81.508,17.1982,WRIS,Operational,2004,Irrigation,17739.0,,,,22.04,1630.0,,,,APSAC-ELR,yes
+78,Tammileru Reservoir,Dam,Tammileru,Eluru,Chintalapudi,9,80.9241,17.0051,WRIS,Operational,1980,Irrigation,9169.0,,,,23.25,6400.0,,Vijayarai Anicut,,APSAC-ELR,yes
+79,Vijayarai Anicut,Anicut,Tammileru,Eluru,Eluru,13,81.0377,16.8028,WRIS,Operational,,Irrigation,3857.0,,,,,,Tammileru Reservoir,,,APSAC-ELR,yes
+80,Munneru Anicut (Polampalli),Anicut,Munneru,NTR,Chillakallu,13,80.1667,17.0153,WRIS,Operational,1898,Irrigation,,,,,,531.0,,,,WRIS,yes
+81,Buggavagu Reservoir,Dam,Bugga,Palnadu,Macherla,10,79.5312,16.482,WRIS,Operational,1961,Balancing reservoir on the Nagarjuna Sagar Right Canal,,,,,31.0,2576.0,,,,WRIS,yes
+82,Cumbum Tank,Dam,Gundlakamma,Markapuram,Cumbum,4,79.0813,15.5761,WRIS,Operational,15th century,Irrigation,6944.0,,,,15.38,295.65,,Gundlakamma Reservoir (Kandula Obula Reddy),One of the oldest dams still in use.,APSAC-PKM,yes
+83,Gundlakamma Reservoir (Kandula Obula Reddy),Dam,Gundlakamma,Prakasam,Medarametla,8,79.9866,15.6609,WRIS,Operational,,Irrigation; Ongole water,80060.0,3.85,WP-D,,,,Cumbum Tank,,APSAC lists the ayacut works as ongoing.,APSAC-PKM,yes
+84,Nallamala Sagar (Veligonda Project),Dam,Fed by tunnel from Srisailam,Markapuram,Cumbum,13,79.13,15.7,OSM,Phase I operational,Phase I: 31 Aug 2026,"Drought relief for Markapuram, Prakasam, Nellore and Kadapa",336100.0,43.5,WP-D,,,,,,Phase I stores 10.70 TMC and irrigates 1.19 lakh acres. The rest is under construction.,NIE,yes
+85,Ramatheertham Balancing Reservoir,Dam,Nagarjuna Sagar canal (off-river),Prakasam,Chimakurthi,9,79.7961,15.628,WRIS,Operational,,Balancing reservoir for the Jawahar Canal,,,,,,,,,,APSAC-PKM,yes
+86,Paleru Bitragunta Anicut,Anicut,Paleru (Prakasam),Prakasam,Kandukur,9,79.8979,15.2979,WRIS,Operational,1962,Irrigation,7318.0,,,,,274.32,,,,APSAC-PKM,yes
+87,Mopadu Reservoir,Dam,Manneru,Markapuram,Pamur,7,79.4819,15.1062,WRIS,Operational,1921,Irrigation,8154.0,,,,28.0,2630.0,,Rallapadu Reservoir,,APSAC-PKM,yes
+88,Rallapadu Reservoir,Dam,Manneru,Prakasam,Kandukur,26,79.7192,15.0555,WRIS,Operational,1958,Irrigation,,,,,13.85,2951.0,Mopadu Reservoir,Veeraraghavani Kota Anicut,,WRIS,yes
+89,Veeraraghavani Kota Anicut,Anicut,Manneru,Prakasam,Kandukur,16,79.8042,15.101,WRIS,Operational,1957,Irrigation,,,,,,299.2,Rallapadu Reservoir,,,WRIS,yes
+90,Gandipalem Reservoir,Dam,Pillaperu,Nellore,Pamur,17,79.2977,14.9907,WRIS,Operational,1981,Irrigation,,,,,21.0,388.0,,,,WRIS,yes
+91,Swarnamukhi Barrage,Barrage,Swarnamukhi,Tirupati,Nayudupeta,21,80.0693,14.0064,WRIS,Operational,2008,Irrigation,,,,,,389.5,Swarnamukhi Anicut (Srikalahasti),,,WRIS,yes
+92,Swarnamukhi Anicut (Srikalahasti),Anicut,Swarnamukhi,Tirupati,Srikalahasti,1,79.6991,13.7576,WRIS,Operational,,Irrigation,,,,,,,,Swarnamukhi Barrage,,WRIS,yes
+93,Kalyani Dam,Dam,Kalyani,Tirupati,Chandragiri,10,79.2693,13.6575,WRIS,Operational,1977,Tirupati and Tirumala water,,0.88,WP-D,,36.0,500.0,,,"25 million cubic metres, about 0.88 TMC.",WRIS,yes
+94,Mallimadugu Reservoir,Dam,Avachari Kona,Tirupati,Karakambadi,2,79.5278,13.6808,WRIS,Operational,1959,Irrigation,,,,,15.0,1334.0,,,In the Swarnamukhi basin.,WRIS,yes
+95,Kalangi Reservoir,Dam,Kalangi,Tirupati,Srikalahasti,19,79.795,13.6079,WRIS,Operational,1960,Irrigation,,,,,18.0,3977.0,,,,WRIS,yes
+96,Araniar Reservoir,Dam,Araniar,Tirupati,Nagari,20,79.7427,13.4169,WRIS,Operational,1958,Irrigation,,,,,15.0,3600.0,,,,WRIS,yes
+97,Krishnapuram Reservoir,Dam,Nagari,Chittoor,Ramachandrapuram,21,79.3532,13.369,WRIS,Operational,1981,Irrigation,,,,,21.0,488.0,,,"WRIS gives its river as ""Kaulasthali"", that is, the Kushasthali.",WRIS,yes
+98,Kanigiri Dam,Dam,Maldavi Vagu,Nellore,Buchireddipalem,3,79.8535,14.5473,WRIS,WRIS: Completed,,,,,,,10.278,10000.0,,,,WRIS,no
+99,Nellore Dam,Dam,Pennar (Penna),Nellore,Nellore,3,79.9556,14.4515,WRIS,WRIS: Completed,,,,,,,,621.71,,,,WRIS,no
+100,Veligonda Dam,Dam,Utla Vagu,Markapuram,Markapur,10,79.1805,15.7675,WRIS,WRIS: nan,,,,,,,,,,,,WRIS,no
+101,Siddalagandi Dam,Dam,Bugga Vagu,Tirupati,Bhakarapet,20,79.14,13.8314,WRIS,WRIS: Completed,1959,,,,,,12.0,1795.0,,,,WRIS,no
+102,Kumili Dam,Dam,Champavathi,Vizianagaram,Nellimarla,8,83.5141,18.1216,WRIS,WRIS: nan,,,,,,,,8450.0,,,,WRIS,no
+103,Varadaraja Swamy Gudi Dam,Dam,Munimadugula Eru,Nandyal,Atmakuru,11,78.6464,15.967,WRIS,WRIS: Completed,2000,,,,,,22.0,588.0,,,,WRIS,no
+104,Nakkalagandi Dam,Dam,Uppu Vagu,Nellore,Pamur,6,79.3744,15.0577,WRIS,WRIS: Completed,1958,,,,,,15.0,354.0,,,,WRIS,no
+105,Gundlamotu Dam,Dam,Enumaleru,Markapuram,Giddalur,12,78.8186,15.3549,WRIS,WRIS: nan,,,,,,,16.0,605.0,,,,WRIS,no
+106,Haresamudram Big Dam,Dam,,Sri Sathya Sai,Madakasira,5,77.2985,13.9072,WRIS,WRIS: nan,,,,,,,10.0,1264.0,,,,WRIS,no
+107,Jalakanur Dam,Dam,Kunderu (Kundu),Nandyal,Nandikotkur,15,78.3112,15.7227,WRIS,WRIS: Completed,1981,,,,,,10.51,7200.0,,,,WRIS,no
+108,Akkapalem Dam,Dam,Padamata Vagu,NTR,Tiruvuru,3,80.5903,17.134,WRIS,WRIS: nan,,,,,,,11.1,433.0,,,,WRIS,no
+109,Ananthasagarm Dam,Dam,Keta Maneru Vagu,Nellore,Marripadu,15,79.3874,14.5603,WRIS,WRIS: nan,,,,,,,14.0,3500.0,,,,WRIS,no
+110,Bukkapatnam Dam,Dam,Chitravathi,Sri Sathya Sai,Puttaparthi,5,77.7722,14.1851,WRIS,WRIS: Completed,1975,,,,,,14.0,6017.0,,,,WRIS,no
+111,Chintakuntavagu Dam,Dam,Local Stream,YSR Kadapa,Jammalamadugu,18,78.321,14.6967,WRIS,WRIS: nan,,,,,,,13.0,285.0,,,,WRIS,no
+112,Dharmavaram Dam,Dam,Chitravathi,Sri Sathya Sai,Dharmavaram,3,77.7433,14.3986,WRIS,WRIS: nan,,,,,,,11.0,6393.0,,,,WRIS,no
+113,Gandicheruvu (Dist-Prakasam) Dam,Dam,,Markapuram,Doranala,22,79.194,16.0798,WRIS,WRIS: nan,,,,,,,26.69,240.0,,,,WRIS,no
+114,Panthulu Cheruvu Dam,Tank,Maddileru,Sri Sathya Sai,Kadiri,8,78.1466,14.0402,WRIS,WRIS: nan,,,,,,,12.0,923.0,,,,WRIS,no
+115,Paya Cheruvu Dam,Tank,Regada Kalva,Annamayya,Madanapalle,14,78.4498,13.4417,WRIS,WRIS: nan,,,,,,,14.0,200.0,,,,WRIS,no
+116,Pedaballi Dam,Dam,Papagni,Sri Sathya Sai,Kadiri,29,78.385,13.9692,WRIS,WRIS: Completed,2000,,,,,,12.0,149.0,,,,WRIS,no
+117,Kampasamudram New Dam,Dam,Pennar,Nellore,Marripadu,16,79.2486,14.7897,WRIS,WRIS: nan,,,,,,,11.2,1830.0,,,,WRIS,no
+118,Kushavathi Dam,Dam,Chinneru,Annamayya,Rayachoty,26,78.5271,13.9755,WRIS,WRIS: nan,,,,,,,17.47,1030.0,,,,WRIS,no
+119,Madakasira Dam,Dam,,Sri Sathya Sai,Madakasira,3,77.2473,13.9276,WRIS,WRIS: nan,,,,,,,12.0,686.0,,,,WRIS,no
+120,Marala Dam,Dam,,Sri Sathya Sai,Puttaparthi,18,77.9175,14.294,WRIS,WRIS: Under Construction,,,,,,,13.8,624.0,,,,WRIS,no
+121,Muraripalli / Mararipalli Dam,Dam,Ralla Vagu,Markapuram,Doranala,30,79.3364,16.0543,WRIS,WRIS: Completed,1975,,,,,,18.68,732.0,,,,WRIS,no
+122,"N.T.R. , Thatiparthi(V), Madugula (M) Dam",Dam,,Anakapalli,Paderu,19,82.7679,17.9363,WRIS,WRIS: Under Construction,,,,,,,24.51,1317.0,,,,WRIS,no
+123,Nagurur Dam,Dam,,Kurnool,Adoni,8,77.2941,15.552,WRIS,WRIS: Completed,1971,,,,,,28.05,800.0,,,,WRIS,no
+124,"Pedda Cheruvu , Nagasamudram Dam",Tank,,Sri Sathya Sai,Dharmavaram,14,77.6513,14.3088,WRIS,WRIS: Completed,1975,,,,,,14.0,1295.68,,,,WRIS,no
+125,Pedda Rayala Cheruvu Dam,Tank,,Chittoor,Palamaneru,15,78.7241,13.337,WRIS,WRIS: nan,,,,,,,12.0,800.0,,,,WRIS,no
+126,Pedda Tippa Samudram Dam,Dam,,Annamayya,B. Kothakota,8,78.2027,13.7024,WRIS,WRIS: nan,,,,,,,15.39,1550.0,,,,WRIS,no
+127,"Peddabadava, Tulasikrishan Dam",Dam,Alan Kalva,Tirupati,Puttur,21,79.7426,13.4688,WRIS,WRIS: nan,,,,,,,10.74,571.0,,,,WRIS,no
+128,"Peddayetivanka, Annupal Dam",Dam,Uppili Vanka,Tirupati,Chandragiri,12,79.2774,13.4819,WRIS,WRIS: nan,,,,,,,12.11,235.0,,,,WRIS,no
+129,Pendlur Dam,Dam,Pamluru Vanka,YSR Kadapa,Pulivendula,14,78.3591,14.4263,WRIS,WRIS: Completed,1998,,,,,,10.6,1045.0,,,,WRIS,no
+130,Peruru Dam,Dam,Bodeddula Vanka,Tirupati,Tirupati,6,79.3758,13.6079,WRIS,WRIS: nan,,,,,,,10.0,2520.0,,,,WRIS,no
+131,Pittakayagulla Dam,Dam,Vemuleru,Markapuram,Cumbum,12,79.124,15.4781,WRIS,WRIS: Completed,1978,,,,,,12.5,,,,,WRIS,no
+132,Rayalacheruvu Dam,Dam,Kanuga Vanka,Anantapuramu,Gooty,20,77.8046,15.053,WRIS,WRIS: nan,,,,,,,10.0,920.0,,,,WRIS,no
+133,Sadasivakona Dam,Dam,Tungala Madugu,Tirupati,Karakambadi,14,79.6182,13.5937,WRIS,WRIS: Completed,1979,,,,,,14.03,619.0,,,,WRIS,no
+134,Thadukuvagu Dam,Dam,,YSR Kadapa,Giddalur,22,78.8806,15.1821,WRIS,WRIS: Completed,1982,,,,,,12.2,900.0,,,,WRIS,no
+135,"Urakagedda , Sankaram (V), Madugula(M) Dam",Dam,Uraka Gedda,Anakapalli,Paderu,17,82.726,17.9394,WRIS,WRIS: Under Construction,,,,,,,25.0,515.0,,,,WRIS,no
+136,Sancherla Dam,Dam,Pedda Vagu,YSR Kadapa,Porumamilla,16,79.024,15.1482,WRIS,WRIS: Completed,2000,,,,,,12.0,500.0,,,,WRIS,no
+137,Sankarayalapeta Dam,Dam,,Chittoor,Punganuru,15,78.608,13.229,WRIS,WRIS: nan,,,,,,,13.0,2000.0,,,,WRIS,no
+138,Vanaka Badigedda Dam,Dam,Vanaka Badigedda,Parvathipuram Manyam,Parvathipuram,12,83.4187,18.8975,WRIS,WRIS: Under Construction,,,,,,,13.0,630.0,,,,WRIS,no
+139,Varikunta Dam,Dam,,YSR Kadapa,Porumamilla,15,78.8686,15.0756,WRIS,WRIS: Completed,1997,,,,,,15.1,1156.0,,,,WRIS,no
+140,Vyasasamudram Dam,Dam,Papagni,Annamayya,B. Kothakota,16,78.1381,13.7305,WRIS,WRIS: Completed,1974,,,,,,11.29,840.0,,,,WRIS,no
+141,Y.T.Cheruvu Dam,Tank,Puleti Vanka,Anantapuramu,Gooty,9,77.5515,15.1488,WRIS,WRIS: nan,,,,,,,10.0,2078.0,,,,WRIS,no
+142,Savisettipalli Dam,Dam,,YSR Kadapa,Porumamilla,11,78.8896,15.0062,WRIS,WRIS: Completed,1985,,,,,,12.0,200.0,,,,WRIS,no
+143,"Seethai Cheru, Seethaipally Dam",Tank,Godavari,Prakasam,Vinukonda,15,79.8763,16.0195,WRIS,WRIS: nan,1922,,,,,,11.0,1020.0,,,,WRIS,no
+144,Sreerangarayani Cheruvu Dam,Tank,Mar Vanka,Anantapuramu,Anantapur,16,77.7107,14.785,WRIS,WRIS: nan,,,,,,,11.708,2378.76,,,,WRIS,no
+145,T.Sundupalli Dam,Dam,,YSR Kadapa,Brahmamgari Matam,6,78.929,14.8457,WRIS,WRIS: nan,,,,,,,10.0,1100.0,,,,WRIS,no
+146,"Tajangi , Tajangi(V) Dam",Dam,Tajangi Gedda,Alluri Sitharama Raju,Chintapalle,15,82.4962,17.8697,WRIS,WRIS: nan,,,,,,,17.3,220.0,,,,WRIS,no
+147,Alaganoor Dam,Dam,Kunderu (Kundu),Nandyal,Nandikotkur,23,78.4082,15.7,WRIS,WRIS: nan,,,,,,,,,,,,WRIS,no
+148,Eguva Thamballa Palli - Cheruvu Dam,Tank,,YSR Kadapa,Porumamilla,19,78.8689,15.1335,WRIS,WRIS: nan,,,,,,,,,,,,WRIS,no
+149,Jajigedda Dam,Dam,,Anakapalli,Narsipatnam,15,82.751,17.667,WRIS,WRIS: nan,,,,,,,,,,,,WRIS,no
+150,Kalinga Dal Dam,Dam,Mahendratanaya,Srikakulam,Sompeta,15,84.4354,18.9476,WRIS,WRIS: nan,,,,,,,,,,,,WRIS,no
+151,Thippayapalem Dam,Dam,Pedda Vagu,Markapuram,Markapur,12,79.1667,15.6906,WRIS,WRIS: Completed,1938,,,,,,10.0,,,,,WRIS,no
+152,Polavaram Dam,Dam,Godavari,Eluru,Rampachodavaram,20,81.6717,17.2875,WRIS,WRIS: Under Construction,,,,,,,,,,,,WRIS,no
+153,Rajathope Kanar Dam,Dam,Rajathopekanar,Chittoor,Chittoor,21,79.0766,13.0246,WRIS,WRIS: Completed,1997,,,,,,,260.0,,,,WRIS,no
+154,Gooty Tank,Tank,Pedda Vanka,Anantapuramu,Gooty,3,77.6055,15.1154,WRIS,WRIS: Proposed,,,,,,,,,,,,WRIS,no
+155,Kanelal Tank,Tank,Vedavathi (Hagari),Anantapuramu,Rayadurg,26,77.0689,14.8014,WRIS,WRIS: Proposed,,,,,,,,,,,,WRIS,no
+156,Pendekallu,Dam,Maruna Vanka,Anantapuramu,Tadipatri,17,77.8695,14.9726,WRIS,WRIS: Proposed,,,,,,,,,,,,WRIS,no
+157,Matchukota Balancing Reservoir,Dam,,Anantapuramu,Tadipatri,17,77.8786,14.8229,WRIS,WRIS: Proposed,,,,,,,,,,,,WRIS,no
+158,Sri Subbaraya Sagar,Dam,,Anantapuramu,Tadipatri,16,77.8892,14.8149,WRIS,WRIS: Proposed,,,,,,,,,,,,WRIS,no
+159,P.T.Cheruvu,Tank,Puleti Vanka,Anantapuramu,Guntakal,14,77.5049,15.1617,WRIS,WRIS: Completed,,,,,,,,,,,,WRIS,no
+160,Turimella Reservoir Dam,Dam,Gundlakamma,Markapuram,Cumbum,14,78.9871,15.5409,WRIS,WRIS: Proposed,,,,,,,,,,,,WRIS,no
+161,Kakarla Dam,Dam,Pedda Vagu,Markapuram,Cumbum,7,79.1111,15.651,WRIS,WRIS: Under Construction,,,,,,,,,,,,WRIS,no
+162,Sri Tenneti Viswanatham Pedderu Dam,Dam,Pedda Eru,Anakapalli,Paderu,20,82.6951,17.8992,WRIS,WRIS: Completed,2006,,,,,,31.0,900.0,,,,WRIS,no
+163,Dondapadu Tank,Tank,krishna,Guntur,Amaravati,8,80.4525,16.5433,WRIS,WRIS: nan,1910,,,,,,10.3,720.0,,,,WRIS,no
+164,Siddapuram Tank,Tank,Bhavanasi,Nandyal,Atmakuru,12,78.6911,15.8603,WRIS,WRIS: nan,1919,,,,,,19.0,4904.0,,,,WRIS,no
+165,Markapur Tank,Tank,Yadala Vagu,Markapuram,Markapur,1,79.2778,15.7317,WRIS,WRIS: nan,1945,,,,,,10.0,1569.0,,,,WRIS,no
+166,Gujjuvai Reservoir,Dam,Peddagedda,Parvathipuram Manyam,Palakonda,37,83.7333,18.9389,WRIS,WRIS: nan,1974,,,,,,15.0,800.0,,,,WRIS,no
+167,Kaleti Vagu Reservoir,Dam,Local Stream,YSR Kadapa,Proddatur,10,78.4572,14.735,WRIS,WRIS: nan,1977,,,,,,11.2,1850.0,,,,WRIS,no
+168,Peddabommalapuram Reservoir,Dam,Local Nala,Markapuram,Doranala,7,79.1361,15.9583,WRIS,WRIS: nan,1978,,,,,,17.3,640.0,,,,WRIS,no
+169,Saddikutimadugu Reservoir,Dam,Ralla,Tirupati,Satyavedu,12,79.8442,13.4403,WRIS,WRIS: nan,1980,,,,,,10.94,800.0,,,,WRIS,no
+170,Itugulapadu Tank,Tank,Maderu,YSR Kadapa,Mydukuru,5,78.7814,14.7314,WRIS,WRIS: nan,1982,,,,,,10.5,520.0,,,,WRIS,no
+171,Papavinasanam Dam,Dam,Papavinasa Kona,Tirupati,Tirumala,4,79.3436,13.7194,WRIS,WRIS: nan,1985,,,,,,50.0,274.0,,,,WRIS,no
+172,Vagetikona Reservoir,Dam,Local Stream,Tirupati,Tirumala,20,79.3339,13.8694,WRIS,WRIS: nan,1998,,,,,,11.3,1306.0,,,,WRIS,no
+173,Dharakalava Reservoir,Dam,Konda Kaluva,Kakinada,Prathipadu,13,82.2367,17.3392,WRIS,WRIS: nan,2004,,,,,,20.12,250.0,,,,WRIS,no
+174,Earlakatta Tank,Tank,Pedda Vagu,Markapuram,Doranala,21,78.9783,15.7536,WRIS,WRIS: nan,2007,,,,,,17.0,571.0,,,,WRIS,no
+175,N.T.R. T.G.P-Subsidiary Reservoir No 1,Dam,Kunderu,YSR Kadapa,Mydukuru,11,78.75,14.825,WRIS,WRIS: nan,,,,,,,28.0,1820.0,,,,WRIS,no
+176,Chennapatnam Cheruvu,Tank,Pennar,Annamayya,Pileru,26,78.8217,13.4517,WRIS,WRIS: nan,,,,,,,10.0,950.0,,,,WRIS,no
+177,"Chikkavadiyar, Anantapur",Dam,ghatprabha,Anantapuramu,Anantapur,7,77.6703,14.6708,WRIS,WRIS: nan,,,,,,,10.54,4476.0,,,,WRIS,no
+178,Chinnagottigallu Tank,Tank,Swarnamuki R,Tirupati,Bhakarapet,7,79.0925,13.6481,WRIS,WRIS: nan,,,,,,,18.0,900.0,,,,WRIS,no
+179,Chinna Tippa Samudram Tank,Tank,Thettuvanka,Annamayya,Madanapalle,14,78.6,13.6333,WRIS,WRIS: nan,,,,,,,12.2,790.0,,,,WRIS,no
+180,"Gowricheru, Mogili",Dam,Penrevulu Reu,Chittoor,Palamaneru,8,78.8194,13.23,WRIS,WRIS: nan,,,,,,,10.0,650.0,,,,WRIS,no
+181,Gullur Tank,Tank,Pedda Kalva,Tirupati,Puttur,5,79.525,13.48,WRIS,WRIS: nan,,,,,,,15.0,1040.0,,,,WRIS,no
+182,Gundlamotu Reservoir,Dam,Chintala Vagu,Prakasam,Kandukur,18,79.8186,15.3553,WRIS,WRIS: nan,,,,,,,16.0,605.0,,,,WRIS,no
+183,Koduru Reservoir,Dam,Kushavati,Sri Sathya Sai,Hindupur,25,77.7261,13.8647,WRIS,WRIS: nan,,,,,,,10.0,796.0,,,,WRIS,no
+184,Muthyalacheruvu,Dam,Somavati,Sri Sathya Sai,Kadiri,8,78.0831,14.0994,WRIS,WRIS: nan,,,,,,,11.0,838.0,,,,WRIS,no
+185,"Pattikondavanka, Guttava",Dam,Ralla,Tirupati,Satyavedu,13,79.8397,13.4767,WRIS,WRIS: nan,,,,,,,12.48,580.0,,,,WRIS,no
+186,"Rallakalva, Kaliyambaka",Dam,Rallakalva,Chittoor,Nagari,16,79.7364,13.3217,WRIS,WRIS: nan,,,,,,,10.0,1515.0,,,,WRIS,no
+187,"Rao Cheruvu, Rajupalem",Tank,Gundlapaya Vagu,YSR Kadapa,Porumamilla,17,78.9419,15.1597,WRIS,WRIS: nan,,,,,,,16.0,460.0,,,,WRIS,no
+188,Swamy Tank,Tank,Pillaperu,Nellore,Porumamilla,14,79.1203,14.9936,WRIS,WRIS: nan,,,,,,,11.58,375.0,,,,WRIS,no
+189,"Ura Tank, S.R. Puram",Tank,Pillaperu,Nellore,Porumamilla,17,79.15,15.0083,WRIS,WRIS: nan,,,,,,,13.86,869.0,,,,WRIS,no
+190,Virupana Tank,Tank,Chitravathi,Sri Sathya Sai,Puttaparthi,10,77.8,14.25,WRIS,WRIS: nan,,,,,,,12.0,589.0,,,,WRIS,no
+191,N.T.R. T.G.P-Subsidiary Reservoir No 2,Dam,Vakkileru  N,YSR Kadapa,Brahmamgari Matam,9,78.7986,14.7903,WRIS,WRIS: nan,,,,,,,18.0,,,,,WRIS,no
+192,Ps Velegonda Project Kakarla Dam,Dam,krishna,Markapuram,Cumbum,10,79.1794,15.6583,WRIS,WRIS: nan,2014,,,,,,60.0,470.0,,,,WRIS,no
+193,Surempalem Reservoir Project,Dam,Chappangadda Nala,Polavaram,Addateegala,13,81.9047,17.5061,WRIS,WRIS: nan,2006,,,,,,27.6,800.0,,,,WRIS,no
+194,Gogarbham Dam,Dam,Sunnapu Kona,Tirupati,Tirumala,0,79.3536,13.691,WRIS,WRIS: nan,1963,,,,,,24.3,54.0,,,,WRIS,no
+195,Akasaganga,Dam,Tummuru Kona,Tirupati,Tirumala,9,79.3392,13.7683,WRIS,WRIS: nan,2002,,,,,,28.0,170.0,,,,WRIS,no
+196,Kumaradhara Pushpadhara Dam,Dam,Papavinasa Kona,Tirupati,Tirumala,5,79.325,13.7286,WRIS,WRIS: nan,2011,,,,,,63.74,906.3,,,,WRIS,no
+197,Machkund Diversion Weir,Anicut,Sileru,Alluri Sitharama Raju,Araku Valley,49,82.4645,18.5324,WRIS,WRIS: Completed,,,,,,,,,,,,WRIS,no
+198,Lower Uppeteru Anicut,Anicut,Upputeru,Prakasam,Kavali,22,79.8156,15.014,WRIS,WRIS: nan,,,,,,,,,,,,WRIS,no
+199,Survepalli Anicut,Anicut,,Nellore,Nellore,16,80.0121,14.3046,WRIS,WRIS: Completed,,,,,,,,,,,,WRIS,no
+200,Pennar - Kumudvathi Weir,Anicut,Pennar (Penna),Sri Sathya Sai,Hindupur,3,77.463,13.8245,WRIS,WRIS: Completed,,,,,,,,144.17,,,,WRIS,no
+201,Alimeru Vaghu Barrage,Barrage,Alumeru Vagu,Polavaram,Gurtedu,18,81.7748,17.8871,WRIS,WRIS: nan,,,,,,,,,,,,WRIS,no
+202,Rallapadu Barrage,Barrage,Manneru,Nellore,Kandukur,28,79.7083,15.0417,WRIS,WRIS: Completed,1958,,,,,,,2950.0,,,,WRIS,no
+203,Arniar Weir,Anicut,Araniar,Tirupati,Satyavedu,14,79.8727,13.3334,WRIS,WRIS: Completed,,,,,,,,,,,,WRIS,no
+204,Goddumari Anicut,Anicut,Chitravathi,Anantapuramu,Pulivendula,30,78.0099,14.5971,WRIS,WRIS: nan,,,,,,,,,,,,WRIS,no
+205,Gottivada Anicut,Anicut,Pedda Eru,Anakapalli,Paderu,25,82.7789,17.8836,WRIS,WRIS: Completed,,,,,,,,,,,,WRIS,no
+206,Santajutur Anicut,Anicut,Gal Eru,Nandyal,Nandyal,17,78.5327,15.621,WRIS,WRIS: Completed,,,,,,,,,,,,WRIS,no
+207,Rajouli Anicut,Anicut,Kunderu (Kundu),Nandyal,Nossam,13,78.5097,14.9517,WRIS,WRIS: Completed,,,,,,,,,,,,WRIS,no
+208,Marlagunni Anicut,Anicut,Bodderu,Anakapalli,Anakapalli,28,82.8735,17.9196,WRIS,WRIS: Completed,,,,,,,,,,,,WRIS,no
+209,Mangalapuram Anicut,Anicut,Bodderu,Anakapalli,Anakapalli,25,82.8737,17.8819,WRIS,WRIS: Completed,,,,,,,,,,,,WRIS,no
+210,Sirijam Anicut,Anicut,Bodderu,Anakapalli,Paderu,25,82.8577,17.944,WRIS,WRIS: Completed,,,,,,,,,,,,WRIS,no
+211,Karrivalasa Anicut,Anicut,Vegavathi,Parvathipuram Manyam,Salur,9,83.124,18.5032,WRIS,WRIS: Completed,,,,,,,,,,,,WRIS,no
+212,Jayamangali Anicut,Anicut,Jayamangali,Sri Sathya Sai,Hindupur,6,77.446,13.8607,WRIS,WRIS: Completed,,,,,,,,,,,,WRIS,no
+213,Taruva Anicut,Anicut,Sarada,Anakapalli,Kothavalasa,23,82.9696,17.9441,WRIS,WRIS: Completed,,,,,,,,,,,,WRIS,no
+214,VRS Gudi Anicut,Anicut,Munimadugula Eru,Nandyal,Atmakuru,9,78.623,15.9607,WRIS,WRIS: Completed,,,,,,,,,,,,WRIS,no
+215,Ippalavalasa Weir,Anicut,Champavathi,Vizianagaram,Gajapatinagaram,14,83.2375,18.3621,WRIS,WRIS: Completed,,,,,,,,,,,,WRIS,no
+216,Jayathi Weir,Anicut,Champavathi,Vizianagaram,Gajapatinagaram,13,83.2422,18.3531,WRIS,WRIS: Completed,,,,,,,,,,,,WRIS,no
+217,Amarayavalasa Weir,Anicut,,Vizianagaram,Gajapatinagaram,12,83.2561,18.3509,WRIS,WRIS: Completed,,,,,,,,,,,,WRIS,no
+218,Maddigedda Pick-up Weir,Anicut,Yeleru,Polavaram,Addateegala,4,82.0377,17.4497,WRIS,WRIS: Completed,,,,,,,,,,,,WRIS,no

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>AP River Atlas</title>
+<meta name="claude:search" content="Interactive map atlas of the rivers of Andhra Pradesh, India: 1,077 mapped streams, 40 river basins, 28 districts, dams, barrages and canals. Tap a river, district, basin or dam for its details, trace a river from source to sea, compare two rivers, or take APPSC-style practice quizzes. A blue-and-white map with a side panel; also a geography study tool and river database.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Guntur:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="atlas.css">
+</head><body>
+<header><h1>AP River Atlas</h1>
+<div id="find"><input id="q" type="search" placeholder="Find a river, dam, district or town" autocomplete="off" aria-label="Search the atlas"><div id="hits" hidden></div></div>
+<nav aria-label="Sections"><a href="#explore">Explore</a><a href="#quiz">Quiz</a><a href="#compare">Compare</a><a href="#inventory">All rivers</a><a href="#sources">Sources</a></nav></header>
+<main><section id="mapbox" aria-label="Map"><div id="map"></div>
+<div id="tools"><button id="blay" aria-expanded="false" aria-controls="layers">Layers</button><button id="bhome">Whole state</button><button id="bbig" aria-pressed="false">Bigger map</button></div>
+<div id="layers" hidden></div><div id="focus" hidden></div></section>
+<section id="panel" tabindex="-1" aria-live="polite"><p id="load">Loading the river network… <b id="pct">0 KB</b></p></section></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="atlas.js"></script></body></html>
